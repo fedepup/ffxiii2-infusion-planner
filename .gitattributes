@@ -1,0 +1,6 @@
+# Text files: LF in the repository and in every checkout
+* text=auto eol=lf
+# The CSVs are written by Python's csv module with CRLF row ends: keep them byte for byte
+*.csv -text
+*.db binary
+*.zip binary

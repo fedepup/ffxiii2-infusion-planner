@@ -1,0 +1,8282 @@
+[
+ {
+  "tag": "[TTBLD01]",
+  "header": "Cactuar",
+  "final": [
+   {
+    "ability": "Resist Elements +30%",
+    "mark": "YL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "YL"
+   },
+   {
+    "ability": "Strength +35%",
+    "mark": "YL"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "YL"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "YL"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "YL"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "YL"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "YL"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "YL"
+   },
+   {
+    "ability": "Gilfinder II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Cactuar"
+    },
+    "donors": [
+     {
+      "level": 2,
+      "name": "Ceratoraptor"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Cactuar"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Cactuar"
+    },
+    "donors": [
+     {
+      "level": 4,
+      "name": "Caterchipillar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Munchkin Boss"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Cactuar"
+    },
+    "donors": [
+     {
+      "level": 40,
+      "name": "Munchkin Boss"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Cactuar"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Hedge Frog"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Cactuar"
+    },
+    "donors": [
+     {
+      "level": 15,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": "learn Blindside"
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Cactuar"
+    },
+    "donors": [
+     {
+      "level": 33,
+      "name": "Caterchipillar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 39,
+     "name": "Buccaboo Ace"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 39,
+     "name": "Buccaboo Ace"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Cactuar"
+    },
+    "donors": [
+     {
+      "level": 39,
+      "name": "Buccaboo Ace"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 2,
+     "name": "Chunerpeton"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 2,
+     "name": "Chunerpeton"
+    },
+    "donors": [
+     {
+      "level": 24,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Cactuar"
+    },
+    "donors": [
+     {
+      "level": 2,
+      "name": "Chunerpeton"
+     }
+    ],
+    "learn": "learn Lifesiphon"
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 45,
+   "name": "Cactuar"
+  }
+ },
+ {
+  "tag": "[TTBLD02]",
+  "header": "Chichu",
+  "final": [
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Strength +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   },
+   {
+    "ability": "Pack Mentality",
+    "mark": "4"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 24,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Chichu"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Mud Frog"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Chichu"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Chichu"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 70,
+   "name": "Chichu"
+  }
+ },
+ {
+  "tag": "[TTBLD03]",
+  "header": "Blue Chocobo",
+  "final": [
+   {
+    "ability": "Kill: ATB Charge",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Quick Stagger",
+    "mark": "7"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Munchkin Boss"
+    },
+    "donors": [
+     {
+      "level": 39,
+      "name": "Buccaboo Ace"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Munchkin Boss"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Munchkin Boss"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Munchkin Boss"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Munchkin Boss"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Blue Chocobo"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": "learn Thunder, Thundara"
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Blue Chocobo"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Reaver"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Blue Chocobo"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Blue Chocobo"
+    },
+    "donors": [
+     {
+      "level": 40,
+      "name": "Munchkin Boss"
+     }
+    ],
+    "learn": "learn Fira, Firaga"
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Blue Chocobo"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Moblin"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Blue Chocobo"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 99,
+   "name": "Blue Chocobo"
+  }
+ },
+ {
+  "tag": "[TTBLD04]",
+  "header": "Cloudburst",
+  "final": [
+   {
+    "ability": "Critical: Faith",
+    "mark": "RL"
+   },
+   {
+    "ability": "Auto Enfrost",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Quick Stagger",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Cloudburst"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Cloudburst"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Cloudburst"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Fencer"
+     }
+    ],
+    "learn": "learn Fearsiphon"
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Cloudburst"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Cloudburst"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Cloudburst"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": "learn Fira, Thundara"
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Cloudburst"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 40,
+   "name": "Cloudburst"
+  }
+ },
+ {
+  "tag": "[TTBLD05]",
+  "header": "Goblin Chieftain",
+  "final": [
+   {
+    "ability": "Improved Guard II",
+    "mark": "RL"
+   },
+   {
+    "ability": "Defense Maintenance",
+    "mark": "RL"
+   },
+   {
+    "ability": "Auto-Haste",
+    "mark": "9"
+   },
+   {
+    "ability": "Resist Elements +30%",
+    "mark": "9"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Resilience +40%",
+    "mark": "8"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Improved Ward",
+    "mark": "5"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Goblin Chieftain"
+    },
+    "donors": [
+     {
+      "level": 20,
+      "name": "Lancer"
+     }
+    ],
+    "learn": "learn Challenge"
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Goblin Chieftain"
+    },
+    "donors": [
+     {
+      "level": 20,
+      "name": "Lancer"
+     }
+    ],
+    "learn": "learn Deathward"
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Goblin Chieftain"
+    },
+    "donors": [
+     {
+      "level": 33,
+      "name": "Caterchipillar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Goblin Chieftain"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Sahagin Prince"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Goblin Chieftain"
+    },
+    "donors": [
+     {
+      "level": 72,
+      "name": "Necrosis"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Goblin Chieftain"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Goblin Chieftain"
+    },
+    "donors": [
+     {
+      "level": 66,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": "learn Reprieve"
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Goblin Chieftain"
+    },
+    "donors": [
+     {
+      "level": 99,
+      "name": "Flandit"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 40,
+   "name": "Goblin Chieftain"
+  }
+ },
+ {
+  "tag": "[TTBLD06]",
+  "header": "Pulse Gladiator",
+  "final": [
+   {
+    "ability": "Bonus CP",
+    "mark": "RL"
+   },
+   {
+    "ability": "Resist Elements +30%",
+    "mark": "9"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Rapid Recovery",
+    "mark": "8"
+   },
+   {
+    "ability": "Critical: Tetradefense",
+    "mark": "8"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Improved Guard II",
+    "mark": "6"
+   },
+   {
+    "ability": "Improved Ward",
+    "mark": "5"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Pulse Gladiator"
+    },
+    "donors": [
+     {
+      "level": 20,
+      "name": "Lancer"
+     }
+    ],
+    "learn": "learn Mediguard"
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Pulse Gladiator"
+    },
+    "donors": [
+     {
+      "level": 20,
+      "name": "Lancer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Pulse Gladiator"
+    },
+    "donors": [
+     {
+      "level": 33,
+      "name": "Caterchipillar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Pulse Gladiator"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Pulse Gladiator"
+    },
+    "donors": [
+     {
+      "level": 66,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": "learn Reprieve"
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Pulse Gladiator"
+    },
+    "donors": [
+     {
+      "level": 24,
+      "name": "Microchu"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Pulse Gladiator"
+    },
+    "donors": [
+     {
+      "level": 99,
+      "name": "Flandit"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 70,
+   "name": "Pulse Gladiator"
+  }
+ },
+ {
+  "tag": "[TTBLD07]",
+  "header": "Black Chocobo",
+  "final": [
+   {
+    "ability": "First Strike",
+    "mark": "RL"
+   },
+   {
+    "ability": "Improved Debuffing",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Black Chocobo"
+    },
+    "donors": [
+     {
+      "level": 58,
+      "name": "Clematis"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Black Chocobo"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Black Chocobo"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Black Chocobo"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Black Chocobo"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Black Chocobo"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Black Chocobo"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Black Chocobo"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Black Chocobo"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 99,
+   "name": "Black Chocobo"
+  }
+ },
+ {
+  "tag": "[TTBLD08]",
+  "header": "Chelicerata",
+  "final": [
+   {
+    "ability": "Improved Debuffing II",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Chelicerata"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": "learn Deshell"
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Chelicerata"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Chelicerata"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Chelicerata"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Chelicerata"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Chelicerata"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Chelicerata"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": true,
+  "target": {
+   "level": 99,
+   "name": "Chelicerata"
+  }
+ },
+ {
+  "tag": "[TTBLD09]",
+  "header": "Purple Chocobo",
+  "final": [
+   {
+    "ability": "Critical: Protect",
+    "mark": "RL"
+   },
+   {
+    "ability": "Augment Maintenance II",
+    "mark": "RL"
+   },
+   {
+    "ability": "Auto-Haste",
+    "mark": "9"
+   },
+   {
+    "ability": "Auto-Tetradefense",
+    "mark": "9"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Bravery",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Faith",
+    "mark": "7"
+   },
+   {
+    "ability": "First Strike",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 98,
+     "name": "Purple Chocobo"
+    },
+    "donors": [
+     {
+      "level": 60,
+      "name": "Tezcatlipoca"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 98,
+     "name": "Purple Chocobo"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Sahagin Prince"
+     }
+    ],
+    "learn": "learn Faithga"
+   },
+   {
+    "recipient": {
+     "level": 98,
+     "name": "Purple Chocobo"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 98,
+     "name": "Purple Chocobo"
+    },
+    "donors": [
+     {
+      "level": 36,
+      "name": "Thermadon"
+     },
+     {
+      "level": 29,
+      "name": "Narasimha"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 98,
+     "name": "Purple Chocobo"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Metallicactuar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 98,
+     "name": "Purple Chocobo"
+    },
+    "donors": [
+     {
+      "level": 58,
+      "name": "Clematis"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 98,
+   "name": "Purple Chocobo"
+  }
+ },
+ {
+  "tag": "[TTBLD10]",
+  "header": "Yakshini",
+  "final": [
+   {
+    "ability": "First Strike",
+    "mark": "RL"
+   },
+   {
+    "ability": "Auto-Haste",
+    "mark": "9"
+   },
+   {
+    "ability": "Auto-Tetradefense",
+    "mark": "9"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Bravery",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Faith",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Yakshini"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Metallicactuar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Yakshini"
+    },
+    "donors": [
+     {
+      "level": 29,
+      "name": "Narasimha"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Yakshini"
+    },
+    "donors": [
+     {
+      "level": 60,
+      "name": "Tezcatlipoca"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Yakshini"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Yakshini"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Sahagin Prince"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Yakshini"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Yakshini"
+    },
+    "donors": [
+     {
+      "level": 4,
+      "name": "Gancanagh Ace"
+     }
+    ],
+    "learn": "learn Enaero"
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 70,
+   "name": "Yakshini"
+  }
+ },
+ {
+  "tag": "[TTBLD11]",
+  "header": "Flanitor",
+  "final": [
+   {
+    "ability": "Improved Cure II",
+    "mark": "RL"
+   },
+   {
+    "ability": "Ally KO: Power Surge II",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Critical: Haste",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Flanitor"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Flanitor"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Flanitor"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Flanitor"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Blue Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Flanitor"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Flanitor"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": true,
+  "target": {
+   "level": 40,
+   "name": "Flanitor"
+  }
+ },
+ {
+  "tag": "[TTBLD12]",
+  "header": "Green Chocobo",
+  "final": [
+   {
+    "ability": "Improved Cure II",
+    "mark": "RL"
+   },
+   {
+    "ability": "Critical: Faith",
+    "mark": "RL"
+   },
+   {
+    "ability": "Critical: Haste",
+    "mark": "8"
+   },
+   {
+    "ability": "Critical: Tetradefense",
+    "mark": "8"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Critical: Bravery",
+    "mark": "5"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 98,
+     "name": "Green Chocobo"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 98,
+     "name": "Green Chocobo"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 98,
+     "name": "Green Chocobo"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Pulse Gladiator"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 98,
+     "name": "Green Chocobo"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Blue Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 98,
+     "name": "Green Chocobo"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 98,
+     "name": "Green Chocobo"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Red Chocobo"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": true,
+  "target": {
+   "level": 98,
+   "name": "Green Chocobo"
+  }
+ },
+ {
+  "tag": "[TTBLD13]",
+  "header": "White Chocobo",
+  "final": [
+   {
+    "ability": "Feral Surge",
+    "mark": "RL"
+   },
+   {
+    "ability": "Feral Fatigue",
+    "mark": "RL"
+   },
+   {
+    "ability": "Resist Elements +30%",
+    "mark": "9"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Resilience +40%",
+    "mark": "8"
+   },
+   {
+    "ability": "Critical: Haste",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Improved Cure II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 99,
+     "name": "White Chocobo"
+    },
+    "donors": [
+     {
+      "level": 72,
+      "name": "Necrosis"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "White Chocobo"
+    },
+    "donors": [
+     {
+      "level": 33,
+      "name": "Caterchipillar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "White Chocobo"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Blue Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "White Chocobo"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "White Chocobo"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "White Chocobo"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 1,
+     "name": "Cait Sith"
+    },
+    "donors": [
+     {
+      "level": 39,
+      "name": "Exoray"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "White Chocobo"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Cait Sith"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 99,
+   "name": "White Chocobo"
+  }
+ },
+ {
+  "tag": "[DLBLD01]",
+  "header": "Omega",
+  "final": [
+   {
+    "ability": "Feral Surge",
+    "mark": "RL"
+   },
+   {
+    "ability": "Feral Fatigue",
+    "mark": "RL"
+   },
+   {
+    "ability": "Leadenstrike",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Strength +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Omega"
+    },
+    "donors": [
+     {
+      "level": 24,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Omega"
+    },
+    "donors": [
+     {
+      "level": 2,
+      "name": "Chunerpeton"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Omega"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Omega"
+    },
+    "donors": [
+     {
+      "level": 10,
+      "name": "Blue Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Omega"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Omega"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Omega"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Omega"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": "learn Faultsiphon"
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Omega"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Omega"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 99,
+   "name": "Omega"
+  }
+ },
+ {
+  "tag": "[DLBLD02]",
+  "header": "Amodar",
+  "final": [
+   {
+    "ability": "Ally KO: Power Surge II",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Strength +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 24,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Amodar"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": "learn Faultsiphon, Lifesiphon"
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Amodar"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Mud Frog"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Amodar"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Amodar"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Amodar"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 13,
+   "name": "Amodar"
+  }
+ },
+ {
+  "tag": "[DLBLD03]",
+  "header": "Typhon",
+  "final": [
+   {
+    "ability": "Weak Spot",
+    "mark": "RL"
+   },
+   {
+    "ability": "Auto Enfire",
+    "mark": "RL"
+   },
+   {
+    "ability": "Auto Enaero",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Typhon"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Typhon"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": "learn Faultsiphon"
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Typhon"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Typhon"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Typhon"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Typhon"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Typhon"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 13,
+   "name": "Typhon"
+  }
+ },
+ {
+  "tag": "[DLBLD04]",
+  "header": "Gilgamesh",
+  "final": [
+   {
+    "ability": "Quick Stagger",
+    "mark": "RL"
+   },
+   {
+    "ability": "Stagger Maintenance II",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Strength +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Gilgamesh"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": "learn Faultsiphon, Powerchain"
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Gilgamesh"
+    },
+    "donors": [
+     {
+      "level": 24,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Gilgamesh"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Gilgamesh"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Gilgamesh"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Gilgamesh"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Gilgamesh"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 13,
+   "name": "Gilgamesh"
+  }
+ },
+ {
+  "tag": "[DLBLD05]",
+  "header": "COM Lightning",
+  "final": [
+   {
+    "ability": "Uncapped Damage",
+    "mark": "RL"
+   },
+   {
+    "ability": "Immovable MAX",
+    "mark": "RL"
+   },
+   {
+    "ability": "Enhanced Commando",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Strength +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 4,
+     "name": "Gancanagh Ace"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "COM Lightning"
+    },
+    "donors": [
+     {
+      "level": 4,
+      "name": "Gancanagh Ace"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "COM Lightning"
+    },
+    "donors": [
+     {
+      "level": 2,
+      "name": "Chunerpeton"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "COM Lightning"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "COM Lightning"
+    },
+    "donors": [
+     {
+      "level": 2,
+      "name": "Ceratoraptor"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "COM Lightning"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "COM Lightning"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "COM Lightning"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "COM Lightning"
+    },
+    "donors": [
+     {
+      "level": 24,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "COM Lightning"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": "learn Powerchain"
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 13,
+   "name": "COM Lightning"
+  }
+ },
+ {
+  "tag": "[DLBLD06]",
+  "header": "RAV Lightning",
+  "final": [
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "YL"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "YL"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "YL"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "YL"
+   },
+   {
+    "ability": "Quick Stagger",
+    "mark": "YL"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "YL"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "YL"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "YL"
+   },
+   {
+    "ability": "Strength +35%",
+    "mark": "7",
+    "options": [
+     "Strength +35%",
+     "Magic +35%"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 4,
+     "name": "Gancanagh Ace"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Breshan Bass"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Breshan Bass"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Breshan Bass"
+    },
+    "donors": [
+     {
+      "level": 24,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null,
+    "only_for": "Strength"
+   },
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Breshan Bass"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Breshan Bass"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null,
+    "only_for": "Magic"
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "RAV Lightning"
+    },
+    "donors": [
+     {
+      "level": 26,
+      "name": "Don Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "RAV Lightning"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "RAV Lightning"
+    },
+    "donors": [
+     {
+      "level": 2,
+      "name": "Ceratoraptor"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "RAV Lightning"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": "learn Aerora, Fira"
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "RAV Lightning"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "RAV Lightning"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "RAV Lightning"
+    },
+    "donors": [
+     {
+      "level": 4,
+      "name": "Gancanagh Ace"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "RAV Lightning"
+    },
+    "donors": [
+     {
+      "level": 29,
+      "name": "Breshan Bass"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 13,
+   "name": "RAV Lightning"
+  }
+ },
+ {
+  "tag": "[DLBLD07]",
+  "header": "Valfodr",
+  "final": [
+   {
+    "ability": "Weak Spot",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Quick Stagger",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 4,
+     "name": "Gancanagh Ace"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 4,
+     "name": "Gancanagh Ace"
+    },
+    "donors": [
+     {
+      "level": 3,
+      "name": "Hoplite"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 4,
+     "name": "Gancanagh Ace"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Valfodr"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": "learn Blizzara, Aerora"
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Valfodr"
+    },
+    "donors": [
+     {
+      "level": 6,
+      "name": "Chunerpeton"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Valfodr"
+    },
+    "donors": [
+     {
+      "level": 26,
+      "name": "Don Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Valfodr"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Valfodr"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Valfodr"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Valfodr"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Valfodr"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Valfodr"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Valfodr"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": "learn Vigor"
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Valfodr"
+    },
+    "donors": [
+     {
+      "level": 4,
+      "name": "Gancanagh Ace"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 99,
+   "name": "Valfodr"
+  }
+ },
+ {
+  "tag": "[DLBLD08]",
+  "header": "Snow",
+  "final": [
+   {
+    "ability": "Enhanced Sentinel",
+    "mark": "RL"
+   },
+   {
+    "ability": "Improved Ward II",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Strength +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Improved Guard II",
+    "mark": "6"
+   },
+   {
+    "ability": "Improved Counter II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 24,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Fachan"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Fachan"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 12,
+     "name": "Snow"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 12,
+     "name": "Snow"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Mud Frog"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 12,
+     "name": "Snow"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 12,
+   "name": "Snow"
+  }
+ },
+ {
+  "tag": "[DLBLD09]",
+  "header": "Nabaat",
+  "final": [
+   {
+    "ability": "Improved Debilitation II",
+    "mark": "RL"
+   },
+   {
+    "ability": "Improved Debuffing",
+    "mark": "RL"
+   },
+   {
+    "ability": "Pressure II",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Strength +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Nabaat"
+    },
+    "donors": [
+     {
+      "level": 24,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Nabaat"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Nabaat"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Nabaat"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Nabaat"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "Nabaat"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 13,
+   "name": "Nabaat"
+  }
+ },
+ {
+  "tag": "[DLBLD10]",
+  "header": "Sazh",
+  "final": [
+   {
+    "ability": "Augment Maintenance II",
+    "mark": "RL"
+   },
+   {
+    "ability": "Item Collector",
+    "mark": "RL"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "RL"
+   },
+   {
+    "ability": "Auto-Haste",
+    "mark": "9"
+   },
+   {
+    "ability": "Auto-Tetradefense",
+    "mark": "9"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Bravery",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Faith",
+    "mark": "7"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 41,
+     "name": "Sazh"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Fachan"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 41,
+     "name": "Sazh"
+    },
+    "donors": [
+     {
+      "level": 60,
+      "name": "Tezcatlipoca"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 41,
+     "name": "Sazh"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Metallicactuar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 41,
+     "name": "Sazh"
+    },
+    "donors": [
+     {
+      "level": 29,
+      "name": "Narasimha"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 41,
+     "name": "Sazh"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 41,
+     "name": "Sazh"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 41,
+     "name": "Sazh"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Sahagin Prince"
+     }
+    ],
+    "learn": "learn Faithga"
+   },
+   {
+    "recipient": {
+     "level": 41,
+     "name": "Sazh"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 41,
+   "name": "Sazh"
+  }
+ },
+ {
+  "tag": "[DLBLD11]",
+  "header": "Ultros",
+  "final": [
+   {
+    "ability": "Feral Surge",
+    "mark": "RL"
+   },
+   {
+    "ability": "Defense Maintenance II",
+    "mark": "RL"
+   },
+   {
+    "ability": "Auto-Haste",
+    "mark": "9"
+   },
+   {
+    "ability": "Auto-Tetradefense",
+    "mark": "9"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Bravery",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Faith",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 11,
+     "name": "Ultros"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 11,
+     "name": "Ultros"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 11,
+     "name": "Ultros"
+    },
+    "donors": [
+     {
+      "level": 60,
+      "name": "Tezcatlipoca"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 11,
+     "name": "Ultros"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Sahagin Prince"
+     }
+    ],
+    "learn": "learn Bravega and Faithga if desired"
+   },
+   {
+    "recipient": {
+     "level": 11,
+     "name": "Ultros"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 11,
+     "name": "Ultros"
+    },
+    "donors": [
+     {
+      "level": 36,
+      "name": "Thermadon"
+     },
+     {
+      "level": 29,
+      "name": "Narasimha"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 11,
+     "name": "Ultros"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Metallicactuar"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 11,
+   "name": "Ultros"
+  }
+ },
+ {
+  "tag": "[DLBLD12]",
+  "header": "PuPu",
+  "final": [
+   {
+    "ability": "Improved Cure II",
+    "mark": "RL"
+   },
+   {
+    "ability": "Pack Mentality",
+    "mark": "RL"
+   },
+   {
+    "ability": "Critical: Haste",
+    "mark": "8"
+   },
+   {
+    "ability": "Critical: Tetradefense",
+    "mark": "8"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Critical: Bravery",
+    "mark": "5"
+   },
+   {
+    "ability": "Critical: Faith",
+    "mark": "5"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 13,
+     "name": "PuPu"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "PuPu"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "PuPu"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Pulse Gladiator"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "PuPu"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Blue Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "PuPu"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "PuPu"
+    },
+    "donors": [
+     {
+      "level": 12,
+      "name": "Grenade"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "PuPu"
+    },
+    "donors": [
+     {
+      "level": 12,
+      "name": "Grenade"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "PuPu"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Red Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "PuPu"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Red Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 13,
+     "name": "PuPu"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 13,
+   "name": "PuPu"
+  }
+ },
+ {
+  "tag": "[NMBLD01]",
+  "header": "Apkallu",
+  "final": [
+   {
+    "ability": "Resist Elements +30%",
+    "mark": "9"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Strength +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 33,
+      "name": "Caterchipillar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 4,
+      "name": "Buccaboo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 24,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Apkallu"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Mud Frog"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Apkallu"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Apkallu"
+    },
+    "donors": [
+     {
+      "level": 15,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": "learn Blindside"
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Apkallu"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Apkallu"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Apkallu"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Dragoon"
+     }
+    ],
+    "learn": "learn Adrenaline"
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 45,
+   "name": "Apkallu"
+  }
+ },
+ {
+  "tag": "[NMBLD02]",
+  "header": "Chocobo",
+  "final": [
+   {
+    "ability": "Critical: Power Surge II",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Strength +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 24,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Chocobo"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Mud Frog"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Chocobo"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Chocobo"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Chocobo"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 99,
+   "name": "Chocobo"
+  }
+ },
+ {
+  "tag": "[NMBLD03]",
+  "header": "Don Tonberry",
+  "final": [
+   {
+    "ability": "Perpetual Poison",
+    "mark": "RL"
+   },
+   {
+    "ability": "Critical: Haste",
+    "mark": "8"
+   },
+   {
+    "ability": "Critical: Tetradefense",
+    "mark": "8"
+   },
+   {
+    "ability": "Strength +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   },
+   {
+    "ability": "Critical: Power Surge II",
+    "mark": "6"
+   },
+   {
+    "ability": "Critical: Bravery",
+    "mark": "5"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Don Tonberry"
+    },
+    "donors": [
+     {
+      "level": 2,
+      "name": "Chunerpeton"
+     }
+    ],
+    "learn": "learn Lifesiphon"
+   },
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Don Tonberry"
+    },
+    "donors": [
+     {
+      "level": 9,
+      "name": "Dreadnought"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Don Tonberry"
+    },
+    "donors": [
+     {
+      "level": 69,
+      "name": "Flangonzola"
+     }
+    ],
+    "learn": "learn Ruinga, Faultsiphon, Blindside"
+   },
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Don Tonberry"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Don Tonberry"
+    },
+    "donors": [
+     {
+      "level": 24,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Don Tonberry"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Blue Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Don Tonberry"
+    },
+    "donors": [
+     {
+      "level": 35,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": "learn Jeopardize"
+   },
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Don Tonberry"
+    },
+    "donors": [
+     {
+      "level": 14,
+      "name": "Reaver"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Don Tonberry"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Red Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Don Tonberry"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": "learn Scourge"
+   },
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Don Tonberry"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": "learn Powerchain"
+   },
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Don Tonberry"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Pulse Gladiator"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 29,
+   "name": "Don Tonberry"
+  }
+ },
+ {
+  "tag": "[NMBLD04]",
+  "header": "Golden Chocobo",
+  "final": [
+   {
+    "ability": "Critical: Tetradefense",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Strength +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 24,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Golden Chocobo"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Mud Frog"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Golden Chocobo"
+    },
+    "donors": [
+     {
+      "level": 10,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": "learn Powerchain"
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Golden Chocobo"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Golden Chocobo"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Golden Chocobo"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Dragoon"
+     }
+    ],
+    "learn": "learn Adrenaline"
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 45,
+   "name": "Golden Chocobo"
+  }
+ },
+ {
+  "tag": "[NMBLD05]",
+  "header": "Metallicactuar",
+  "final": [
+   {
+    "ability": "Resist Elements +30%",
+    "mark": "9"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 1,
+     "name": "Flanitor"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Metallicactuar"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Metallicactuar"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Dragoon"
+     }
+    ],
+    "learn": "learn Adrenaline"
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Metallicactuar"
+    },
+    "donors": [
+     {
+      "level": 2,
+      "name": "Chunerpeton"
+     }
+    ],
+    "learn": "learn Lifesiphon"
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Metallicactuar"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Metallicactuar"
+    },
+    "donors": [
+     {
+      "level": 2,
+      "name": "Ceratoraptor"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Metallicactuar"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Metallicactuar"
+    },
+    "donors": [
+     {
+      "level": 15,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": "learn Blindside"
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Metallicactuar"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Metallicactuar"
+    },
+    "donors": [
+     {
+      "level": 33,
+      "name": "Caterchipillar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Metallicactuar"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Metallicactuar"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": "learn Faultsiphon"
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Metallicactuar"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Metallicactuar"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Metallicactuar"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Flanitor"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 45,
+   "name": "Metallicactuar"
+  }
+ },
+ {
+  "tag": "[NMBLD06]",
+  "header": "Proto-behemoth",
+  "final": [
+   {
+    "ability": "Critical: Vigilance",
+    "mark": "RL"
+   },
+   {
+    "ability": "Critical: Bravery",
+    "mark": "RL"
+   },
+   {
+    "ability": "Critical: Faith",
+    "mark": "RL"
+   },
+   {
+    "ability": "Critical: Haste",
+    "mark": "8"
+   },
+   {
+    "ability": "Strength +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Proto-behemoth"
+    },
+    "donors": [
+     {
+      "level": 24,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Proto-behemoth"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Blue Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Proto-behemoth"
+    },
+    "donors": [
+     {
+      "level": 36,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Proto-behemoth"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Proto-behemoth"
+    },
+    "donors": [
+     {
+      "level": 2,
+      "name": "Chunerpeton"
+     }
+    ],
+    "learn": "learn Lifesiphon"
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Proto-behemoth"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Dragoon"
+     }
+    ],
+    "learn": "learn Adrenaline"
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Proto-behemoth"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Fencer"
+     }
+    ],
+    "learn": "learn Jeopardize"
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Proto-behemoth"
+    },
+    "donors": [
+     {
+      "level": 10,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": "learn Powerchain"
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Proto-behemoth"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Proto-behemoth"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": "learn Faultsiphon"
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 40,
+   "name": "Proto-behemoth"
+  }
+ },
+ {
+  "tag": "[NMBLD07]",
+  "header": "Red Chocobo (Strength)",
+  "final": [
+   {
+    "ability": "Stagger Maintenance II",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Strength +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 24,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 19,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Red Chocobo"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Mud Frog"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Red Chocobo"
+    },
+    "donors": [
+     {
+      "level": 15,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": "learn Blindside"
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Red Chocobo"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Red Chocobo"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Red Chocobo"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Dragoon"
+     }
+    ],
+    "learn": "learn Adrenaline"
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 99,
+   "name": "Red Chocobo"
+  }
+ },
+ {
+  "tag": "[NMBLD08]",
+  "header": "Red Chocobo (Magic)",
+  "final": [
+   {
+    "ability": "Stagger Maintenance II",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Red Chocobo"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Red Chocobo"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Red Chocobo"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": "learn Blindside, Powerchain"
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Red Chocobo"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Red Chocobo"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Red Chocobo"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Red Chocobo"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Red Chocobo"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Red Chocobo"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Dragoon"
+     }
+    ],
+    "learn": "learn Adrenaline"
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 99,
+   "name": "Red Chocobo"
+  }
+ },
+ {
+  "tag": "[NMBLD09]",
+  "header": "Twilight Odin",
+  "final": [
+   {
+    "ability": "Critical: Tetradefense",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Strength +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 1,
+     "name": "Flanitor"
+    },
+    "donors": [
+     {
+      "level": 2,
+      "name": "Ceratoraptor"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Twilight Odin"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Twilight Odin"
+    },
+    "donors": [
+     {
+      "level": 4,
+      "name": "Gancanagh Ace"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Twilight Odin"
+    },
+    "donors": [
+     {
+      "level": 2,
+      "name": "Chunerpeton"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Twilight Odin"
+    },
+    "donors": [
+     {
+      "level": 18,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Twilight Odin"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Flanitor"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Twilight Odin"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Twilight Odin"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Twilight Odin"
+    },
+    "donors": [
+     {
+      "level": 24,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Twilight Odin"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Twilight Odin"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": "learn Blindside"
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Twilight Odin"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Twilight Odin"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 99,
+   "name": "Twilight Odin"
+  }
+ },
+ {
+  "tag": "[NMBLD10]",
+  "header": "Buccaboo Ace",
+  "final": [
+   {
+    "ability": "Stagger Maintenance II",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Quick Stagger",
+    "mark": "7"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Buccaboo Ace"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Buccaboo Ace"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Buccaboo Ace"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Buccaboo Ace"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": "learn Fira, Aerora"
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Buccaboo Ace"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Buccaboo Ace"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Buccaboo Ace"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Fencer"
+     }
+    ],
+    "learn": "learn Fearsiphon"
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 40,
+   "name": "Buccaboo Ace"
+  }
+ },
+ {
+  "tag": "[NMBLD11]",
+  "header": "Debris",
+  "final": [
+   {
+    "ability": "Critical: Faith",
+    "mark": "RL"
+   },
+   {
+    "ability": "Auto Enthunder",
+    "mark": "RL"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Quick Stagger",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Debris"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Debris"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Debris"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": "learn Blizzara, Aerora"
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Debris"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Debris"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Debris"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Debris"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 40,
+   "name": "Debris"
+  }
+ },
+ {
+  "tag": "[NMBLD12]",
+  "header": "Nekton",
+  "final": [
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Quick Stagger",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Nekton"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Nekton"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Nekton"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Nekton"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Nekton"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Nekton"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": "learn Fira, Aerora"
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Nekton"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Nekton"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 99,
+   "name": "Nekton"
+  }
+ },
+ {
+  "tag": "[NMBLD13]",
+  "header": "Spiceacilian",
+  "final": [
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Quick Stagger",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Improved Cure II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 4,
+     "name": "Gancanagh Ace"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 4,
+     "name": "Gancanagh Ace"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 4,
+     "name": "Gancanagh Ace"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Spiceacilian"
+    },
+    "donors": [
+     {
+      "level": 3,
+      "name": "Hoplite"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Spiceacilian"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Spiceacilian"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Spiceacilian"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Spiceacilian"
+    },
+    "donors": [
+     {
+      "level": 26,
+      "name": "Don Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Spiceacilian"
+    },
+    "donors": [
+     {
+      "level": 2,
+      "name": "Chunerpeton"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Spiceacilian"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Fencer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Spiceacilian"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Cait Sith"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Spiceacilian"
+    },
+    "donors": [
+     {
+      "level": 39,
+      "name": "Exoray"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Spiceacilian"
+    },
+    "donors": [
+     {
+      "level": 2,
+      "name": "Ceratoraptor"
+     }
+    ],
+    "learn": "learn Blizzard"
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Spiceacilian"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": "learn Fira, Thundara"
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Spiceacilian"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Spiceacilian"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": "learn Vigor"
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Spiceacilian"
+    },
+    "donors": [
+     {
+      "level": 4,
+      "name": "Gancanagh Ace"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 99,
+   "name": "Spiceacilian"
+  }
+ },
+ {
+  "tag": "[NMBLD14]",
+  "header": "Swampmonk",
+  "final": [
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Quick Stagger",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Siphon Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Chain Bonus Boost II",
+    "mark": "6"
+   },
+   {
+    "ability": "Attack: ATB Charge II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Swampmonk"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Swampmonk"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Swampmonk"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Yeoman"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Swampmonk"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Pink Lily"
+     }
+    ],
+    "learn": "learn Fira, Aerora"
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Swampmonk"
+    },
+    "donors": [
+     {
+      "level": 19,
+      "name": "Fencer"
+     }
+    ],
+    "learn": "learn Fearsiphon"
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Swampmonk"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Swampmonk"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Swampmonk"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Swampmonk"
+    },
+    "donors": [
+     {
+      "level": 4,
+      "name": "Dragoon"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 45,
+   "name": "Swampmonk"
+  }
+ },
+ {
+  "tag": "[NMBLD15]",
+  "header": "Navidon",
+  "final": [
+   {
+    "ability": "Feral Surge",
+    "mark": "RL"
+   },
+   {
+    "ability": "Improved Counter II",
+    "mark": "RL"
+   },
+   {
+    "ability": "Resist Elements +30%",
+    "mark": "9"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Resilience +40%",
+    "mark": "8"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Improved Guard II",
+    "mark": "6"
+   },
+   {
+    "ability": "Improved Ward",
+    "mark": "5"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Navidon"
+    },
+    "donors": [
+     {
+      "level": 33,
+      "name": "Caterchipillar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Navidon"
+    },
+    "donors": [
+     {
+      "level": 20,
+      "name": "Lancer"
+     }
+    ],
+    "learn": "learn Provoke"
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Navidon"
+    },
+    "donors": [
+     {
+      "level": 20,
+      "name": "Lancer"
+     }
+    ],
+    "learn": "learn Mediguard"
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Navidon"
+    },
+    "donors": [
+     {
+      "level": 99,
+      "name": "Flandit"
+     }
+    ],
+    "learn": "learn Steelguard, Fringeward"
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Navidon"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Navidon"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Navidon"
+    },
+    "donors": [
+     {
+      "level": 72,
+      "name": "Necrosis"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 40,
+   "name": "Navidon"
+  }
+ },
+ {
+  "tag": "[NMBLD16]",
+  "header": "Silver Chocobo",
+  "final": [
+   {
+    "ability": "Item Scavenger II",
+    "mark": "RL"
+   },
+   {
+    "ability": "Resist Elements +30%",
+    "mark": "9"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Resilience +40%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Role Resonance",
+    "mark": "7"
+   },
+   {
+    "ability": "Improved Guard II",
+    "mark": "6"
+   },
+   {
+    "ability": "Improved Ward",
+    "mark": "5"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Silver Chocobo"
+    },
+    "donors": [
+     {
+      "level": 33,
+      "name": "Caterchipillar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Silver Chocobo"
+    },
+    "donors": [
+     {
+      "level": 20,
+      "name": "Lancer"
+     }
+    ],
+    "learn": "learn Element Guard"
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Silver Chocobo"
+    },
+    "donors": [
+     {
+      "level": 20,
+      "name": "Lancer"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Silver Chocobo"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Silver Chocobo"
+    },
+    "donors": [
+     {
+      "level": 99,
+      "name": "Flandit"
+     }
+    ],
+    "learn": "learn Entrench"
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Silver Chocobo"
+    },
+    "donors": [
+     {
+      "level": 30,
+      "name": "Frag Leech"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Silver Chocobo"
+    },
+    "donors": [
+     {
+      "level": 23,
+      "name": "Mewmao"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Silver Chocobo"
+    },
+    "donors": [
+     {
+      "level": 48,
+      "name": "Green Chocobo"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Silver Chocobo"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Silver Chocobo"
+    },
+    "donors": [
+     {
+      "level": 72,
+      "name": "Necrosis"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 45,
+   "name": "Silver Chocobo"
+  }
+ },
+ {
+  "tag": "[NMBLD17]",
+  "header": "Tezcatlipoca",
+  "final": [
+   {
+    "ability": "Critical: Tetradefense",
+    "mark": "RL"
+   },
+   {
+    "ability": "Auto-Tetradefense",
+    "mark": "9"
+   },
+   {
+    "ability": "Resist Elements +30%",
+    "mark": "9"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Resilience +40%",
+    "mark": "8"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Improved Guard II",
+    "mark": "6"
+   },
+   {
+    "ability": "Improved Ward",
+    "mark": "5"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 1,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 20,
+      "name": "Lancer"
+     }
+    ],
+    "learn": "learn Mediguard"
+   },
+   {
+    "recipient": {
+     "level": 1,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 20,
+      "name": "Lancer"
+     }
+    ],
+    "learn": "learn Deathward"
+   },
+   {
+    "recipient": {
+     "level": 1,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 72,
+      "name": "Necrosis"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 1,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 99,
+      "name": "Flandit"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 1,
+     "name": "Mud Frog"
+    },
+    "donors": [
+     {
+      "level": 33,
+      "name": "Caterchipillar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 60,
+     "name": "Tezcatlipoca"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Mud Frog"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 60,
+   "name": "Tezcatlipoca"
+  }
+ },
+ {
+  "tag": "[NMBLD18]",
+  "header": "Amanojaku",
+  "final": [
+   {
+    "ability": "Weak Spot",
+    "mark": "RL"
+   },
+   {
+    "ability": "Auto-Haste",
+    "mark": "9"
+   },
+   {
+    "ability": "Auto-Tetradefense",
+    "mark": "9"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Bravery",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Faith",
+    "mark": "7"
+   },
+   {
+    "ability": "First Strike",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 29,
+     "name": "Breshan Bass"
+    },
+    "donors": [
+     {
+      "level": 60,
+      "name": "Tezcatlipoca"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 54,
+     "name": "Forked Cat"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Amanojaku"
+    },
+    "donors": [
+     {
+      "level": 29,
+      "name": "Narasimha"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Amanojaku"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Metallicactuar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Amanojaku"
+    },
+    "donors": [
+     {
+      "level": 28,
+      "name": "Swampmonk"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Amanojaku"
+    },
+    "donors": [
+     {
+      "level": 58,
+      "name": "Clematis"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Amanojaku"
+    },
+    "donors": [
+     {
+      "level": 29,
+      "name": "Narasimha"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Amanojaku"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": "learn Boon"
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Amanojaku"
+    },
+    "donors": [
+     {
+      "level": 29,
+      "name": "Breshan Bass"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Amanojaku"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Metallicactuar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Amanojaku"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Sahagin Prince"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 45,
+   "name": "Amanojaku"
+  }
+ },
+ {
+  "tag": "[NMBLD19]",
+  "header": "Gahongas",
+  "final": [
+   {
+    "ability": "Auto-Haste",
+    "mark": "9"
+   },
+   {
+    "ability": "Auto-Tetradefense",
+    "mark": "9"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Bravery",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Faith",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "First Strike",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Gahongas"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Metallicactuar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Gahongas"
+    },
+    "donors": [
+     {
+      "level": 29,
+      "name": "Narasimha"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Gahongas"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Gahongas"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Gahongas"
+    },
+    "donors": [
+     {
+      "level": 60,
+      "name": "Tezcatlipoca"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Gahongas"
+    },
+    "donors": [
+     {
+      "level": 58,
+      "name": "Clematis"
+     }
+    ],
+    "learn": "learn Boon"
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Gahongas"
+    },
+    "donors": [
+     {
+      "level": 4,
+      "name": "Gancanagh Ace"
+     }
+    ],
+    "learn": "learn Enaero"
+   },
+   {
+    "recipient": {
+     "level": 99,
+     "name": "Gahongas"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Sahagin Prince"
+     }
+    ],
+    "learn": "learn Bravega, Faithga"
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 99,
+   "name": "Gahongas"
+  }
+ },
+ {
+  "tag": "[NMBLD20]",
+  "header": "Imp",
+  "final": [
+   {
+    "ability": "Augment Maintenance II",
+    "mark": "RL"
+   },
+   {
+    "ability": "Auto-Haste",
+    "mark": "9"
+   },
+   {
+    "ability": "Auto-Tetradefense",
+    "mark": "9"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Magic +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Bravery",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Faith",
+    "mark": "7"
+   },
+   {
+    "ability": "First Strike",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Imp"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Sahagin Prince"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Imp"
+    },
+    "donors": [
+     {
+      "level": 60,
+      "name": "Tezcatlipoca"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Imp"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Metallicactuar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Imp"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Imp"
+    },
+    "donors": [
+     {
+      "level": 29,
+      "name": "Narasimha"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Imp"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 70,
+     "name": "Imp"
+    },
+    "donors": [
+     {
+      "level": 58,
+      "name": "Clematis"
+     }
+    ],
+    "learn": "learn Boon"
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 70,
+   "name": "Imp"
+  }
+ },
+ {
+  "tag": "[NMBLD21]",
+  "header": "Miquiztli",
+  "final": [
+   {
+    "ability": "Augment Maintenance II",
+    "mark": "RL"
+   },
+   {
+    "ability": "Auto-Haste",
+    "mark": "9"
+   },
+   {
+    "ability": "Auto-Tetradefense",
+    "mark": "9"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Bravery",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Faith",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   },
+   {
+    "ability": "Improved Cure II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Miquiztli"
+    },
+    "donors": [
+     {
+      "level": 3,
+      "name": "Hoplite"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Miquiztli"
+    },
+    "donors": [
+     {
+      "level": 60,
+      "name": "Tezcatlipoca"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Miquiztli"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Sahagin Prince"
+     }
+    ],
+    "learn": "learn Faithga"
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Miquiztli"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Miquiztli"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Miquiztli"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Miquiztli"
+    },
+    "donors": [
+     {
+      "level": 34,
+      "name": "Gancanagh Ace"
+     }
+    ],
+    "learn": "learn Enfrost, Veilga"
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Miquiztli"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Cait Sith"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Miquiztli"
+    },
+    "donors": [
+     {
+      "level": 39,
+      "name": "Exoray"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Miquiztli"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Metallicactuar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Miquiztli"
+    },
+    "donors": [
+     {
+      "level": 29,
+      "name": "Narasimha"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 40,
+   "name": "Miquiztli"
+  }
+ },
+ {
+  "tag": "[NMBLD22]",
+  "header": "Nanochu",
+  "final": [
+   {
+    "ability": "Feral Surge",
+    "mark": "RL"
+   },
+   {
+    "ability": "Augment Maintenance II",
+    "mark": "RL"
+   },
+   {
+    "ability": "Auto-Haste",
+    "mark": "9"
+   },
+   {
+    "ability": "Auto-Tetradefense",
+    "mark": "9"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Bravery",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Faith",
+    "mark": "7"
+   },
+   {
+    "ability": "First Strike",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Nanochu"
+    },
+    "donors": [
+     {
+      "level": 28,
+      "name": "Swampmonk"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Nanochu"
+    },
+    "donors": [
+     {
+      "level": 58,
+      "name": "Clematis"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Nanochu"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Fachan"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Nanochu"
+    },
+    "donors": [
+     {
+      "level": 60,
+      "name": "Tezcatlipoca"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Nanochu"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Metallicactuar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Nanochu"
+    },
+    "donors": [
+     {
+      "level": 29,
+      "name": "Narasimha"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Nanochu"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": "learn Boon"
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Nanochu"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 40,
+     "name": "Nanochu"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Sahagin Prince"
+     }
+    ],
+    "learn": "learn Faithga"
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 40,
+   "name": "Nanochu"
+  }
+ },
+ {
+  "tag": "[NMBLD23]",
+  "header": "Sahagin Prince",
+  "final": [
+   {
+    "ability": "Feral Surge",
+    "mark": "RL"
+   },
+   {
+    "ability": "Augment Maintenance",
+    "mark": "RL"
+   },
+   {
+    "ability": "Auto-Haste",
+    "mark": "9"
+   },
+   {
+    "ability": "Auto-Tetradefense",
+    "mark": "9"
+   },
+   {
+    "ability": "HP +30%",
+    "mark": "8"
+   },
+   {
+    "ability": "Magic +35%",
+    "mark": "7"
+   },
+   {
+    "ability": "Resist Physical +36%",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Bravery",
+    "mark": "7"
+   },
+   {
+    "ability": "Auto-Faith",
+    "mark": "7"
+   },
+   {
+    "ability": "Feral Speed II",
+    "mark": "6"
+   }
+  ],
+  "steps": [
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Sahagin Prince"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Gancanagh"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Sahagin Prince"
+    },
+    "donors": [
+     {
+      "level": 4,
+      "name": "Gancanagh Ace"
+     }
+    ],
+    "learn": "learn Enaero"
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Sahagin Prince"
+    },
+    "donors": [
+     {
+      "level": 1,
+      "name": "Fachan"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Sahagin Prince"
+    },
+    "donors": [
+     {
+      "level": 60,
+      "name": "Tezcatlipoca"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Sahagin Prince"
+    },
+    "donors": [
+     {
+      "level": 54,
+      "name": "Forked Cat"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Sahagin Prince"
+    },
+    "donors": [
+     {
+      "level": 22,
+      "name": "Tonberry"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Sahagin Prince"
+    },
+    "donors": [
+     {
+      "level": 45,
+      "name": "Metallicactuar"
+     }
+    ],
+    "learn": null
+   },
+   {
+    "recipient": {
+     "level": 45,
+     "name": "Sahagin Prince"
+    },
+    "donors": [
+     {
+      "level": 29,
+      "name": "Narasimha"
+     }
+    ],
+    "learn": null
+   }
+  ],
+  "has_remaining_slots": false,
+  "target": {
+   "level": 45,
+   "name": "Sahagin Prince"
+  }
+ }
+]

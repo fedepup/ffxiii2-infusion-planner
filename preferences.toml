@@ -1,0 +1,45 @@
+# Preferences for the infusion planner (python -m ffxiii_infusion plan ...).
+# Command line flags override these values; delete a line to get the built-in default.
+# Another file: --prefs FILE; none at all: --no-prefs.
+
+# What "best plan" means:
+#   "effort"    = least estimated game time to catch and level the monsters (default)
+#   "infusions" = fewest infusions, whatever the monsters cost
+objective = "effort"
+
+# Soft filters. A monster outside them is still used when it is the only one that can hand over a wanted
+# ability (the plan says so in its notes).
+max_level = 55            # avoid donors that must be levelled above this (0 = no limit)
+min_tame_rate = 10        # avoid monsters with a lower tame rate, in % (0 = no limit)
+avoid_time_gated = true   # avoid monsters fought again only by closing the Time Gate
+                          # (Academia 500 AF's Xolotl, Miquiztli, Tezcatlipoca, Apkallu, ...)
+
+# Monsters exempt from the filters above. Fencer is time-gated but easy to catch: delete it from this
+# list if replaying its area is too boring.
+allow = ["Fencer"]  #"Fencer"
+
+# Monsters never to use, whatever the filters say (e.g. exclude = ["Fencer", "Nekton"]).
+exclude = [] #"white Chocobo"
+
+# Carriers: easy monsters that hand over nothing (their only passives are red-locked), used as empty
+# workbenches. You can hold only one of each monster at a time, so a second Yeoman cannot be infused into
+# a Yeoman: the first Yeoman's passives go into a carrier, then the second Yeoman joins them there.
+# Both below live in Archylte Steppe ??? AF (Chocobo Lv. 1: 9 free slots, tame 100%; Goblin Lv. 1: 9 free
+# slots, tame 30%). Others that work at Lv. 1: Bunkerbeast, Koboldroid Yin, Silver Lobo (10 free slots).
+carriers = ["Goblin", "Silver Lobo"]
+
+# Effort of travelling: a monster that lives in none of these areas costs travel_cost more (a trip through
+# the Historia Crux; tame rate 10% costs 10, so 5 is about half a crystal hunt). A prefix is enough
+# ("Archylte Steppe"). home_areas = [] or travel_cost = 0 switches it off.
+home_areas = ["Archylte Steppe ??? AF"]
+travel_cost = 5
+
+# What you own and what you are willing to consume.
+allow_unique = false      # one-of-a-kind monsters (guide section 08)
+allow_dlc = false         # DLC monsters
+valfodr_dlc = false       # the Perpetual Battlefield DLC (special monsters farmable from Valfodr)
+
+# Search.
+alternatives = 3          # plans to show
+time_limit = 20           # seconds; a longer search may find cheaper plans
+max_infusions = 24

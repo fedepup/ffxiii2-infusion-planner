@@ -1,0 +1,153 @@
+id,name,effect,rank_normal,rank_yellow,type_group,infusable,notes
+1,Resist Elements +30%,Increases all elemental resistances by 30%.,9,18,Resist Elements,1,
+2,Auto-Haste,Bestows Haste for 60 seconds at the start of battle.,9,18,Auto-Haste,1,
+3,Auto-Tetradefense,"Bestows Protect, Shell, Veil, and Vigilance for 30 seconds at the start of battle.",9,18,Auto-Tetradefense,1,
+4,HP +30%,Increases maximum HP by 30%.,8,17,HP,1,
+5,Resilience +40%,Increases all status ailment resistances by 40%.,8,17,Resilience,1,
+6,Auto-Vigilance,Bestows Vigilance for 60 seconds at the start of battle.,8,17,Auto-Vigilance,1,
+7,Critical: Haste,Bestows Haste for 120 seconds when HP reaches critical condition.,8,17,Critical: Haste,1,
+8,Critical: Tetradefense,"Bestows Protect, Shell, Veil, and Vigilance for 60 seconds the first time HP reaches critical condition.",8,17,Critical: Tetradefense,1,
+9,Rapid Recovery,Reduces the duration of status ailments by 25%.,8,17,Rapid Recovery,1,
+10,HP +25%,Increases maximum HP by 25%.,7,16,HP,1,
+11,Strength +35%,Increases Strength by 35%.,7,16,Strength,1,
+12,Magic +35%,Increases Magic by 35%.,7,16,Magic,1,
+13,Resist Physical +36%,Increases physical resistance by 36%.,7,16,Resist Physical,1,
+14,Resist Magic +36%,Increases magic resistance by 36%.,7,16,Resist Magic,1,
+15,Resist Elements +20%,Increases all elemental resistances by 20%.,7,16,Resist Elements,1,Effect inferred from Resist Elements +05% / +30%: this ability has no definition line in section 09.
+16,Resilience +20%,Increases all status ailment resistances by 20%.,7,16,Resilience,1,
+17,Auto-Bravery,Bestows Bravery for 60 seconds at the start of battle.,7,16,Auto-Bravery,1,
+18,Auto-Faith,Bestows Faith for 60 seconds at the start of battle.,7,16,Auto-Faith,1,
+19,Auto-Protect,Bestows Protect for 60 seconds at the start of battle.,7,16,Auto-Protect,1,
+20,Auto-Shell,Bestows Shell for 60 seconds at the start of battle.,7,16,Auto-Shell,1,
+21,Auto-Veil,Bestows Veil for 60 seconds at the start of battle.,7,16,Auto-Veil,1,
+22,Kill: Libra,"Casts Libra on a slain opponent, obtaining 100% of its Bestiary information.",7,16,Kill: Libra,1,
+23,Quick Stagger,Allows instant staggering of opponents with 90% of their Chain Gauges filled.,7,16,Quick Stagger,1,
+24,Role Resonance,Increases inflicted damage by 20% when all Roles in a Paradigm are the same.,7,16,Role Resonance,1,
+25,Strength +25%,Increases Strength by 25%.,6,15,Strength,1,
+26,Magic +25%,Increases Magic by 25%.,6,15,Magic,1,
+27,Resist Physical +26%,Increases physical resistance by 26%.,6,15,Resist Physical,1,
+28,Resist Magic +26%,Increases magic resistance by 26%.,6,15,Resist Magic,1,
+29,Resist Fire +53%,Increases Fire resistance by 53%.,6,15,Resist Fire,1,
+30,Resist Ice +53%,Increases Ice resistance by 53%.,6,15,Resist Ice,1,
+31,Resist Deprotect +66%,Increases Deprotect resistance by 66%.,6,15,Resist Deprotect,1,
+32,Resist Deshell +66%,Increases Deshell resistance by 66%.,6,15,Resist Deshell,1,
+33,Resist Slow +66%,Increases Slow resistance by 66%.,6,15,Resist Slow,1,
+34,Resist Poison +66%,Increases Poison resistance by 66%.,6,15,Resist Poison,1,
+35,Resist Imperil +66%,Increases Imperil resistance by 66%.,6,15,Resist Imperil,1,
+36,Resist Curse +66%,Increases Curse resistance by 66%.,6,15,Resist Curse,1,
+37,Resist Pain +66%,Increases Pain resistance by 66%.,6,15,Resist Pain,1,
+38,Resist Fog +66%,Increases Fog resistance by 66%.,6,15,Resist Fog,1,
+39,Resist Dispel +66%,Increases Dispel resistance by 66%.,6,15,Resist Dispel,1,
+40,Critical: Vigilance,Bestows Vigilance for 120 seconds when HP reaches critical condition.,6,15,Critical: Vigilance,1,
+41,Critical: Power Surge II,Boosts Strength and Magic by 40% for as long as HP remains in critical condition.,6,15,Critical: Power Surge,1,
+42,Critical: Shield II,Boosts physical and magic resistance by 30% for as long as HP remains in critical condition.,6,15,Critical: Shield,1,
+43,Gilfinder II,Increases the sum of gil earned after a battle by 50%.,6,15,Gilfinder,1,
+44,Item Collector,Increases the odds of obtaining rare items after battle by 120%.,6,15,Item Collector,1,
+45,Siphon Boost II,"Multiplies ATB Gauge recovery from -siphon abilities, Attack: ATB Charge, Attack: ATB Charge II, and Kill: ATB Charge by 2.",6,15,Siphon Boost,1,
+46,Chain Bonus Boost II,Boosts the base Chain Bonus value gained by attacking an opponent by 02% before resistances are taken into account.,6,15,Chain Bonus Boost,1,
+47,Stagger Maintenance II,Extends the duration for which opponents remained staggered by 30%.,6,15,Stagger Maintenance,1,
+48,Improved Guard II,Enhances the effectiveness of Mediguard and Steelguard by 16%.,6,15,Improved Guard,1,
+49,Improved Counter II,Boosts the effectiveness of counterattack abilities by 80%.,6,15,Improved Counter,1,
+50,Improved Cure II,Enhances the restorative effects of Cure spells by 20%.,6,15,Improved Cure,1,
+51,Improved Raise II,Boosts HP restored to allies by Raise by 100%.,6,15,Improved Raise,1,
+52,Attack: ATB Charge II,Recharges 20% of an ATB Gauge segment each time an opponent is attacked.,6,15,Attack: ATB Charge,1,
+53,First Strike,Fully charges the ATB Gauge prior to battle.,6,15,ATB Advantage / First Strike,1,
+54,Feral Speed II,Increases the Feral Link Gauge charge rate by 40%.,6,15,Feral Speed,1,
+55,Ally KO: Power Surge II,Boosts Strength and Magic by 130% for each KO'd ally.,6,15,Ally KO: Power Surge,1,
+56,Hindrance,Reduces physical damage dealt to opponents by 30%.,6,15,Hindrance,1,
+57,Fettered Magic,Reduces magic damage dealt to opponents by 30%.,6,15,Fettered Magic,1,
+58,Strength +20%,Increases Strength by 20%.,5,14,Strength,1,
+59,Magic +20%,Increases Magic by 20%.,5,14,Magic,1,
+60,Resist Fire +45%,Increases Fire resistance by 45%.,5,14,Resist Fire,1,
+61,Resist Ice +45%,Increases Ice resistance by 45%.,5,14,Resist Ice,1,
+62,Resist Lightning +45%,Increases Lightning resistance by 45%.,5,14,Resist Lightning,1,
+63,Resist Wind +45%,Increases Wind resistance by 45%.,5,14,Resist Wind,1,
+64,Resist Elements +05%,Increases all elemental resistances by 05%.,5,14,Resist Elements,1,
+65,Resilience +10%,Increases all status ailment resistances by 10%.,5,14,Resilience,1,
+66,Critical: Bravery,Bestows Bravery for 120 seconds when HP reaches critical condition.,5,14,Critical: Bravery,1,
+67,Critical: Faith,Bestows Faith for 120 seconds when HP reaches critical condition.,5,14,Critical: Faith,1,
+68,Critical: Protect,Bestows Protect for 120 seconds when HP reaches critical condition.,5,14,Critical: Protect,1,
+69,Critical: Shell,Bestows Shell for 120 seconds when HP reaches critical condition.,5,14,Critical: Shell,1,
+70,Critical: Veil,Bestows Veil for 120 seconds when HP reaches critical condition.,5,14,Critical: Veil,1,
+71,Critical: Power Surge,Boosts Strength and Magic by 20% for as long as HP remains in critical condition.,5,14,Critical: Power Surge,1,
+72,Critical: Shield,Boosts physical and magic resistance by 15% for as long as HP remains in critical condition.,5,14,Critical: Shield,1,
+73,Siphon Boost,"Multiplies ATB Gauge recovery from -siphon abilities, Attack: ATB Charge, Attack: ATB Charge II, and Kill: ATB Charge by 1.5.",5,14,Siphon Boost,1,
+74,Chain Bonus Boost,Boosts the base Chain Bonus value gained by attacking an opponent by 01% before resistances are taken into account.,5,14,Chain Bonus Boost,1,
+75,Stagger Maintenance,Extends the duration for which opponents remained staggered by 10%.,5,14,Stagger Maintenance,1,
+76,Improved Guard,Enhances the effectiveness of Mediguard and Steelguard by 08%.,5,14,Improved Guard,1,
+77,Improved Ward,Enhances the effectiveness of Deathward and Fringeward by 08%.,5,14,Improved Ward,1,
+78,Improved Counter,Boosts the effectiveness of counterattack abilities by 40%.,5,14,Improved Counter,1,
+79,Defense Maintenance,Extends the duration of defensive buffs by 40%.,5,14,Defense Maintenance,1,
+80,Improved Cure,Enhances the restorative effects of Cure spells by 10%.,5,14,Improved Cure,1,
+81,Improved Raise,Boosts HP restored to allies by Raise by 50%.,5,14,Improved Raise,1,
+82,Attack: ATB Charge,Recharges 10% of an ATB Gauge segment each time an opponent is attacked.,5,14,Attack: ATB Charge,1,
+83,Kill: ATB Charge,Restores 50% of an ATB Gauge segment each time an opponent is defeated.,5,14,Kill: ATB Charge,1,
+84,ATB Advantage,Charges a single ATB Gauge segment prior to battle.,5,14,ATB Advantage / First Strike,1,
+85,Ally KO: Power Surge,Boosts Strength and Magic by 110% for each KO'd ally.,5,14,Ally KO: Power Surge,1,
+86,Jungle Law,"Increases inflicted damage by 20% against opponents with less HP than self, or reduces inflicted damage by 20% against opponents with more HP.",5,14,Jungle Law,1,
+87,HP +16%,Increases maximum HP by 16%.,4,13,HP,1,
+88,Strength +16%,Increases Strength by 16%.,4,13,Strength,1,
+89,Magic +16%,Increases Magic by 16%.,4,13,Magic,1,
+90,Resist Deprotect +44%,Increases Deprotect resistance by 44%.,4,13,Resist Deprotect,1,
+91,Resist Deshell +44%,Increases Deshell resistance by 44%.,4,13,Resist Deshell,1,
+92,Resist Slow +44%,Increases Slow resistance by 44%.,4,13,Resist Slow,1,
+93,Resist Poison +44%,Increases Poison resistance by 44%.,4,13,Resist Poison,1,
+94,Resist Imperil +44%,Increases Imperil resistance by 44%.,4,13,Resist Imperil,1,
+95,Resist Curse +44%,Increases Curse resistance by 44%.,4,13,Resist Curse,1,
+96,Resist Pain +44%,Increases Pain resistance by 44%.,4,13,Resist Pain,1,
+97,Resist Fog +44%,Increases Fog resistance by 44%.,4,13,Resist Fog,1,
+98,Resist Dispel +44%,Increases Dispel resistance by 44%.,4,13,Resist Dispel,1,
+99,Item Scavenger II,Increases the odds of obtaining items after battle by 50%.,4,13,Item Scavenger,1,
+100,Pack Mentality,Increases inflicted damage by 30% when all monsters in the Paradigm Pack share the same Crystarium Constellation.,4,13,Pack Mentality,1,
+101,Resist Physical +15%,Increases physical resistance by 15%.,3,12,Resist Physical,1,
+102,Resist Magic +15%,Increases magic resistance by 15%.,3,12,Resist Magic,1,
+103,Resist Fire +33%,Increases Fire resistance by 33%.,2,11,Resist Fire,1,
+104,Resist Ice +33%,Increases Ice resistance by 33%.,2,11,Resist Ice,1,
+105,Resist Lightning +33%,Increases Lightning resistance by 33%.,2,11,Resist Lightning,1,
+106,Resist Wind +33%,Increases Wind resistance by 33%.,2,11,Resist Wind,1,
+107,HP +10%,Increases maximum HP by 10%.,1,10,HP,1,
+108,Strength +10%,Increases Strength by 10%.,1,10,Strength,1,
+109,Magic +10%,Increases Magic by 10%.,1,10,Magic,1,
+110,Resist Physical +05%,Increases physical resistance by 05%.,1,10,Resist Physical,1,
+111,Resist Magic +05%,Increases magic resistance by 05%.,1,10,Resist Magic,1,
+112,Resist Fire +10%,Increases Fire resistance by 10%.,1,10,Resist Fire,1,
+113,Resist Ice +10%,Increases Ice resistance by 10%.,1,10,Resist Ice,1,
+114,Resist Lightning +10%,Increases Lightning resistance by 10%.,1,10,Resist Lightning,1,
+115,Resist Wind +10%,Increases Wind resistance by 10%.,1,10,Resist Wind,1,
+116,Resist Deprotect +10%,Increases Deprotect resistance by 10%.,1,10,Resist Deprotect,1,
+117,Resist Deshell +10%,Increases Deshell resistance by 10%.,1,10,Resist Deshell,1,
+118,Resist Slow +10%,Increases Slow resistance by 10%.,1,10,Resist Slow,1,
+119,Resist Poison +10%,Increases Poison resistance by 10%.,1,10,Resist Poison,1,
+120,Resist Imperil +10%,Increases Imperil resistance by 10%.,1,10,Resist Imperil,1,
+121,Resist Curse +10%,Increases Curse resistance by 10%.,1,10,Resist Curse,1,
+122,Resist Pain +10%,Increases Pain resistance by 10%.,1,10,Resist Pain,1,
+123,Resist Fog +10%,Increases Fog resistance by 10%.,1,10,Resist Fog,1,
+124,Resist Dispel +10%,Increases Dispel resistance by 10%.,1,10,Resist Dispel,1,
+125,Uncapped Damage,"Raises the cap on damage to 999,999.",,,Uncapped Damage,0,Always red-locked; cannot be infused. No rank in the guide.
+126,Enhanced Commando,Enhances the Commando Role Bonus by one Bonus Boost.,,,Enhanced Commando,0,Always red-locked; cannot be infused. No rank in the guide.
+127,Enhanced Sentinel,Enhances the Sentinel Role Bonus by one Bonus Boost.,,,Enhanced Sentinel,0,Always red-locked; cannot be infused. No rank in the guide.
+128,Feral Surge,"Bestows Bravery, Faith, Protect, Shell, Veil, and Vigilance for 60 seconds when the Feral Link Gauge completely fills.",,,Feral Surge,0,Always red-locked; cannot be infused. No rank in the guide.
+129,Feral Fatigue,"Inflicts Deprotect, Deshell, Imperil, and Daze for 30 seconds when Feral Link abilities are used.",,,Feral Fatigue,0,Always red-locked; cannot be infused. No rank in the guide.
+130,Leadenstrike,Reduces ATB Gauge recharge rate by 70%.,,,Leadenstrike,0,Always red-locked; cannot be infused. No rank in the guide.
+131,Ironstrike,Reduces ATB Gauge recharge rate by 40%.,,,Ironstrike,0,Always red-locked; cannot be infused. No rank in the guide.
+132,Weak Spot,Increases damage of attacks that target an opponent's vulnerability by 15%.,,,Weak Spot,0,Always red-locked; cannot be infused. No rank in the guide.
+133,Immovable MAX,Reduces the chance to have actions interrupted by an opponent's attacks by adding 15 to the Keep value.,,,Immovable,0,Always red-locked; cannot be infused. No rank in the guide.
+134,Immovable II,Reduces the chance to have actions interrupted by an opponent's attacks by adding 10 to the Keep value.,,,Immovable,0,Always red-locked; cannot be infused. No rank in the guide.
+135,Pressure II,Increases the chance to interrupt an opponent's actions when attacking by adding 10 to the Cut value.,,,Pressure,0,Always red-locked; cannot be infused. No rank in the guide.
+136,Improved Ward II,Enhances the effectiveness of Deathward and Fringeward by 16%.,,,Improved Ward,0,Always red-locked; cannot be infused. No rank in the guide.
+137,Augment Maintenance II,Extends the duration of offensive buffs by 80%.,,,Augment Maintenance,0,Always red-locked; cannot be infused. No rank in the guide.
+138,Defense Maintenance II,Extends the duration of defensive buffs by 80%.,,,Defense Maintenance,0,Always red-locked; cannot be infused. No rank in the guide.
+139,Improved Debuffing II,Boosts the success rate of debuffing abilities by 40%.,,,Improved Debuffing,0,Always red-locked; cannot be infused. No rank in the guide.
+140,Improved Debilitation II,Boosts the success rate of debilitation abilities by 40%.,,,Improved Debilitation,0,Always red-locked; cannot be infused. No rank in the guide.
+141,Augment Maintenance,Extends the duration of offensive buffs by 40%.,,,Augment Maintenance,0,Always red-locked; cannot be infused. No rank in the guide.
+142,Improved Debuffing,Boosts the success rate of debuffing abilities by 20%.,,,Improved Debuffing,0,Always red-locked; cannot be infused. No rank in the guide.
+143,Improved Debilitation,Boosts the success rate of debilitation abilities by 20%.,,,Improved Debilitation,0,Always red-locked; cannot be infused. No rank in the guide.
+144,Random: Nullify Ice,Nullifies Ice damage 05% of the time.,,,Random: Nullify Ice,0,Always red-locked; cannot be infused. No rank in the guide.
+145,Auto Enfire,Bestows Enfire for 120 seconds at the start of battle if an opponent has a Fire weakness.,,,Auto Enfire,0,Always red-locked; cannot be infused. No rank in the guide.
+146,Auto Enfrost,Bestows Enfrost for 120 seconds at the start of battle if an opponent has an Ice weakness.,,,Auto Enfrost,0,Always red-locked; cannot be infused. No rank in the guide.
+147,Auto Enthunder,Bestows Enthunder for 120 seconds at the start of battle if an opponent has a Lightning weakness.,,,Auto Enthunder,0,Always red-locked; cannot be infused. No rank in the guide.
+148,Auto Enaero,Bestows Enaero for 120 seconds at the start of battle if an opponent has a Wind weakness.,,,Auto Enaero,0,Always red-locked; cannot be infused. No rank in the guide.
+149,Perpetual Poison,,,,Perpetual Poison,0,Appears red-locked on monsters but has no definition or rank in section 09.
+150,Bonus CP,,,,Bonus CP,0,Appears red-locked on monsters but has no definition or rank in section 09.
+151,Resist Damage +05%,,,,Resist Damage,0,Appears red-locked on monsters but has no definition or rank in section 09.
+152,Feral Speed,,,,Feral Speed,0,Appears red-locked on monsters but has no definition or rank in section 09.

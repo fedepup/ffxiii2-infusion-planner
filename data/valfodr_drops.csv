@@ -1,0 +1,11 @@
+valfodr_level,drop_type,monster_id,drop_rate_pct
+1,normal,129,3.0
+1,rare,116,3.0
+15,normal,93,3.0
+15,rare,18,3.0
+45,normal,143,3.0
+45,rare,144,3.0
+70,normal,134,3.0
+70,rare,5,3.0
+99,normal,127,3.0
+99,rare,41,3.0

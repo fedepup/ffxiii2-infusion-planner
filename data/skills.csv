@@ -1,0 +1,129 @@
+skill_id,name
+1,Attack
+2,Ruin
+3,Area Sweep
+4,Powerchain
+5,Slow Chaser
+6,Scourge
+7,Ruinga
+8,Launch
+9,Blitz
+10,Vigilance Feeder
+11,Ravage
+12,Faultsiphon
+13,Bloodthirsty
+14,Blindside
+15,Bravery Feeder
+16,Stagger: Wound
+17,Deprotect Chaser
+18,Protect Feeder
+19,Lifesiphon
+20,Stagger: Drain
+21,Haste Feeder
+22,Armor Breaker
+23,Faith Feeder
+24,Smite
+25,Adrenaline
+26,Imperil Chaser
+27,Deshell Chaser
+28,Drain Attack
+29,Fog Chaser
+30,Poison Chaser
+31,Pain Chaser
+32,Curse Chaser
+33,Mind Piercer
+34,Shell Feeder
+35,Blizzard
+36,Froststrike
+37,Thunder
+38,Sparkstrike
+39,Aero
+40,Fire
+41,Fearsiphon
+42,Fira
+43,Blizzara
+44,Thundara
+45,Aerora
+46,Flamestrike
+47,Galestrike
+48,Ice Blitz
+49,Blizzaga
+50,Overwhelm
+51,Aeroga
+52,Aero Blitz
+53,Firaga
+54,Felflame
+55,Thundaga
+56,Felspark
+57,Felfrost
+58,Felgust
+59,Heat Blitz
+60,Electric Blitz
+61,Provoke
+62,Vendetta
+63,Steelguard
+64,Fringeward
+65,Challenge
+66,Element Guard
+67,Deathward
+68,Entrench
+69,Mediguard
+70,Imperil
+71,Curse
+72,Wound
+73,Dispel
+74,Imperilga
+75,Woundga
+76,Cursega
+77,Dispelga
+78,Deprotect II
+79,Imperil II
+80,Dispel II
+81,Fog II
+82,Deshell II
+83,Poison II
+84,Heavy Dispelga
+85,Heavy Poisonga
+86,Deprotect
+87,Deshell
+88,Endless Nightmare
+89,Heavy Imperilga
+90,Deprotectga
+91,Pain II
+92,Heavy Painga
+93,Heavy Deprotega
+94,Fog
+95,Deprotega
+96,Deshellga
+97,Heavy Cursega
+98,Heavy Fogga
+99,Pain
+100,Painga
+101,Poisonga
+102,Poison
+103,Curse II
+104,Heavy Deshellga
+105,Enfire
+106,Enfrost
+107,Enthunder
+108,Enaero
+109,Bravery
+110,Vigilance
+111,Veil
+112,Bravega
+113,Protect
+114,Faith
+115,Shell
+116,Veilga
+117,Endless Blessings
+118,Protectga
+119,Shellga
+120,Faithga
+121,Vigilaga
+122,Cure
+123,Raise
+124,Cheer
+125,Curasa
+126,Cura
+127,Esuna
+128,Esunada

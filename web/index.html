@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Scripts only from this site (no inline scripts or handlers); pictures may come from other sites. The worker
+       (worker.js), which loads Pyodide from cdn.jsdelivr.net, is not covered by the page's policy. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Plan monster infusions for Final Fantasy XIII-2: choose a monster and its passive abilities, get the infusion order.">
+  <title>FFXIII-2 Infusion Planner</title>
+  <link rel="icon" type="image/svg+xml" href="data/logo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" data-view="planner"><span class="brand-banner"><img src="data/logo-banner.svg" alt="FFXIII-2 Infusion Planner"></span></a>
+  <nav aria-label="Pages">
+    <button type="button" data-view="planner" aria-current="page">Planner</button>
+    <button type="button" data-view="prefs">Preferences</button>
+    <button type="button" data-view="help">Help</button>
+  </nav>
+  <div id="engine" class="engine loading" role="status" aria-live="polite">Python: loading…</div>
+</header>
+
+<main id="view-planner" class="view planner">
+  <section class="panel left" aria-labelledby="h-target">
+    <h2 id="h-target">Target</h2>
+    <div class="mcard">
+      <button type="button" class="mimg" id="target-img" aria-label="Monster information"></button>
+      <div class="mcard-body">
+        <button type="button" class="linklike mname" id="target-name" aria-label="Monster information">No monster chosen</button>
+        <div class="msub" id="target-sub">Choose the monster to infuse.</div>
+        <button type="button" class="btn" id="choose-target">Choose monster…</button>
+      </div>
+    </div>
+    <div class="level" id="level-box" hidden>
+      <label for="level-num">Level</label>
+      <input type="range" id="level-range" min="1" max="99" aria-label="Level slider">
+      <input type="number" id="level-num" min="1" max="99" inputmode="numeric">
+      <span class="muted" id="level-max"></span>
+    </div>
+    <div class="table-head" id="target-head" hidden>
+      <span>Final abilities</span>
+      <span class="muted" id="target-count"></span>
+    </div>
+    <ol class="slots" id="target-rows" aria-label="Target passive abilities"></ol>
+    <div class="row-actions" id="target-actions" hidden>
+      <button type="button" class="btn small" id="sort-rank">Sort by rank</button>
+      <button type="button" class="btn small" id="reset-natives">Reset to natives</button>
+      <button type="button" class="btn small" id="clear-free">Clear free rows</button>
+    </div>
+    <p class="hint" id="target-hint" hidden>Tap an ability name for its details; ✎ chooses the ability you want in that
+      row, ✕ empties it (an empty row accepts anything). Red-locked rows are fixed by the monster's level.</p>
+    <ul class="issues" id="target-issues"></ul>
+  </section>
+
+  <section class="panel middle" aria-label="Search">
+    <button type="button" id="generate" class="generate" disabled>
+      <span class="gen-icon" aria-hidden="true">▶</span>
+      <span class="gen-text">Generate</span>
+    </button>
+    <div id="run-info" class="run-info" aria-live="polite"></div>
+    <button type="button" id="cancel" class="btn small" hidden>Cancel</button>
+    <div class="prefs-summary" id="prefs-summary"></div>
+  </section>
+
+  <section class="panel right" aria-labelledby="h-result">
+    <h2 id="h-result">Infusion plan</h2>
+    <div id="result">
+      <p class="empty-state">Choose a target and its abilities, then press <b>Generate</b>.</p>
+    </div>
+  </section>
+</main>
+
+<main id="view-prefs" class="view prefs" hidden>
+  <div class="prefs-wrap">
+    <h2>Preferences</h2>
+    <p class="muted">The same settings as <code>preferences.toml</code> of the command line tool. They are saved in this
+      browser; download them as a file, or load one.</p>
+    <form id="prefs-form" autocomplete="off"></form>
+    <div class="prefs-buttons">
+      <button type="button" class="btn" id="prefs-download">Download preferences.toml</button>
+      <label class="btn">Load a file…<input type="file" id="prefs-file" accept=".toml,text/plain" hidden></label>
+      <button type="button" class="btn" id="prefs-reset">Reset to defaults</button>
+    </div>
+    <details class="toml-box">
+      <summary>Edit as text (preferences.toml)</summary>
+      <textarea id="prefs-text" spellcheck="false" rows="22" aria-label="preferences.toml"></textarea>
+      <div class="prefs-buttons">
+        <button type="button" class="btn" id="prefs-apply">Apply text</button>
+        <span class="muted" id="prefs-text-msg"></span>
+      </div>
+    </details>
+  </div>
+</main>
+
+<main id="view-help" class="view help" hidden>
+  <div class="prefs-wrap">
+    <h2>How to use it</h2>
+    <ol>
+      <li><b>Choose a monster</b> and its level (the maximum by default). The table fills with the passive abilities it
+        has at that level, in the game's order.</li>
+      <li><b>Set the final abilities</b>: ✎ picks the ability you want in a row, ✕ empties a row (an empty row accepts
+        any leftover). Red-locked (RL) abilities come with the monster and cannot be removed; some can be upgraded to a
+        higher tier.</li>
+      <li><b>Generate</b>: the planner searches for the infusion order. It runs in your browser (Python compiled to
+        WebAssembly), so the first visit downloads about 6 MB (cached afterwards); the search lasts up to the time limit set in the
+        preferences.</li>
+      <li><b>Follow the plan</b>: gather the monsters listed at the levels shown, then infuse in the order given. The
+        step viewer shows every monster's passive list before and after each infusion.</li>
+    </ol>
+    <h3>Locks and ranks</h3>
+    <p><span class="badge rk">5</span> rank of an ability; higher ranks are listed first and stay when the list
+      overflows. <span class="badge yl">YL</span> yellow lock: the ability counts as rank + 9, it is kept and cannot be
+      replaced. <span class="badge rl">RL</span> red lock: learned by the monster, never handed over and never lost.
+      A monster holds at most 10 passive abilities, red locks included.</p>
+    <h3>Effort</h3>
+    <p>With the "least effort" objective the planner prefers plans that are quick to play: an easy monster costs less
+      than a rare one, low levels less than high ones, monsters in your home areas less than monsters far away.
+      The figures are rough game-time estimates: catching costs 100 / tame rate (×3 rare, ×2 Rift Beast, ×4 if it is
+      fought again only by closing the Time Gate, ×5 DLC), levelling 2 + (level / 10)², travel the travel cost.</p>
+    <h3>Filters</h3>
+    <p>Monsters above the level limit, with a low tame rate or time-gated are avoided, unless they are the only ones
+      that hand over a wanted ability: the plan then says so in its notes. Monsters in the "exempt" list are never
+      avoided, those in the "never use" list never used.</p>
+    <h3>One of each monster</h3>
+    <p>You can hold only one of each monster at a time (Chocobos and a few special monsters excepted). When a plan needs
+      two of the same monster, it parks the first one's abilities in a <i>carrier</i>, an easy monster with nothing to
+      hand over (preferences: carriers).</p>
+    <p class="muted">Data from the FFXIII-2 monster infusion guide. Monster pictures will be added later.</p>
+  </div>
+</main>
+
+<dialog id="dlg-picker" class="dlg picker" aria-labelledby="picker-title">
+  <form method="dialog" class="dlg-head">
+    <h3 id="picker-title">Choose</h3>
+    <button class="icon-btn" value="cancel" aria-label="Close">✕</button>
+  </form>
+  <div class="picker-tools">
+    <input type="search" id="picker-search" placeholder="Search…" aria-label="Search" autocomplete="off">
+    <select id="picker-sort" aria-label="Sort"></select>
+  </div>
+  <div class="picker-note" id="picker-note"></div>
+  <ul class="picker-list" id="picker-list" role="listbox" aria-labelledby="picker-title"></ul>
+</dialog>
+
+<dialog id="dlg-info" class="dlg info" aria-labelledby="info-title">
+  <form method="dialog" class="dlg-head">
+    <button type="button" class="icon-btn" id="info-back" aria-label="Back" hidden>◀</button>
+    <h3 id="info-title">Details</h3>
+    <button class="icon-btn" value="cancel" aria-label="Close">✕</button>
+  </form>
+  <div class="info-body" id="info-body"></div>
+</dialog>
+
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

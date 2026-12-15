@@ -1,0 +1,165 @@
+monster_id,name,description,damage_type,effect,damage_modifier,damage_modifier_note,charge_time_s,ps3_combo,xbox360_combo
+1,Abyssal Breath,Inflicts long-lasting status ailments on target and nearby opponents.,Magic,"5 Hits, Deprotect, Deshell, Wound",1.8,,108,Square,X
+2,Bellow,Enhances all allies' attributes.,Magic,"Heal, Bravery, Protect, Shell",,,150,X,A
+3,1000 Needles,Inflicts fixed amount of physical damage on target.,Physical,"1 Hit, Fixed Damage",,,180,X,A
+4,Piercing Rain,Inflicts fixed amount of physical damage on target and nearby opponents.,Physical,"1 Hit, Fixed Damage, Debuff",2.2,,180,"L-up, L-up, L-down, L-down, X, X, L-down, L-up","L-up, L-up, L-down, L-down, A, A, L-down, L-up"
+5,Meteorite,Inflicts physical damage on target.,Physical,"1 Hit, Attack",3.0,,165,"L-up, L-up, L-down","L-up, L-up, L-down"
+6,Kweh,Inflicts physical damage on target.,Physical,"6 Hits, Attack",3.0,,205,"Circle, Circle, Square","B, B, X"
+7,Refreshing Rain,Restores HP to all allies.,Magic,"Heal, Esuna, Veil",4.0,,120,,
+8,Slurp,Inflicts physical damage and debuffing ailments on target.,Physical,"1 Hit, Attack, Deprotect",2.8,,150,"Circle, Circle, X","B, B, A"
+9,Hateful Gouge,Inflicts physical damage and debuffing ailments on target.,Physical,"1 Hit, Attack, Curse, Deprotect, Imperil, Slow",2.5,,200,X,A
+10,Orbital Battery,Inflicts Lightning-based physical damage on target.,Physical,"3 Hits, Lightning Attack",2.19,,120,Triangle,Y
+11,Flame Cyclone,Inflicts Fire-based magic damage on target and nearby opponents.,Magic,"8 Hits, Fire Attack",6.0,,120,Square (rep) [or] Circle (rep),X (rep) [or] B (rep)
+12,Twin Fists,Inflicts physical damage on target.,Physical,"5 Hits, Attack",3.0,,165,"Circle, Square, Circle, Square, Triangle","B, X, B, X, Y"
+13,Twin Fists,Inflicts physical damage on target.,Physical,"5 Hits, Attack",3.0,,165,"L-left, L-right, L-down","L-left, L-right, L-down"
+14,Explosive Thrust,Inflicts physical damage on target and absorbs HP.,Physical,"1 Hit, Attack, Drain",2.4,,165,"L-right, L-down, L-left, L-left","L-right, L-down, L-left, L-left"
+15,Heel Kick,Inflicts physical damage on target.,Physical,"1 Hit, Attack",3.0,,165,"L-down, Circle","L-down, B"
+16,Twin Fists,Inflicts physical damage on target.,Physical,"5 Hits, Attack",3.0,,180,"Square, Circle, Triangle, X","X, B, Y, A"
+17,Goblin Rush,Inflicts physical damage on target.,Physical,"13 Hits, Attack",3.0,,165,"Circle, X","B, A"
+18,Kweh,Inflicts physical damage on target.,Physical,"6 Hits, Attack",3.0,,205,"L-down, L-right, L-right, L-up, L-left, L-left, L-left, L-left","L-down, L-right, L-right, L-up, L-left, L-left, L-left, L-left"
+19,Sonic Fangs,Inflicts physical damage on target.,Physical,"3 Hits, Attack",3.0,,165,"Square, Circle","X, B"
+20,Second Nailgun,Inflicts physical damage and launches target into the air.,Physical,"6 Hits, Attack",3.0,,165,"L-right, L-down, L-left, L-up","L-right, L-down, L-left, L-up"
+21,Shell Spin,Inflicts physical damage on target and nearby opponents.,Physical,"2 Hits, Attack",2.2,,135,Square,X
+22,Sonic Fangs,Inflicts physical damage on target.,Physical,"3 Hits, Attack",3.0,,165,"X, Triangle, X","A, Y, A"
+23,Sniping Thrust,Inflicts physical damage on target.,Physical,"5 Hits, Attack",2.5,,165,"L-down, L-left, X","L-down, L-left, A"
+24,Black Hole,"Inflicts magic damage on target and nearby opponents, knocking them backwards.",Magic,"5 Hits, Attack, Deprotect",4.2,,120,X (rep),A (rep)
+25,Hit-and-Run,Inflicts physical damage on target and nearby opponents.,Physical,"1 Hit, Attack, Wound",2.2,,150,L (clockwise),L (clockwise)
+26,Spit,Inflicts physical damage on target and nearby opponents.,Physical,"1 Hit, Attack",2.2,,120,"L-up, L-up, L-right, L-down","L-up, L-up, L-right, L-down"
+27,Batter Up,"Inflicts physical damage to target and nearby opponents, launching them into the air.",Physical,"1 Hit, Attack",2.2,,120,"L-down, L-down, L-down, L-left","L-down, L-down, L-down, L-left"
+28,Goblin Rush,Inflicts physical damage on target.,Physical,"13 Hits, Attack",2.4,,165,"Circle, Circle, X","B, B, A"
+29,Diving Strike,Inflicts physical damage on target.,Physical,"1 Hit, Attack",3.0,,165,"L-left, L-left, L-up","L-left, L-left, L-up"
+30,Dual Bolt,Inflicts Lightning-based damage on target.,Physical,"2 Hits, Lightning Attack",3.0,,165,"L-left, L-right, Triangle","L-left, L-right, Y"
+31,Sunder,Inflicts physical damage on target and nearby opponents.,Physical,"2 Hits, Attack",2.2,,120,"L-up, L-up, L-right, L-down","L-up, L-up, L-right, L-down"
+32,Spinning Slice,Inflicts physical damage on target and nearby opponents.,Physical,"2 Hits, Attack, Wound",1.7,,120,"L-right, L-down","L-right, L-down"
+33,Kweh,Inflicts physical damage on target.,Physical,"6 Hits, Attack",3.0,,205,"L-left, Circle, L-left, Circle","L-left, B, L-left, B"
+34,Slurp,Inflicts physical damage and debuffing ailments on target.,Physical,"1 Hit, Attack, Deprotect",2.8,,150,X,A
+35,Missle Hatch,Inflicts Fire-based damage on target.,Physical,"4 Hits, Fire Attack",2.2,,120,"L-left, L-right, L-up, L-down, X, X, X, X, L-up","L-left, L-right, L-up, L-down, A, A, A, A, L-up"
+36,Hundred Fists,Inflicts physical damage on target.,Physical,"19 Hits, Attack",3.04,,165,"Circle (rep), X","B (rep), A"
+37,War Dance,Inflicts physical damage on target.,Physical,"6 Hits, Attack",3.0,,165,"Circle, Circle, X","B, B, A"
+38,Fresh Breath,Inflicts physical damage on target and nearby opponents.,Physical,"2 Hits, Attack",2.2,,120,"L-right, L-down, L-down","L-right, L-down, L-down"
+39,Crippling Surge,Inflicts debuffing ailments on target and nearby opponents.,Magic,"1 Hit, Deprotect, Deshell, Imperil",0.35,,108,"L-down, L-left, L-right, L-up","L-down, L-left, L-right, L-up"
+40,Ultimate Grudge,Removes status ailments from self and inflicts debilitating ailments on target and nearby opponents.,Magic,"2 Hits, Esuna, Curse, Dispel, Fog",1.8,,180,"L-up, L-up, L-left, L-right","L-up, L-up, L-left, L-right"
+41,Zantetsuken,Inflicts physical damage on target and nearby opponents.,Physical,"1 Hit, Attack",2.2,,265,"L-left, L-right, L-down, Circle","L-left, L-right, L-down, B"
+42,Sonic Fangs,Inflicts physical damaage on target.,Physical,"3 Hits, Attack",3.0,,165,"L-left, L-left, L-right","L-left, L-left, L-right"
+43,Sniping Thrust,Inflicts physical damage on target.,Physical,"5 Hits, Attack",2.5,,165,"L-right, L-down, L-left, L-left","L-right, L-down, L-left, L-left"
+44,Spinning Step,Inflicts physical damage on target and nearby opponents.,Physical,"5 Hits, Attack",2.2,,120,"Circle, Square, Circle","B, X, B"
+45,Tail Whip,Inflicts physical damage and launches target into the air.,Physical,"1 Hit, Attack",2.2,,120,"L-right, L-down, L-left, L-up","L-right, L-down, L-left, L-up"
+46,Spinning Step,Inflicts physical damage on target and nearby opponents.,Physical,"5 Hits, Attack",2.2,,120,"L-left, L-left, L-right, L-left, L-right, L-right, L-right","L-left, L-left, L-right, L-left, L-right, L-right, L-right"
+47,Drill Bolt,Inflicts Lightning-based damage on target.,Physical,"5 Hits, Lightning Attack",3.0,,165,Square (rep),X (rep)
+48,Shred,Inflicts physical damage on target.,Physical,"7 Hits, Attack",3.0,,165,"L-left, Circle, L-left","L-left, B, L-left"
+49,Multicast,Inflicts magic damage on target.,Magic,"6 Hits, Attack",2.2,,135,"L-down, L-down, L-up, L-down","L-down, L-down, L-up, L-down"
+50,Refreshing Rain,Restores HP to all allies.,Magic,"Heal, Esuna, Regen, Veil",5.0,,150,,
+51,Kweh Kweh,Inflicts magic damage on target and nearby opponents.,Magic,"4 Hits, Attack",2.96,,180,"L-up, L-right, L-down, L-left","L-up, L-right, L-down, L-left"
+52,Elemental Overdrive,Inflicts magic damage on target and nearby opponents.,Magic,"1 Hit, Attack",2.2,,120,L-up,L-up
+53,Batter Up,"Deals physical damage to target and surrounding opponents, launching them into the air.",Physical,"1 Hit, Attack",2.2,,120,"L-down, L-down, L-down, L-left","L-down, L-down, L-down, L-left"
+54,Spirit Infusion,Enhances all allies' attributes.,Magic,"Heal, Faith, Protect, Shell",,,150,L-up,L-up
+55,Refreshing Rain,Restores HP to all allies.,Magic,"Heal, Esuna, Regen",2.0,,120,,
+56,Friendly Fire,Enhances all allies' attributes.,Magic,"Faith, Enthunder, Veil, Vigilance",,,150,"L-down, L-up","L-down, L-up"
+57,Friendly Fire,Enhances all allies' attributes.,Magic,"Faith, Enfrost, Veil, Vigilance",,,150,"X, X, Triangle, Circle","A, A, Y, B"
+58,Elemental Overdrive,Inflicts magic damage on target and nearby opponents.,Magic,"1 Hit, Attack",2.2,,120,L (clockwise),L (clockwise)
+59,Elemental Overdrive,Inflicts magic damage on target and nearby opponents.,Magic,"1 Hit, Attack",2.2,,120,"L-down, L-up, L-down, L-up","L-down, L-up, L-down, L-up"
+60,Drill Thrust,Inflicts physical damage on target.,Physical,"5 Hits, Attack",3.0,,165,L (counterclockwise),L (counterclockwise)
+61,Hundred Fists,Inflicts physical damage on target.,Physical,"19 Hits, Attack",2.66,,165,"Circle (rep), Triangle","B (rep), Y"
+62,Multicast,Inflicts magic damage on target.,Magic,"6 Hits, Attack",2.2,,135,X,A
+63,Onrush,Inflicts physical damage on target with the small possibility of inflicting a debuffing status ailment.,Physical,"1 Hit, Attack, Debuff",2.8,,150,"Circle, Circle, X","B, B, A"
+64,Giant Drop,Inflicts physical and magic damage on target and nearby opponents.,"Physical, Magic","2 Hits (1st Hit-Physical, 2nd Hit-Magic), Attack",0.1,", 1.0",135,X,A
+65,Elemental Overdrive,Inflicts magic damage on target and nearby opponents.,Magic,"1 Hit, Attack",2.2,,120,X (rep),A (rep)
+66,Giant Drop,Inflicts physical and magic damage on target and nearby opponents.,"Physical, Magic","2 Hits (1st Hit-Physical, 2nd Hit-Magic), Attack",0.1,", 1.0",135,"X, X, Triangle","A, A, Y"
+67,Multicast,Inflicts magic damage on target.,Magic,"6 Hits, Attack",2.2,,135,"L-right, L-down, L-left, L-left","L-right, L-down, L-left, L-left"
+68,Cleansing Overture,Removes status changes from all opponents and allies.,Magic,"Dispel, Esuna (all opponents and allies)",,,265,,
+69,Neo Goblin Rush,Inflicts physical damage on target.,Physical,"13 Hits, Attack",3.0,,165,"L-left, L-right, L-up","L-left, L-right, L-up"
+70,Spider Web,Inflicts magic damage and debuffing ailments on target.,Magic,"1 Hit, Attack, Deshell, Fog, Pain, Slow",2.8,,150,X,A
+71,Multicast,Inflicts magic damage on target.,Magic,"6 Hits, Attack",2.2,,135,"L-down, Circle, Circle, Circle","L-down, B, B, B"
+72,Spinning Jump,Inflicts magic damage on target and nearby opponents.,Magic,"2 Hits, Attack, Provoke",2.2,,120,L (clockwise),L (clockwise)
+73,Tornado,"Inflicts magic damage on target and surrounding opponents, launching them into the air.",Magic,"1 Hit, Attack",2.2,,120,"L-right, L-up, L-left, L-right","L-right, L-up, L-left, L-right"
+74,Refreshing Rain,Restores HP to all allies.,Magic,"Heal, Regen, Veil",1.0,,60,,
+75,High Dive,Inflicts Ice-based physical damage on target and Ice-based magic damage on nearby opponents.,"Pysical, Magic","2 Hits, Ice Attack",2.2,,120,"L-right, L-down, L-down, X","L-right, L-down, L-down, A"
+76,Cleansing Overture,Removes status changes from all opponents and allies.,Magic,"Dispel, Esuna (all opponents and allies)",,,265,,
+77,Elemental Overdrive,Inflicts magic damage on target and nearby opponents.,Magic,"1 Hit, Attack",2.2,,120,"Circle, Circle, X","B, B, A"
+78,Sniping Thrust,Inflicts physical damage on target.,Physical,"5 Hits, Attack",3.0,,165,"Circle, Square, Square","B, X, X"
+79,Onrush,Inflicts physical damage on target with the small possibility of inflicting a debuffing status ailment.,Physical,"1 Hit, Attack, Debuff",2.8,,150,"L-down, L-down, L-up, X","L-down, L-down, L-up, A"
+80,Multicast,Inflicts magic damage on target.,Magic,"6 Hits, Attack",2.2,,135,"Triangle, Circle, X or Square (rep)","Y, B, A or X (rep)"
+81,Multicast,Inflicts magic damage on target.,Magic,"6 Hits, Attack",2.2,,135,"L-down, Triangle","L-down, Y"
+82,Shell Spin,Inflicts physical damage on target and nearby opponents.,Physical,"2 Hits, Attack",2.2,,135,L (clockwise),L (clockwise)
+83,Shell Spin,Inflicts physical damage on target and nearby opponents.,Physical,"2 Hits, Attack",2.2,,135,"Circle, Circle, Circle, X","B, B, B, A"
+84,Hundred Fists,Inflicts physical damage on target.,Physical,"19 Hits, Attack",2.66,,180,"Circle (rep), X (rep)","B (rep), A (rep)"
+85,Spirit Infusion,Enhances all allies' attributes.,Magic,"Heal, Bravery, Protect, Shell, Veil, Vigilance",,,150,Triangle,Y
+86,Orbital Battery,Inflicts Lightning-based physical damage on target.,Physical,"3 Hits, Lightning Attack",2.19,,135,L-up,L-up
+87,Neo Goblin Rush,Inflicts physical damage on target.,Physical,"13 Hits, Attack",2.8,,180,"L-left, L-left, Circle","L-left, L-left, B"
+88,Daze,Inflicts physical damage on target and nearby opponents.,Physical,"9 Hits, Attack, Provoke",2.2,,165,L (clockwise),L (clockwise)
+89,Shell Spin,Inflicts physical damage on target and nearby opponents.,Physical,"2 Hits, Attack",2.2,,135,"L-right, L-down, L-left, L-left","L-right, L-down, L-left, L-left"
+90,Turbo Fist,Inflicts physical damage to surrounding opponents.,Physical,"7 Hits, Attack, Provoke",2.2,,135,L (clockwise),L (clockwise)
+91,Head Twister,"Inflicts Wind-based magic damage on surrounding opponents, lifting them into the air.",Magic,"1 Hit, Wind Attack, Provoke",2.2,,135,L-right,L-right
+92,Energy Wave,Inflicts Lightning-based magic damage on target and nearby opponents.,Magic,"1 Hit, Attack, Provoke",2.2,,135,X,A
+93,Kweh Kweh,Inflicts magic damage on target and nearby opponents.,Magic,"4 Hits, Attack, Provoke",3.76,,180,L (clockwise),L (clockwise)
+94,Raging Torrent,Inflicts magic damage on target and nearby opponents.,Magic,"1 Hit, Attack, Provoke, Curse, Fog, Pain, Debrave, Defaith",1.8,,120,X (rep),A (rep)
+95,Oscilating Wave,Inflicts magic damage on target and nearby opponents.,Magic,"3 Hits, Attack, Provoke",2.2,,135,"L-right, L-right, L-up","L-right, L-right, L-up"
+96,Multicast,Inflicts magic damage to target.,Magic,"6 Hits, Attack",2.0,,120,"L-left, Circle, Circle","L-left, B, B"
+97,Multicast,Inflicts magic damage on target.,Magic,6 Hits,2.0,,120,"L-down, L-down, L-up","L-down, L-down, L-up"
+98,Biohazard Injection,Inflicts physical damage and Poison on target.,Physical,"1 Hit, Attack, Poison",2.2,,150,"X, X, Triangle, Square","A, A, Y, X"
+99,Kweh Kweh,Inflicts magic damage on target and nearby opponents.,Magic,"4 Hits, Attack",2.28,,165,X (rep),A (rep)
+100,Refreshing Rain,Restores HP to all allies.,Magic,"Heal, Regen",2.0,,75,,
+101,Refreshing Rain,Restores HP to all allies.,Magic,"Heal, Esuna",2.0,,90,,
+102,Deathscythe,Inflicts physical damage on target.,Physical,"4 Hits, Attack",2.4,,150,L-left,L-left
+103,Biohazard Injection,Inflicts physical damage and Poison on target.,Physical,"1 Hit, Attack, Poison",2.2,,150,"Circle, Circle, X","B, B, A"
+104,Tail Whip,Inflicts physical damage and launches target into the air.,Physical,"1 Hit, Attack",1.7,,108,L-up,L-up
+105,Biohazard Injection,Inflicts physical damage and Poison on target.,Physical,"1 Hit, Attack, Poison",2.2,,150,X,A
+106,Precious Prayer,Restores HP to all allies.,Magic,"Heal, Protect, Shell",3.5,,150,"X, L-down, L-up","A, L-down, L-up"
+107,Goblin Rush,Inflicts physical damage on target.,Physical,"13 Hits, Attack",2.4,,150,"L-up, L-right, L-down, L-left, Triangle","L-up, L-right, L-down, L-left, Y"
+108,Hellstorm Bolt,Inflicts Lightning-based physical damage on target.,Physical,"1 Hit, Lightning Attack",2.2,,120,L-down,L-down
+109,Cleansing Overture,Removes status changes from all opponents and allies.,Magic,"Dispel, Esuna (all opponents and allies)",,,265,,
+110,Tail Whip,Inflicts physical damage and launches target into the air.,Physical,"1 Hit, Attack",1.7,,108,"X, X, Triangle","A, A, Y"
+111,Fresh Breath,Inflicts physical damage on target and nearby opponents.,Physical,"2 Hits, Attack",1.7,,108,"Circle, X, X, Triangle","B, A, A, Y"
+112,Multicast,Inflicts magic damage on target.,Magic,"6 Hits, Attack",2.0,,120,"Circle, Circle, X, Circle","B, B, A, B"
+113,Biohazard Injection,Inflicts physical damage and Poison on target.,Physical,"1 Hit, Attack, Poison",2.2,,150,"L-right, L-right, L-down","L-right, L-right, L-down"
+114,Deathscythe,Inflicts physical damage on target.,Physical,"4 Hits, Attack",2.4,,150,"L-left, L-down, L-up, Circle","L-left, L-down, L-up, B"
+115,Refreshing Rain,Restores HP to all allies.,Magic,"Heal, Esuna, Regen, Veil",4.0,,180,,
+116,Multicast,Inflicts magic damage on target.,Magic,"6 Hits, Attack",2.2,,135,"L-down, L-down, L-up, Triangle","L-down, L-down, L-up, Y"
+117,Disastrous Dance,Inflicts debuffing ailments on target and nearby opponents.,Magic,"1 Hit, Imperil, Pain, Slow",1.8,,120,"L (clockwise), L (counterclockwise), L (clockwise)","L (clockwise), L (counterclockwise), L (clockwise)"
+118,Kitty Clock,Inflicts physical damage on target.,Physical,"5 Hits, Attack",3.0,,180,X (rep),A (rep)
+119,Shred,Inflicts physical damage on target.,Physical,"7 Hits, Attack",2.38,,150,"Circle, Circle, X","B, B, A"
+120,Giant Drop,Inflicts magic damage on target and nearby opponents.,Magic,"2 Hits, Attack",2.0,,120,"L-down, L-up","L-down, L-up"
+121,Drill Flame,Inflicts Fire-based physical damage on target.,Physical,"5 Hits, Fire Attack",2.4,,150,"L-left, L-up, L-right, L-down","L-left, L-up, L-right, L-down"
+122,Giant Drop,Inflicts physical and magic damage on target and nearby opponents.,"Physical, Magic","2 Hits (1st Hit-Physical, 2nd Hit-Magic), Attack",0.1,", 1.0",90,Triangle,Y
+123,Tornado,"Inflicts magic damage on target and surrounding opponents, launching them into the air.",Magic,"1 Hit, Attack",1.1,,90,"Triangle, Circle, X","Y, B, A"
+124,Multicast,Inflicts magid damage on target.,Magic,"6 Hits, Attack",1.8,,90,L-up,L-up
+125,Fanatical Dance,Enhances all allies' attributes.,Magic,"Heal, Protect, Shell, Bravery, Faith, Veil, Vigilance",,,150,"Square, Circle, Square","X, B, X"
+126,Neo Goblin Rush,Inflicts physical damage on target.,Physical,"13 Hits, Attack",1.5,,90,"Triangle, Square, X, Circle, L-up","Y, X, A, B, L-up"
+127,Hop,Inflicts magic damage on target and nearby opponents.,Magic,"4 Hits, Attack",1.12,,90,"Triangle, Square, X, Circle","Y, X, A, B"
+128,Giant Drop,Inflicts physical and magic damage on target and nearby opponents.,"Physical, Magic","2 Hits (1st Hit-Physical, 2nd Hit, Magic), Attack",1.1,,90,"Circle, Circle, Triangle","B, B, Y"
+129,Giant Drop,Inflicts physical and magic damage on target and nearby opponents.,"Physical, Magic","2 Hits (1st Hit-Physical, 2nd Hit-Magic), Attack",1.1,,90,"L-right, L-up, L-up, L-down","L-right, L-up, L-up, L-down"
+130,Sonic Fangs,Inflicts physical damage on target.,Physical,"3 Hits, Attack",1.5,,90,X (rep),A (rep)
+131,Precious Prayer,Restores HP to all allies.,Magic,"Heal, Bravery, Faith",3.5,,150,L (clockwise),L (clockwise)
+132,Mimicking Screech,Strips enhancements from opponents and confers Bravery on allies.,Physical,"4 Hits, Dispel, Bravery (only on Serah and Noel)",1.8,,205,"Circle, Circle, X, Triangle","B, B, A, Y"
+133,Terra Fantasy,Restores HP to all allies.,Magic,"Heal, Esuna",6.0,,205,"Circle, L-down, L-down, X","B, L-down, L-down, A"
+134,Meteorite,Inflicts physical damage on targets.,Physical,"1 Hit, Attack",1.5,,90,L (clockwise),L (clockwise)
+135,High Dive,Inflicts Ice-based physical damage on target and Ice-based magic damage on nearby opponents.,"Physical, Magic","2 Hits, Ice Attack",1.1,,90,"L-down, L-up","L-down, L-up"
+136,Kweh Kweh,Inflicts magic damage on target and nearby opponents.,Magic,"4 Hits, Attack",1.1,,150,"L-left, L-left, Circle","L-left, L-left, B"
+137,Abyssal Breath,Inflicts long-lasting status ailments on target and nearby opponents.,Magic,"5 Hits, Deprotect, Deshell, Imperil, Wound",1.08,,100,"X, X, Circle","A, A, B"
+138,Explosive Trigger,Inflicts magic damage on target and nearby opponents.,Magic,"1 Hit, Attack",1.5,,90,"Square (rep), Circle (rep)","X (rep), B (rep)"
+139,Shred,Inflicts physical damage on target.,Physical,"7 Hits, Attack",1.47,,90,"L (clockwise), L (counterclockwise)","L (clockwise), L (counterclockwise)"
+140,Sniping Thrust,Inflicts physical damage on target.,Physical,"5 Hits, Attack",1.5,,90,L-left,L-left
+141,Fanatical Dance,Enhances all allies' attributes.,Magic,"Heal, Protect, Shell, Bravery, Faith, Veil, Vigilance",,,150,"L-right, L-left, L-right","L-right, L-left, L-right"
+142,Hypnotic Dance,Inflicts debilitating ailments on target and nearby opponents,Magic,"3 Hits, Curse, Fog, Imperil, Pain",1.8,,180,,
+143,Uplift,"Restores HP to all allies and grants Reraise, which allows targets to revive from KO.",Magic,"Heal, Reraise, Vigilance",7.77,,910,"L-up, L-down, L-up, L-down, L-left, L-right, L-up","L-up, L-down, L-up"
+144,Hypnotic Dance,Inflicts debilitating ailments on target and nearby opponents.,Magic,"3 Hits, Curse, Fog, Imperil, Pain",1.8,,180,,
+145,Kitty Clock,Inflicts physical damage on target.,Physical,"5 Hits, Attack",3.0,,180,"Triangle, Square","Y, X"
+146,Slurp,Inflicts physical damage and debuffing ailments on target.,Physical,"1 Hit, Attack, Fog, Pain",2.8,,150,"L-right, L-down, L-left, L-left","L-right, L-down, L-left, L-left"
+147,Explosive Thrust,Inflicts physical damage on target and absorbs HP.,Physical,"1 Hit, Attack, Drain",2.4,,165,L-up,L-up
+148,Hyper Rescue,Restores HP to all allies.,Magic,Heal,3.0,,90,,
+149,Kweh Kweh,Inflicts magic damage on target and nearby opponents.,Magic,"4 Hits, Attack",2.96,,180,Square,X
+150,Hypnotic Star,Inflicts magic damage on target and nearby opponents.,Magic,"1 Hit, Attack",2.2,,120,"X, Circle, X, Circle","A, B, A, B"
+151,Explosive Thrust,Inflicts physical damage on target and absorbs HP.,Physical,"1 Hit, Attack, Drain",2.4,,165,X (rep),A (rep)
+152,Kweh,Inflicts physical damage on target.,Physical,"6 Hits, Attack",3.0,,205,L-left,L-left
+153,Wave Cannon,Inflicts magic damage on target and nearby opponents.,Magic,"5 Hits, Attack",3.6,,180,"L-right, L-down, L-left, X","L-right, L-down, L-left, A"
+154,Iron Bear Claw,Inflicts physical damage on target.,Physical,"1 Hit, Attack",3.0,,205,"Square, Square, L-right/X, Triangle","X, X, L-left/A, Y"
+155,Snort,Inflicts magic damage on target and nearby opponents.,Magic,"1 Hit, Attack, Daze, Dispel, Wound",1.5,,180,"L-left, L-left, L-right, Triangle","L-left, L-left, L-right, Y"
+156,Divider,Inflicts physical damage.,Physical,"3 Hits, Attack",3.0,,180,"Circle, Circle, Circle","B, B, B"
+157,Legion of One,Unleashes a devastating flurry of blows. Damage varies by situation.,Physical,"12 Hits, Attack, Post-Stagger Damage Boost",2.4,4.8 if target is staggered,205,"L-right, L-down, L-up, L-down, X","L-right, L-down, L-up, L-down, A"
+158,Army of One,Unleashes a devastating flurry of blows. Chain bonus effect varies by situation.,Physical,"11 Hits, Attack, Post-Stagger Chain Building",2.2,varies by situation,205,"L-right, Circle/L-down, X/L-left, Circle","L-right, B/L-down, A/L-left, B"
+159,Gagnrath,Inflicts heavy physical damage on target and nearby opponents.,Physical,"4 Hits, Attack, Wound",3.25,,180,L-down,L-down
+160,Sovereign Fist,Unleashes a devestating blow. Damage varies by situation.,Physical,"2 Hits, Attack, Post-Stagger Damage Boost",2.5,5.0 if target is staggered,230,"Circle, X","B, A"
+161,Sadistic Surge,Inflicts magic damage on target.,Magic,"12 Hits, Attack, Extra Effects (varies by Paradigm Pack)",3.0,varies by Paradigm Pack,180,"L-left, L-right, L-down, L-left","L-left, L-right, L-down, L-left"
+162,Cold Blood,Unleashes a devestating volley of gunfire. Chain bonus effect varies by situation.,Physical,"17 Hits, Attack, Post-Stagger Chain Building",2.38,varies by situation,205,Square (rep) + Circle (rep),X (rep) + B (rep)
+163,Octopus Ink,Inflicts magic damage on target and nearby opponents.,Magic,"4 Hits, Attack, Curse, Pain, Slow",2.6,,180,"Circle (rep)/L-right, L-down, L-left","B (rep)/L-right, L-down, L-left"
+164,Items Please!,Inflicts magic damage and increases the odds of obtaining items after battle.,Magic,"1 Hit, Attack, Item Drop Rate Up",1.5,,180,"Square, Circle, X/L (clockwise)/X (rep)","X, B, A/L (clockwise)/A (rep)"

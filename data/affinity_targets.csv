@@ -1,0 +1,13 @@
+target_id,name,category
+1,All Ailments,group
+2,All Elements,group
+3,Fire,element
+4,Fog,ailment
+5,Ice,element
+6,Lightning,element
+7,Magic,damage_type
+8,Pain,ailment
+9,Physical,damage_type
+10,Poison,ailment
+11,Wind,element
+12,Wound,ailment

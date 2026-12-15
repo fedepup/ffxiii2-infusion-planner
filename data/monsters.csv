@@ -1,0 +1,165 @@
+monster_id,guide_ref,name,is_dlc,role_id,growth_id,max_level,speed,speed_note,tame_rate_pct,tame_rate_note,base_hp_min,base_hp_max,base_strength_min,base_strength_max,base_magic_min,base_magic_max,is_unique,unique_basis,acquisition_method,max_copies,max_copies_with_dlc,copy_limit_note,is_rare_monster,is_rift_beast,is_time_gated,notes
+1,MONSTER 001,Apkallu,0,1,5,45,75,,10.0,,1877,2075,99,101,60,62,0,,,,,,0,0,1,"Apkallu only spawns twice in Academia 500 AF. If you fail to acquire its Crystal in both encounters, you will have to close the Time Gate and replay the area again."
+2,MONSTER 002,Behemoth,0,1,7,70,80,,10.0,,760,840,90,92,40,42,0,,,,,,0,0,0,Behemoth only appears in the dark areas of the Yaschas Massif. Feral Behemoth's name changes to Behemoth upon capture.
+3,MONSTER 003,Cactuar,0,1,5,45,65,,33.0,,963,1065,141,145,61,63,0,,,,,,1,0,0,Found in Sunny Weather; Plains of Eternity. Cactuar is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+4,MONSTER 004,Cactuaroni,0,1,5,45,65,,5.0,,1111,1229,163,167,71,73,0,,,,,,1,0,0,Found in Cloudy Weather; Plains of Eternity. Found in Rainy Weather; Plains of Eternity. Cactuaroni is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+5,MONSTER 005,Chichu,0,1,3,70,85,,,,666,738,152,156,102,106,1,guide section 08 (Special Monsters),Moogle Throw,1,2,Second copy only if the first one was obtained as a Valfodr drop (Perpetual Battlefield DLC).,0,0,0,"Chichu can be found in a bed of red flowers in the Plains of Eternity. You must use the Improved Moogle Throw to throw Mog into the flowers. Chichu also can be farmed in unlimited quantities as a rare drop from Valfodr Lv. 70 if you have purchased the ""Perpetual Battlefield"" DLC."
+6,MONSTER 006,Chocobo,0,1,3,99,80,,100.0,,765,847,74,76,53,55,0,,,3,3,Up to three of each colour. The guide lists Yellow; the plain 'Chocobo' entry is assumed to be the yellow one.,0,0,0,Found in Cloudy Weather; Plains of Eternity Found in Rainy Weather; Plains of Eternity Found in Sunny Weather; Plains of Eternity
+7,MONSTER 007,Chunerpeton,0,1,5,45,65,,10.0,,912,1008,58,60,71,73,0,,,,,,0,0,0,
+8,MONSTER 008,Crawler,0,1,5,45,45,,10.0,,855,945,49,51,85,87,0,,,,,,0,0,0,
+9,MONSTER 009,Don Tonberry,0,1,5,30,75,,10.0,,1074,1188,78,80,59,61,0,,,,,,1,0,0,Don Tonberry is a rare monster that appears as a Vortex. Activate the Battlemania Fragment Skill to find it more easily.
+10,MONSTER 010,Dragoon,0,1,8,20,45,,10.0,,1605,1775,150,154,123,127,0,,,,,,0,0,0,
+11,MONSTER 011,Dreadnought,0,1,7,45,40,,5.0,,2299,2543,203,209,45,47,0,,,,,,1,0,0,"Dreadnought is a rare monster. Activate the Battlemania Fragment Skill to find it more easily. It appears on the northeast path at the top-most spot, where you can jump down to the west path. Do not jump down, though; just run around in circles at the top until you encounter it."
+12,MONSTER 012,Flanborg,0,1,2,40,20,,10.0,,790,874,68,70,99,101,0,,,,,,0,0,0,
+13,MONSTER 013,Flangonzola,0,1,3,70,35,,10.0,,577,639,49,51,72,74,0,,,,,,1,0,0,Found in Sunny Weather; Plains of Eternity Flangonzola is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+14,MONSTER 014,Frag Leech,0,1,6,40,45,,15.0,,484,536,27,29,48,50,0,,,,,,0,0,0,
+15,MONSTER 015,Gandayaks,0,1,8,20,65,,25.0,,931,1029,53,55,36,38,0,,,,,,0,0,0,
+16,MONSTER 016,Garganzola,0,1,3,70,20,,2.0,,912,1008,78,80,113,117,0,,,,,,0,0,0,
+17,MONSTER 017,Goblin,0,1,1,20,75,,30.0,,574,636,48,50,67,69,0,,,,,,0,0,0,Found in Cloudy Weather; Plains of Eternity Found in Sunny Weather; Plains of Eternity Found in Rainy Weather; Plains of Eternity
+18,MONSTER 018,Golden Chocobo,0,1,7,45,80,,,,3038,3358,261,267,190,194,1,guide section 08 (Special Monsters),Treasure,3,4,Limited to three; four with the DLC if a Valfodr drop is obtained before the Moogle-related one.,0,0,0,"Golden Chocobo can be found in a hidden Treasure Box in A Dying World 700 AF. Look for the alcove that looks like a hand sticking out of the wall on the map. Follow the wall south to find Golden Chocobo. Golden Chocobo can also be farmed in unlimited quantities as a rare drop from Valfodr Lv. 15 if you have purchased the ""Perpetual Battlefield"" DLC."
+19,MONSTER 019,Gorgonopsid,0,1,7,99,65,,15.0,,395,437,57,59,31,33,0,,,,,,0,0,0,
+20,MONSTER 020,Hoplite,0,1,8,20,75,,15.0,,444,492,60,62,28,30,0,,,,,,0,0,0,
+21,MONSTER 021,Lucidon,0,1,6,99,65,,7.0,,914,1012,41,43,22,24,0,,,,,,1,0,0,Lucidon is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+22,MONSTER 022,Managarmr,0,1,6,45,65,,10.0,,1501,1661,190,194,120,124,0,,,,,,0,0,0,
+23,MONSTER 023,Mandrake,0,1,3,99,55,,15.0,,419,465,47,49,98,100,0,,,,,,0,0,0,
+24,MONSTER 024,Meonekton,0,1,1,20,55,,15.0,,408,452,25,27,23,25,0,,,,,,0,1,1,Meonekton is a Rift Beast that will no longer spawn after all story-related events are completed. Close the relevant Time Gates to encounter it again.
+25,MONSTER 025,Metallicactuar,0,1,5,45,65,,5.0,,963,1065,141,145,61,63,0,,,,,,1,0,0,Metallicactuar is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+26,MONSTER 026,Miniflan,0,1,4,99,50,,33.0,,516,572,44,46,64,66,0,,,,,,0,0,0,
+27,MONSTER 027,Moblin,0,1,1,20,75,,10.0,,574,636,48,50,67,69,0,,,,,,1,0,0,Found in Rainy Weather; Stonestump Wastelands Found in Sunny Weather; Grave Ridge Found in Sunny Weather; Stonestump Wastelands Moblin is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+28,MONSTER 028,Munchkin,0,1,5,20,75,,10.0,,1296,1434,104,108,85,87,0,,,,,,0,0,0,
+29,MONSTER 029,Narasimha,0,1,4,70,80,,10.0,,1573,1739,175,179,61,63,0,,,,,,1,0,0,Narasimha is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+30,MONSTER 030,Orion,0,1,8,20,80,,5.0,,1701,1881,130,134,30,32,0,,,,,,0,0,0,
+31,MONSTER 031,Proto-behemoth,0,1,6,40,65,,10.0,,2299,2543,256,262,90,92,0,,,,,,0,0,1,"Proto-behemoth spawns on the northwestern-most square of Academia 500 AF. It is accompanied by two Schrodingers, so be careful. If you fail to capture Proto-behemoth, close the Time Gate and replay the area. Proto-behemoth can also be summoned by Academia 500 AF's Mimi."
+32,MONSTER 032,Reaver,0,1,8,70,80,,10.0,,1149,1271,128,132,45,47,0,,,,,,1,0,0,Found in Sunny Weather; Plains of Eternity Found in Sunny Weather; Sanctorium Reaver is a rare monster. Activate the Battlemania Fragment Skill to find it more easily. It can be found by the Long Gui in the Sanctorium.
+33,MONSTER 033,Red Chocobo,0,1,8,99,80,,15.0,,602,666,53,55,67,69,0,,,3,3,Up to three of each colour. The guide lists Yellow; the plain 'Chocobo' entry is assumed to be the yellow one.,0,0,0,Found in Cloudy Weather; Grave Ridge Found in Cloudy Weather; Stonestump Wastelands Found in Sunny Weather; Grave Ridge Found in Sunny Weather; Stonestump Wastelands
+34,MONSTER 034,Sarracenia,0,1,2,60,45,,20.0,,285,315,16,18,28,30,0,,,,,,0,0,0,
+35,MONSTER 035,Scutari,0,1,5,20,75,,10.0,,1185,1311,160,164,76,78,0,,,,,,0,0,0,Found in Cloudy Weather; Grave Ridge Found in Cloudy Weather; Stonestump Wastelands
+36,MONSTER 036,Seeping Brie,0,1,7,70,35,,10.0,,912,1008,78,80,113,117,0,,,,,,0,0,0,
+37,MONSTER 037,Shaguma,0,1,1,20,65,,5.0,,758,838,41,43,60,62,0,,,,,,1,0,0,Shaguma is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+38,MONSTER 038,Svarog,0,1,6,99,40,,10.0,,760,840,88,90,23,25,0,,,,,,1,0,0,Svarog is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+39,MONSTER 039,Thermadon,0,1,8,40,65,,7.0,,1444,1598,217,223,35,37,0,,,,,,1,0,0,Thermadon is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+40,MONSTER 040,Tonberry,0,1,5,30,75,,10.0,,1074,1188,78,80,59,61,0,,,,,,1,0,0,Tonberry is a rare monster that appears as a Vortex. Activate the Battlemania Fragment Skill to find it more easily.
+41,MONSTER 041,Twilight Odin,0,1,7,99,30,,100.0,,818,906,89,91,13,15,1,guide section 08 (Special Monsters),Quest Boss,1,1,"Only one at a time, even with the DLC.",0,0,0,"You will automatically capture Twilight Odin after you defeat him. Twilight Odin can be farmed in unlimited quantities as a rare drop from Valfodr Lv. 99 if you have purchased the ""Perpetual Battlefield"" DLC."
+42,MONSTER 042,Uridimmu,0,1,2,40,65,,15.0,,427,473,43,45,42,44,0,,,,,,0,0,0,
+43,MONSTER 043,Vespid Soldier,0,1,6,40,55,,15.0,,802,888,99,101,121,125,0,,,,,,0,0,0,
+44,MONSTER 044,Vodianoi,0,1,5,20,65,,10.0,,1276,1412,69,71,100,104,0,,,,,,0,0,0,Found in Cloudy Weather; Grave Ridge
+45,MONSTER 045,Vouivre,0,1,6,70,40,,5.0,,962,1064,111,115,29,31,0,,,,,,1,0,0,Found in Rainy Weather; Plains of Eternity Found in Sunny Weather; Sanctorium Found in Sunny Weather; Plains of Eternity Vouivre is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+46,MONSTER 046,Yaksha,0,1,5,20,65,,15.0,,1276,1412,178,182,100,104,0,,,,,,0,0,0,
+47,MONSTER 047,Yeoman,0,1,5,20,80,,10.0,,2487,2749,190,194,45,47,0,,,,,,0,0,0,
+48,MONSTER 048,Albino Lobo,0,2,5,70,65,,15.0,,750,830,69,71,67,69,0,,,,,,1,0,0,Albino Lobo is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+49,MONSTER 049,Apotamkin,0,2,1,20,40,,2.0,,948,1048,85,87,85,87,0,,,,,,0,0,0,
+50,MONSTER 050,Bloodfang Bass,0,2,5,45,65,,10.0,,820,908,48,50,98,100,0,,,,,,0,0,0,
+51,MONSTER 051,Blue Chocobo,0,2,3,99,80,,15.0,,608,672,49,51,53,55,0,,,3,3,Up to three of each colour. The guide lists Yellow; the plain 'Chocobo' entry is assumed to be the yellow one.,0,0,0,Found in Cloudy Weather; Clearwater Marshes Found in Rainy Weather; Clearwater Marshes Found in Sunny Weather; Clearwater Marshes
+52,MONSTER 052,Bomb,0,2,1,20,170,,13.0,,466,516,19,21,95,97,0,,,,,,0,0,0,
+53,MONSTER 053,Buccaboo,0,2,5,20,75,,10.0,,1383,1529,111,115,91,93,0,,,,,,0,0,0,Found in Sunny Weather; Grave Ridge Found in Sunny Weather; Stonestump Wastelands
+54,MONSTER 054,Buccaboo Ace,0,2,7,40,75,,10.0,,1600,1770,107,111,201,207,0,,,,,,0,0,0,Found in Sunny Weather; Grave Ridge Found in Sunny Weather; Stonestump Wastelands
+55,MONSTER 055,Ceratoraptor,0,2,5,99,65,,20.0,,465,515,27,29,55,57,0,,,,,,0,0,0,
+56,MONSTER 056,Circuitron,0,2,6,20,170,,10.0,,933,1033,40,42,189,193,0,,,,,,0,0,0,
+57,MONSTER 057,Cloudburst,0,2,7,40,170,,10.0,,995,1101,32,34,201,207,0,,,,,,0,0,0,Found in Cloudy Weather; Grave Ridge Cloudburst can be easily found in the trenches.
+58,MONSTER 058,Cryohedron,0,2,1,20,170,,13.0,,466,516,19,21,95,97,0,,,,,,0,0,0,
+59,MONSTER 059,Debris,0,2,3,40,170,,10.0,,995,1101,42,44,201,207,0,,,,,,0,0,0,Found in Cloudy Weather; Grave Ridge
+60,MONSTER 060,Fencer,0,2,3,20,80,,10.0,,1531,1693,106,110,42,44,0,,,,,,0,0,1,"There are only three Fencers in Academia 400 AF, and they all guard a barrier. If you defeat all of them without obtaining a Crystal, you will need to close the Time Gate and replay the area to battle them again."
+61,MONSTER 061,Flanbanero,0,2,3,70,35,,15.0,,465,515,36,38,89,91,0,,,,,,0,0,0,
+62,MONSTER 062,Garchimacera,0,2,2,45,40,,30.0,,399,443,26,28,39,41,0,,,,,,0,0,0,
+63,MONSTER 063,Grand Behemoth,0,2,8,70,80,,3.0,,1634,1806,165,169,98,100,0,,,,,,1,0,0,Greater Behemoth's name changes to Grand Behemoth upon capture. Grand Behemoth is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+64,MONSTER 064,Gremlin,0,2,2,45,40,,30.0,,399,443,26,28,39,41,0,,,,,,0,0,0,
+65,MONSTER 065,Grenade,0,2,1,20,170,,10.0,,466,516,19,21,95,97,0,,,,,,0,0,0,
+66,MONSTER 066,Koboldroid Yang,0,2,3,70,40,,10.0,,1000,1106,67,69,98,100,0,,,,,,0,0,0,
+67,MONSTER 067,Koboldroid Yin,0,2,6,40,40,,25.0,,963,1065,71,73,61,63,0,,,,,,0,0,0,
+68,MONSTER 068,Mud Frog,0,2,5,20,65,,10.0,,1273,1407,96,98,196,200,0,,,,,,0,0,0,Found in Rainy Weather; Clearwater Marshes
+69,MONSTER 069,Munchkin Boss,0,2,7,40,75,,10.0,,1501,1659,101,105,189,193,0,,,,,,0,0,0,Munchkin Maestro's name changes to Munchkin Boss upon capture.
+70,MONSTER 070,Nekton,0,2,8,99,60,,15.0,,333,369,21,23,32,34,0,,,,,,0,1,1,Nekton is a Rift Beast that will no longer spawn after all story-related events are completed. Close the relevant Time Gates to encounter it again.
+71,MONSTER 071,Notsugo,0,2,6,45,40,,10.0,,567,627,37,39,55,57,0,,,,,,1,0,0,Notsugo is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+72,MONSTER 072,Pink Lily,0,2,5,40,40,,10.0,,1834,2028,165,169,193,197,0,,,,,,1,0,0,Pink Lily is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+73,MONSTER 073,Pleuston,0,2,6,45,60,,10.0,,948,1048,60,62,85,87,0,,,,,,0,0,0,
+74,MONSTER 074,Spiceacilian,0,2,5,99,65,,20.0,,273,303,15,17,39,41,0,,,,,,0,0,0,
+75,MONSTER 075,Swampmonk,0,2,5,45,75,,10.0,,1877,2075,99,101,60,62,0,,,,,,0,0,0,Found in Rainy Weather; Clearwater Marshes
+76,MONSTER 076,Tabasco Toad,0,2,5,99,65,,15.0,,304,336,19,21,23,25,0,,,,,,0,0,0,
+77,MONSTER 077,Tempest,0,2,5,20,170,,10.0,,933,1033,40,42,189,193,0,,,,,,0,0,0,
+78,MONSTER 078,Vespid,0,2,6,45,55,,15.0,,926,1024,114,118,148,152,0,,,,,,0,0,0,
+79,MONSTER 079,Zaghnal,0,2,7,45,80,,10.0,,1634,1806,165,169,98,100,0,,,,,,0,0,0,
+80,MONSTER 080,Zwerg Metro,0,2,5,20,40,,20.0,,867,959,58,60,85,87,0,,,,,,0,0,0,Zwerg Metrodroid changes its name to Zwerg Metro upon capture.
+81,MONSTER 081,Zwerg Scandroid,0,2,2,40,40,,15.0,,380,420,37,39,28,30,0,,,,,,0,0,0,
+82,MONSTER 082,Bunkerbeast,0,3,7,70,,,30.0,,1444,1598,65,67,35,37,0,,,,,,0,0,0,
+83,MONSTER 083,Calautidon,0,3,7,99,,,10.0,,1007,1113,37,39,19,21,0,,,,,,1,0,0,Calautidon is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+84,MONSTER 084,Flandit,0,3,3,99,,,10.0,,568,628,40,42,56,58,0,,,,,,0,0,0,
+85,MONSTER 085,Goblin Chieftain,0,3,6,40,,,15.0,,1039,1149,64,66,68,70,0,,,,,,0,0,0,Found in Cloudy Weather; Plains of Eternity Found in Sunny Weather; Plains of Eternity
+86,MONSTER 086,Lancer,0,3,1,20,,,15.0,,2037,2253,157,161,124,128,0,,,,,,0,0,0,
+87,MONSTER 087,Major Moblin,0,3,7,45,,,10.0,,1161,1285,71,73,76,78,0,,,,,,1,0,0,Found in Sunny Weather; Grave Ridge Found in Sunny Weather; Stonestump Wastelands Major Moblin is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+88,MONSTER 088,Metalligantuar,0,3,5,70,,,3.0,,1059,1171,128,132,54,56,0,,,,,,1,0,0,Found in Sunny Weather; Stonestump Wastelands trench Metal Gigantuar's name changes to Metalligantuar upon capture. Metalligantuar is a rare monster that appears as a vortex. Activate the Battlemania Fragment Skill to find it more easily.
+89,MONSTER 089,Navidon,0,3,7,40,,,10.0,,2755,3045,118,122,62,64,0,,,,,,0,0,0,Found in Rainy Weather; Clearwater Marshes
+90,MONSTER 090,Pulse Gladiator,0,3,3,70,,,5.0,,1782,1970,184,188,33,35,0,,,,,,0,0,0,Found in Cloudy Weather; Grave Ridge Found in Cloudy Weather; Stonestump Wastelands Pulsework Gladiator's name changes to Pulse Gladiator upon capture.
+91,MONSTER 091,Pulse Knight,0,3,6,20,,,15.0,,478,530,69,71,12,14,0,,,,,,0,0,0,Pulsework Knight's name changes to Pulse Knight upon capture.
+92,MONSTER 092,Pulse Soldier,0,3,2,40,,,15.0,,556,616,49,51,10,12,0,,,,,,0,0,0,Pulsework Soldier's name changes to Pulse Soldier upon capture.
+93,MONSTER 093,Silver Chocobo,0,3,2,45,,,,,2734,3022,213,219,261,267,1,guide section 08 (Special Monsters),Moogle Throw,3,4,Limited to three; four with the DLC if a Valfodr drop is obtained before the Moogle-related one.,0,0,0,"Silver Chocobo can be found in the heart of the Academy's headquarters. You must use the Improved Moogle Throw ability to throw Mog into the giant blue sphere behind Hope. Silver Chocobo can be farmed in unlimited quantities as a normal drop from Valfodr Lv. 15 if you have purchased the ""Perpetual Battlefield"" DLC."
+94,MONSTER 094,Tezcatlipoca,0,3,7,60,,,3.0,,3040,3360,126,130,110,114,0,,,,,,1,0,1,"Xolotl, Miquiztli, and Tezcatlipoca are all found in the northeastern most square of the map. One of two encounters will happen: Tezcatlipoca or Xoloti & Miquiztli. To encounter all three monsters, you will need to close the Time Gate and replay the area. If Tezcatlipoca does not show up, jump off the platform and jump back on again until it appears. Teacatlipoca is a rare monster. Activate the Battlemania Fragment Skill to find it more easily."
+95,MONSTER 095,Xolotl,0,3,5,40,,,3.0,,2608,2884,126,130,110,114,0,,,,,,0,0,1,"Xolotl, Miquiztli, and Tezcatlipoca are all found in the northeastern most square of the map. One of two encounters will happen: Tezcatlipoca or Xoloti & Miquiztli. To encounter all three monsters, you will need to close the Time Gate and replay the area. If Xolotl & Miquiztli do not show up, jump off the platform and jump back on again until they appear."
+96,MONSTER 096,Ahriman,0,4,7,70,40,,10.0,,889,983,59,61,80,82,0,,,,,,0,0,0,
+97,MONSTER 097,Bamapama,0,4,6,45,40,,10.0,,1778,1966,118,122,160,164,0,,,,,,0,0,0,
+98,MONSTER 098,Barbed Specter,0,4,7,45,55,,10.0,,790,874,89,91,185,189,0,,,,,,0,0,0,Found in Cloudy Weather; Grave Ridge Found in Cloudy Weather; Stonestump Wastelands
+99,MONSTER 099,Black Chocobo,0,4,7,99,80,,15.0,,608,672,47,49,58,60,0,,,3,3,Up to three of each colour. The guide lists Yellow; the plain 'Chocobo' entry is assumed to be the yellow one.,0,0,0,
+100,MONSTER 100,Breshan Bass,0,4,5,45,65,,10.0,,729,807,42,44,80,82,0,,,,,,0,0,0,
+101,MONSTER 101,Ceratosaur,0,4,5,99,65,,20.0,,413,457,23,25,45,47,0,,,,,,0,0,0,
+102,MONSTER 102,Chelicerata,0,4,8,99,55,,20.0,,503,557,32,34,45,47,0,,,,,,0,1,1,Chelicerata is a Rift Beast that will no longer spawn after all story-related events are completed. Close the relevant Time Gates to encounter it again.
+103,MONSTER 103,Clematis,0,4,3,70,55,,10.0,,741,819,83,85,174,178,0,,,,,,0,0,0,
+104,MONSTER 104,Deathgaze,0,4,6,70,40,,10.0,,1316,1456,152,156,41,43,0,,,,,,1,0,0,Deathgaze is a rare monster that appears as a Vortex. Activate the Battlemania Fragment Skill to find it more easily.
+105,MONSTER 105,Dendrobium,0,4,5,99,55,,10.0,,417,461,46,48,105,109,0,,,,,,0,0,0,
+106,MONSTER 106,Forked Cat,0,4,5,70,25,,10.0,,918,1016,47,49,111,115,0,,,,,,0,0,0,
+107,MONSTER 107,Gancanagh,0,4,5,20,75,,10.0,,2593,2867,208,214,171,175,0,,,,,,0,0,0,Found in Cloudy Weather; Clearwater Marshes Found in Rainy Weather; Clearwater Marshes Found in Sunny Weather; Clearwater Marshes
+108,MONSTER 108,Garuda,0,4,6,40,40,,5.0,,1519,1679,176,180,47,49,0,,,,,,1,0,0,Garuda is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+109,MONSTER 109,Hedge Frog,0,4,5,20,65,,10.0,,1459,1613,85,87,160,164,0,,,,,,0,0,0,Found in Rainy Weather; Clearwater Marshes Found in Sunny Weather; Clearwater Marshes
+110,MONSTER 110,Illuyankas,0,4,2,40,40,,10.0,,1519,1679,176,180,47,49,0,,,,,,1,0,0,Illuyankas is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+111,MONSTER 111,Kanna Kamuy,0,4,2,40,40,,10.0,,1215,1343,128,132,53,55,0,,,,,,1,0,0,Kanna Kamuy is a rare monster that appears as a Vortex. Activate the Battlemania Fragment Skill to find it more easily.
+112,MONSTER 112,Mimi,0,4,6,45,40,,10.0,,1778,1966,118,122,160,164,0,,,,,,0,0,0,Mimi can summon Xolotl and Proto-behemoth.
+113,MONSTER 113,Necrosis,0,4,7,99,55,,10.0,,419,465,47,49,98,100,0,,,,,,1,0,0,Necrosis is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+114,MONSTER 114,Pantopoda,0,4,2,45,55,,10.0,,1778,1966,113,117,113,117,0,,,,,,0,0,0,
+115,MONSTER 115,Pitterpatter,0,4,5,45,65,,10.0,,729,807,42,44,80,82,0,,,,,,0,0,0,
+116,MONSTER 116,Rangda,0,4,3,70,40,,,,889,983,59,61,80,82,1,guide section 08 (Special Monsters),Moogle Throw,1,2,Second copy only if the first one was obtained as a Valfodr drop (Perpetual Battlefield DLC).,0,0,0,"Rangda can be found within the New Bodhum compound. You must use the Improved Moogle Throw ability to throw Mog off the pier and out to sea. Rangda can also be farmed in unlimited quantities as a rare drop from Valfodr Lv. 01 if you have purchased the ""Perpetual Battlefield"" DLC."
+117,MONSTER 117,Samovira,0,4,5,45,65,,10.0,,1138,1258,37,39,142,146,0,,,,,,0,0,0,
+118,MONSTER 118,Schrodinger,0,4,8,70,25,,10.0,,1163,1287,60,62,142,146,0,,,,,,0,0,1,"Two Schrodingers spawn on the northwestern-most square of Academia 500 AF. It is accompanied by Proto-behemoth, so be careful. If you fail to capture Schrodinger, close the Time Gate and replay the area."
+119,MONSTER 119,Silver Lobo,0,4,5,45,65,,20.0,,604,668,69,71,74,76,0,,,,,,0,0,0,Found in Sunny Weather; Plains of Eternity Found in Sunny Weather; Sanctorium
+120,MONSTER 120,Unsaganashi,0,4,6,70,40,,25.0,,503,557,33,35,45,47,0,,,,,,0,0,0,
+121,MONSTER 121,Viking,0,4,1,20,80,,15.0,,1963,2171,150,154,35,37,0,,,,,,0,0,0,
+122,MONSTER 122,Amanojaku,0,5,6,45,105,,10.0,,503,557,33,35,45,47,0,,,,,,1,0,0,Amanojaku is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+123,MONSTER 123,Clione,0,5,5,70,95,,20.0,,503,557,32,34,45,47,0,,,,,,0,1,1,Clione is a Rift Beast that will no longer spawn after all story-related events are completed. Close the relevant Time Gates to encounter it again.
+124,MONSTER 124,Fachan,0,5,3,70,105,,25.0,,503,557,33,35,45,47,0,,,,,,0,0,0,
+125,MONSTER 125,Gahongas,0,5,7,99,100,,20.0,,604,668,19,21,76,78,0,,,,,,0,0,0,
+126,MONSTER 126,Gancanagh Ace,0,5,7,40,80,,10.0,,2334,2580,180,184,344,352,0,,,,,,0,0,0,Found in Cloudy Weather; Clearwater Marshes Found in Rainy Weather; Clearwater Marshes Found in Sunny Weather; Clearwater Marshes
+127,MONSTER 127,Gigantuar,0,5,7,70,115,,100.0,,889,983,118,122,80,82,1,guide section 08 (Special Monsters),Green Stones,1,1,"Only one at a time, even with the DLC.",0,0,0,"Gigantuar can be found by examining the Green Cactuar Stones. Gigantuar can be farmed in unlimited quantities as a normal drop from Valfodr Lv. 99 if you have purchased the ""Perpetual Battlefield"" DLC."
+128,MONSTER 128,Imp,0,5,2,70,105,,10.0,,883,977,59,61,80,82,0,,,,,,0,0,0,
+129,MONSTER 129,Leyak,0,5,3,70,105,,,,889,983,59,61,80,82,1,guide section 08 (Special Monsters),Moogle Throw,1,2,Second copy only if the first one was obtained as a Valfodr drop (Perpetual Battlefield DLC).,0,0,0,"Leyak can be found near two Miniflans. While riding the giant Woodwraith, you must use the Improved Moogle Throw ability to throw Mog between the Miniflans. Leyak can be farmed in unlimited quantities as a normal drop from Valfodr. Lv. 01 if you have purchased the ""Perpetual Battlefield"" DLC."
+130,MONSTER 130,Luminous Puma,0,5,6,40,60,,20.0,,1027,1137,118,122,118,122,0,,,,,,0,0,0,
+131,MONSTER 131,Mewmao,0,5,5,40,65,,10.0,,1837,2031,95,97,224,230,0,,,,,,0,0,0,Found in Rainy Weather; Clearwater Marshes
+132,MONSTER 132,Microchu,0,5,3,45,90,,10.0,,1539,1701,352,360,237,243,0,,,,,,0,0,0,Found in Rainy Weather; Clearwater Marshes Found in Sunny Weather; Stonestump Wastelands
+133,MONSTER 133,Miquiztli,0,5,3,40,70,,3.0,,1971,2179,120,124,188,192,0,,,,,,0,0,1,"Xolotl, Miquiztli, and Tezcatlipoca are all found in the northeastern most square of the map. One of two encounters will happen: Tezcatlipoca or Xoloti & Miquiztli. To encounter all three monsters, you will need to close the Time Gate and replay the area. If Xolotl & Miquiztli do not show up, jump off the platform and jump back on again until they appear."
+134,MONSTER 134,Nanochu,0,5,5,40,90,,,,533,591,110,114,115,119,1,guide section 08 (Special Monsters),Moogle Throw,1,2,Second copy only if the first one was obtained as a Valfodr drop (Perpetual Battlefield DLC).,0,0,0,"Nanochu can be found by a tree on the ledge in the southern portion of the Clearwater Marshes. You must use the Improved Moogle Throw ability to throw Mog by the tree, which is normally inaccessable. Nanochu can be farmed in unlimited quantities as a normal drop from Valfodr Lv. 70 if you have purchased the ""Perpetual Battlefield"" DLC."
+135,MONSTER 135,Oannes,0,5,5,45,130,,15.0,,671,743,32,34,30,32,0,,,,,,0,0,0,
+136,MONSTER 136,Purple Chocobo,0,5,3,99,90,,15.0,,860,952,74,76,53,55,0,,,3,3,Up to three of each colour. The guide lists Yellow; the plain 'Chocobo' entry is assumed to be the yellow one.,0,0,0,
+137,MONSTER 137,Sahagin Prince,0,5,5,45,130,,10.0,,750,830,35,37,33,35,0,,,,,,1,0,0,Sahagin Prince is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+138,MONSTER 138,Testudo,0,5,5,20,55,,10.0,,2391,2643,190,194,21,23,0,,,,,,0,0,0,Found in Cloudy Weather; Grave Ridge Found in Cloudy Weather; Stonestump Wastelands
+139,MONSTER 139,Thexteron,0,5,5,40,60,,10.0,,1066,1180,122,126,130,134,0,,,,,,0,0,0,
+140,MONSTER 140,Triffid,0,5,7,70,95,,20.0,,419,465,47,49,98,100,0,,,,,,0,0,0,Found in Sunny Weather; Plains of Eternity
+141,MONSTER 141,Yakshini,0,5,3,70,100,,15.0,,1138,1258,37,39,142,146,0,,,,,,0,0,0,
+142,MONSTER 142,Cactrot,0,6,5,45,85,,33.0,,674,746,102,106,77,79,0,,,,,,1,0,0,Found in Sunny Weather; Plains of Eternity Flowering Cactuar's name changes to Cactrot upon capture. Cactrot is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+143,MONSTER 143,Cactuarama,0,6,5,45,85,,,,778,860,118,122,89,91,1,guide section 08 (Special Monsters),Moogle Throw,1,2,Second copy only if the first one was obtained as a Valfodr drop (Perpetual Battlefield DLC).,0,0,0,"Cactuarama can be found in A Dying World 700 AF, in the lower left area, near three rectangular objects. You must use the Improved Mog Throw ability to throw Mog above the nearby alcove housing a Treasure Sphere. Cactuarama can be farmed in unlimited quantities as a normal drop from Valfodr Lv. 45 if you have purchased the ""Perpetual Battlefield"" DLC."
+144,MONSTER 144,Cactuarina,0,6,5,45,85,,,,674,746,102,106,77,79,1,guide section 08 (Special Monsters),Moogle Throw,1,2,Second copy only if the first one was obtained as a Valfodr drop (Perpetual Battlefield DLC).,0,0,0,"Cactuarina can be found in the crater near New Bodhum 003 AF. You must use the Improved Moogle Throw to throw Mog near the base of the Time Gate. Cactuarina can be farmed in unlimited quantities as a rare drop from Valfodr Lv. 45 if you have purchased the ""Perpetual Battlefield"" DLC."
+145,MONSTER 145,Cait Sith,0,6,7,99,65,,30.0,,322,356,18,20,44,46,0,,,,,,0,0,0,
+146,MONSTER 146,Caterchipillar,0,6,3,45,70,,10.0,,1881,2079,89,91,149,153,0,,,,,,0,0,0,Found in Rainy Weather; Clearwater Marshes
+147,MONSTER 147,Exoray,0,6,5,40,70,,10.0,,379,419,22,24,67,69,0,,,,,,1,0,0,Exoray is a rare monster. Activate the Battlemania Fragment Skill to find it more easily. It can only be found in the previously-inaccessable beach area.
+148,MONSTER 148,Flanitor,0,6,6,40,70,,15.0,,638,706,57,59,142,146,0,,,,,,0,0,0,
+149,MONSTER 149,Green Chocobo,0,6,5,99,90,,15.0,,532,588,38,40,59,61,0,,,3,3,Up to three of each colour. The guide lists Yellow; the plain 'Chocobo' entry is assumed to be the yellow one.,0,0,0,
+150,MONSTER 150,Haguma,0,6,3,99,100,,5.0,,590,654,22,24,94,96,0,,,,,,1,0,0,Haguma is a rare monster. Activate the Battlemania Fragment Skill to find it more easily.
+151,MONSTER 151,Spiranthes,0,6,7,40,70,,25.0,,339,375,19,21,60,62,0,,,,,,0,0,0,
+152,MONSTER 152,White Chocobo,0,6,6,99,90,,15.0,,602,666,53,55,67,69,0,,,3,3,Up to three of each colour. The guide lists Yellow; the plain 'Chocobo' entry is assumed to be the yellow one.,0,0,0,
+153,DLC MONSTER 001,Omega,1,1,3,99,170,,7.0,,3230,3570,589,601,479,489,0,,,,,,0,0,0,
+154,DLC MONSTER 002,Amodar,1,1,1,13,60,,7.0,,6650,7350,594,606,445,455,0,,,,,,0,0,0,Lieutenant Amodar's name changes to Amodar upon capture.
+155,DLC MONSTER 003,Typhon,1,1,1,13,30,,15.0,,6745,7455,396,404,603,617,0,,,,,,0,0,0,
+156,DLC MONSTER 004,Gilgamesh,1,1,1,13,125,,25.15,,7505,8295,673,687,564,576,0,,,,,,0,0,0,
+157,DLC MONSTER 005,COM Lightning,1,1,1,13,125,,,,7220,7980,643,657,584,596,1,inferred: DLC monster with no tame rate,,,,,0,0,0,
+158,DLC MONSTER 006,RAV Lightning,1,2,1,13,125,,7.0,,3800,4200,544,556,544,556,0,,,,,,0,0,0,
+159,DLC MONSTER 007,Valfodr,1,2,3,99,120,,,Variable (100% at Lv. 99),6555,7245,574,586,594,606,0,,,,,,0,0,0,
+160,DLC MONSTER 008,Snow,1,3,1,13,,,30.0,,7600,8400,608,622,499,511,0,,,,,,0,0,0,
+161,DLC MONSTER 009,Nabaat,1,4,1,13,50,,10.0,,4560,5040,445,455,445,455,0,,,,,,0,0,0,
+162,DLC MONSTER 010,Sazh,1,5,9,45,100,,,,1235,1365,89,91,89,91,1,inferred: DLC monster with no tame rate,,,,,0,0,0,
+163,DLC MONSTER 011,Ultros,1,5,1,13,60,,100.0,,4940,5460,485,495,524,536,0,,,,,,0,0,0,
+164,DLC MONSTER 012,PuPu,1,6,1,13,,60-100 (Variable),10.0,,2897,3203,306,314,594,606,0,,,,,,0,0,0,

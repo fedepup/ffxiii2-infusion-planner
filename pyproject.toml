@@ -1,0 +1,16 @@
+# Tool settings only: the project runs from a checkout (python -m ffxiii_infusion), nothing to install.
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["web"]
+
+[tool.ruff.lint]
+# syntax errors, pyflakes, bugbear and the bandit security rules
+select = ["E9", "F", "B", "S"]
+ignore = [
+    "B905",  # zip() without strict=: the sequences zipped are built with the same length
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

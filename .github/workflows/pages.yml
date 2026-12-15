@@ -1,0 +1,49 @@
+# Publishes the web app (web/) on GitHub Pages at every push to main.
+# One-time setup on GitHub: Settings > Pages > Build and deployment > Source: "GitHub Actions".
+# Actions are pinned to commit SHAs (a tag can be moved; a SHA cannot); Dependabot proposes updates.
+name: Deploy the web app to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}  # each job asks for what it needs
+
+concurrency:
+  group: pages
+  cancel-in-progress: false  # never interrupt a deployment half-way
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Build the database if it is not in the repository
+        run: test -f data/infusion.db || python build_db.py
+      - name: Write web/data (game.json, engine.zip)
+        run: python tools/build_web.py
+      - uses: actions/configure-pages@v6.0.0
+      - uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          path: web
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write     # publish to GitHub Pages
+      id-token: write  # prove the deployment comes from this workflow
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5.0.1
