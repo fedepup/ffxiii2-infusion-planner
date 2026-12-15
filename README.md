@@ -8,7 +8,7 @@ Plan monster infusions for *Final Fantasy XIII-2*. Choose a monster and the pass
 with; the planner tells you which monsters to catch, at which level, and in which order to infuse them. It prefers
 plans that are quick to play.
 
-- **Web app:** https://USER.github.io/REPOSITORY/ runs in the browser on desktop and mobile, with nothing to
+- **Web app:** [fedepup.github.io/ffxiii2-infusion-planner/](https://fedepup.github.io/ffxiii2-infusion-planner/) runs in the browser on desktop and mobile, with nothing to
   install.
 - **Command line:** Python 3.11 or newer, no other dependencies.
 
