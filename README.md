@@ -109,7 +109,7 @@ To add pictures, create `web/images.json`, mapping monster names to picture path
 ## Data and credits
 
 The monster and ability data and the recommended builds come from the **Monster Infusion FAQ** (version 2.10) for
-Final Fantasy XIII-2 by **sakurayule, BMSirius and Taly932**, published on [GameFAQs](https://gamefaqs.gamespot.com).
+Final Fantasy XIII-2 by **sakurayule, BMSirius and Taly932**, published on [GameFAQs](https://gamefaqs.gamespot.com/xbox360/619314-final-fantasy-xiii-2/faqs/63731).
 All credit for that research goes to them. Their guide may not be re-hosted, so it is not included here: read it on
 GameFAQs.
 
