@@ -17,8 +17,9 @@ class Lock(IntEnum):
 class Slot(NamedTuple):
     """One passive ability held by a monster.
 
-    `seq` is the age of the slot inside its monster: bigger = newer. Among abilities of equal effective rank the
-    newest one is listed first, and the oldest is the first to be dropped on overflow.
+    `seq` is the age of the slot inside its monster: bigger = newer (a lock change counts as new). Among unlocked
+    abilities of equal rank the newest one is listed first, and the oldest is the first to be dropped on overflow;
+    yellow locks of equal rank are listed oldest first.
     """
 
     ability: int  # abilities.id

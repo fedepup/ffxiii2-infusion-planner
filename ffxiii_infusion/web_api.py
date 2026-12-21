@@ -175,13 +175,22 @@ class Engine:
     def plan(self, req: Dict[str, Any]) -> Dict[str, Any]:
         """req = {"target": monster id or name, "level": int (default max), "wanted": [ability ids or names],
         "prefs": {preference key: value} (preferences.toml keys; missing keys take the built-in defaults),
-        "exact": bool}"""
+        "exact": bool, "start": [[ability id or name, lock], ...] (optional: the target's current list, top to
+        bottom as the game shows it, for a target that was infused before)}"""
         try:
             prefs = parse_prefs(req.get("prefs") or {}, "preferences")
             opts = make_options(prefs, exact=bool(req.get("exact")) or None)
-            level = req.get("level")
-            res = self.planner.plan(req["target"], None if level is None else int(level), req.get("wanted") or [], opts)
-        except (PlanningError, LookupFailed, ValueError) as e:
+            m = self.db.monster(req["target"])
+            level = m.max_level if req.get("level") is None else int(req["level"])
+            start = None
+            if req.get("start") is not None:
+                rows = req["start"]
+                if not isinstance(rows, list) or not all(isinstance(r, list) and len(r) == 2 for r in rows):
+                    raise ValueError("start: expected a list of [ability, lock] pairs")
+                if 1 <= level <= m.max_level:  # (the planner reports a bad level)
+                    start = self.planner.sim.listed_slots(m.id, level, rows)
+            res = self.planner.plan(m.id, level, req.get("wanted") or [], opts, start_slots=start)
+        except (PlanningError, LookupFailed, ValueError, TypeError) as e:
             return {"ok": False, "error": _error_text(e)}
         return result_json(self.db, self.planner.sim, res)
 

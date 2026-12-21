@@ -40,6 +40,11 @@
       <input type="number" id="level-num" min="1" max="99" inputmode="numeric">
       <span class="muted" id="level-max"></span>
     </div>
+    <div class="start-box" id="start-box" hidden>
+      <span class="start-text">Starting list: <span id="start-summary"></span></span>
+      <button type="button" class="btn small" id="start-edit">Custom start…</button>
+      <button type="button" class="btn small" id="start-remove" hidden>Use natural</button>
+    </div>
     <div class="table-head" id="target-head" hidden>
       <span>Final abilities</span>
       <span class="muted" id="target-count"></span>
@@ -51,7 +56,8 @@
       <button type="button" class="btn small" id="clear-free">Clear free rows</button>
     </div>
     <p class="hint" id="target-hint" hidden>Tap an ability name for its details; ✎ chooses the ability you want in that
-      row, ✕ empties it (an empty row accepts anything). Red-locked rows are fixed by the monster's level.</p>
+      row, ✕ empties it (an empty row accepts anything). Red-locked rows are fixed by the monster's level. Infused it
+      before? Enter its current list with <i>Custom start</i>.</p>
     <ul class="issues" id="target-issues"></ul>
   </section>
 
@@ -104,6 +110,10 @@
       <li><b>Set the final abilities</b>: ✎ picks the ability you want in a row, ✕ empties a row (an empty row accepts
         any leftover). Red-locked (RL) abilities come with the monster and cannot be removed; some can be upgraded to a
         higher tier.</li>
+      <li><b>Already infused?</b> If the monster went through infusions before, press <i>Custom start</i> and enter
+        the list it has now, top to bottom as the game shows it, ticking <span class="badge yl">YL</span> for the
+        yellow-locked abilities. The plan then starts from that list, and the final table counts what it already
+        has.</li>
       <li><b>Generate</b>: the planner searches for the infusion order. It runs in your browser (Python compiled to
         WebAssembly), so the first visit downloads about 6 MB (cached afterwards); the search lasts up to the time limit set in the
         preferences.</li>
@@ -152,6 +162,28 @@
     <button class="icon-btn" value="cancel" aria-label="Close">✕</button>
   </form>
   <div class="info-body" id="info-body"></div>
+</dialog>
+
+<dialog id="dlg-start" class="dlg start" aria-labelledby="start-title">
+  <form method="dialog" class="dlg-head">
+    <h3 id="start-title">Starting list</h3>
+    <button class="icon-btn" value="cancel" aria-label="Close">✕</button>
+  </form>
+  <div class="start-body">
+    <p class="picker-note">The passive abilities the monster has now, after earlier infusions. Enter them as the game
+      lists them, from the top: between abilities of equal rank that order decides which one goes first. Tick YL for
+      a yellow lock. Red locks come with the monster's level; an infusion may have upgraded one.</p>
+    <div class="table-head"><span>Current abilities</span><span class="muted" id="start-count"></span></div>
+    <ol class="slots" id="start-rows" aria-label="Starting passive abilities"></ol>
+    <div class="row-actions">
+      <button type="button" class="btn small" id="start-natural">Natural list</button>
+      <button type="button" class="btn small" id="start-clear">Clear free rows</button>
+    </div>
+  </div>
+  <div class="dlg-foot">
+    <button type="button" class="btn" id="start-cancel">Cancel</button>
+    <button type="button" class="btn primary" id="start-apply">Use this list</button>
+  </div>
 </dialog>
 
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>

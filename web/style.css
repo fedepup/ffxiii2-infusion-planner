@@ -19,7 +19,7 @@
   --radius: 10px;
   --shadow: 0 1px 2px rgba(20, 30, 60, .06), 0 2px 8px rgba(20, 30, 60, .05);
   --role-COM: #c9483b; --role-RAV: #2f6fd0; --role-SEN: #d3a21c;
-  --role-SAB: #5b6f8f; --role-SYN: #d3742a; --role-MED: #2e9b5f;
+  --role-SAB: #5b6f8f; --role-SYN: #ba59eb; --role-MED: #2e9b5f;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
@@ -201,6 +201,12 @@ code { font-size: .9em; }
 .badge.rk { background: var(--rk-bg); color: var(--rk-ink); }
 .row-actions { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .6rem; }
 .hint { font-size: .8rem; color: var(--muted); margin: .6rem 0 0; }
+.start-box { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: -.3rem 0 .8rem; font-size: .88rem; }
+.start-box .start-text { flex: 1 1 12rem; color: var(--muted); }
+.start-box .start-text b { color: var(--ink); }
+.yl-check { display: inline-flex; align-items: center; gap: .25rem; font-size: .75rem; font-weight: 700; flex: none; cursor: pointer; }
+.yl-check input { accent-color: var(--yl-ink); margin: 0; }
+.yl-check.off { visibility: hidden; }
 .issues { list-style: none; padding: 0; margin: .5rem 0 0; font-size: .85rem; }
 .issues li { color: var(--err); margin-top: .2rem; }
 .issues li.note { color: var(--warn); }
@@ -283,6 +289,9 @@ details.section > summary { cursor: pointer; font-weight: 600; padding: .2rem 0;
 .picker-list .pick .t2.warn { color: var(--warn); }
 .picker-list li.current .pick { box-shadow: inset 3px 0 0 var(--accent); }
 .info-body { padding: .8rem 1rem 1rem; overflow-y: auto; }
+.start-body { padding: .6rem 1rem .8rem; overflow-y: auto; flex: 1; }
+.start-body .picker-note { padding: 0; margin: 0 0 .6rem; }
+.dlg-foot { display: flex; justify-content: flex-end; gap: .5rem; padding: .6rem 1rem; border-top: 1px solid var(--line); }
 .info-top { display: flex; gap: 1rem; align-items: center; margin-bottom: .6rem; }
 .facts { display: grid; grid-template-columns: max-content 1fr; gap: .2rem .9rem; font-size: .88rem; margin: .4rem 0; }
 .facts dt { color: var(--muted); }

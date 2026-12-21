@@ -160,14 +160,10 @@ function unusable(m) {
 
 // =============================================================================================== target
 // A row: null (any ability) or {aid, red, native, base}: red = red lock of the monster (base = the ability it had
-// before an upgrade the user asked for); native = the monster has it at this level.
-const T = { mid: null, level: 1, rows: Array(10).fill(null), cleared: new Set() };
-
-function nativeRows(m, level) {
-  return slotsAt(m, level)
-    .filter(([aid]) => !T.cleared.has(aid))
-    .map(([aid, lock]) => ({ aid, red: lock === RED, native: true }));
-}
+// before an upgrade the user asked for); native = the monster has it before the plan (see startSlots).
+// start: null (the monster holds what it learns by levelling) or the custom starting list of a monster that was
+// infused before: 10 rows in the game's order, each null or {aid, lock}.
+const T = { mid: null, level: 1, rows: Array(10).fill(null), cleared: new Set(), start: null };
 
 function padRows(rows) {
   const out = rows.slice(0, 10);
@@ -175,38 +171,91 @@ function padRows(rows) {
   return out;
 }
 
+/** The target's passive list before the plan: [[ability id, lock], ...] in the game's order. */
+function startSlots() {
+  return T.start ? T.start.filter(Boolean).map((r) => [r.aid, r.lock]) : slotsAt(G.M.get(T.mid), T.level);
+}
+
+function nativeRows() {
+  return startSlots()
+    .filter(([aid]) => !T.cleared.has(aid))
+    .map(([aid, lock]) => ({ aid, red: lock === RED, native: true }));
+}
+
+/** Rank used to order a list (as rules.py): yellow locks count as rank + 9. */
+const sortRank = (aid, lock) => (lock === YELLOW ? ab(aid).yrank ?? ab(aid).cmp + 9 : ab(aid).rank ?? ab(aid).cmp);
+
+/** A starting list the target can hold at its level, in the game's order: the level's red locks (upgraded where
+    `rows` has a higher red tier), then the other rows, one per type, as many as fit. Ties keep their order (the
+    game's order between equal ranks matters). {rows, lost: ability ids that did not fit} */
+function fitStart(rows) {
+  const ups = new Map(rows.filter((r) => r && r.lock === RED && G.A.has(r.aid)).map((r) => [typeOf(r.aid), r.aid]));
+  const reds = slotsAt(G.M.get(T.mid), T.level).filter(([, l]) => l === RED).map(([aid]) => {
+    const up = ups.get(typeOf(aid));
+    return { aid: up != null && ab(up).cmp > ab(aid).cmp ? up : aid, lock: RED };
+  });
+  const seen = new Set(reds.map((r) => typeOf(r.aid)));
+  const rest = [], lost = [];
+  for (const r of rows) {
+    if (!r || r.lock === RED || !G.A.has(r.aid) || !ab(r.aid).infusable) continue;
+    if (seen.has(typeOf(r.aid)) || reds.length + rest.length >= 10) { lost.push(r.aid); continue; }
+    seen.add(typeOf(r.aid));
+    rest.push({ aid: r.aid, lock: r.lock === YELLOW ? YELLOW : 0 });
+  }
+  rest.sort((x, y) => sortRank(y.aid, y.lock) - sortRank(x.aid, x.lock)); // stable: equal ranks keep their order
+  return { rows: padRows([...reds, ...rest]), lost };
+}
+
 function setTarget(mid, level = null) {
   const m = G.M.get(mid);
   if (!m) return;
   T.mid = mid;
   T.level = Math.min(Math.max(level ?? m.max_level, 1), m.max_level);
+  T.start = null;
+  resetRows();
+}
+
+/** The final table back to what the target has before the plan. */
+function resetRows() {
   T.cleared = new Set();
-  T.rows = padRows(nativeRows(m, T.level));
+  T.rows = padRows(nativeRows());
   targetChanged();
 }
 
-/** New level: red locks and natives follow it; the abilities the user chose stay. */
-function setLevel(level) {
-  const m = G.M.get(T.mid);
-  level = Math.min(Math.max(Math.round(level) || 1, 1), m.max_level);
-  if (level === T.level) return;
-  T.level = level;
+/** Red locks and natives follow the starting list (new level or new list); the abilities the user chose stay.
+    Returns the chosen abilities that no longer fit. */
+function refreshNatives() {
+  const slots = startSlots();
+  const held = new Set(slots.filter(([, l]) => l !== RED).map(([aid]) => aid));
   const upgrades = new Map(T.rows.filter((r) => r && r.red && !r.native).map((r) => [typeOf(r.aid), r.aid]));
-  const slots = slotsAt(m, level);
   const reds = slots.filter(([, l]) => l === RED).map(([aid]) => {
     const up = upgrades.get(typeOf(aid));
     return up && ab(up).cmp > ab(aid).cmp ? { aid: up, red: true, native: false, base: aid } : { aid, red: true, native: true };
   });
   const redTypes = new Set(reds.map((r) => typeOf(r.aid)));
   const users = T.rows.filter((r) => r && !r.red && !r.native);
-  const kept = users.filter((r) => !redTypes.has(typeOf(r.aid))).slice(0, 10 - reds.length);
-  const lost = users.filter((r) => !kept.includes(r));
+  const kept = users.filter((r) => !redTypes.has(typeOf(r.aid))).slice(0, 10 - reds.length)
+    .map((r) => ({ ...r, native: held.has(r.aid) }));
+  const lost = users.filter((r) => !kept.some((k) => k.aid === r.aid));
   const userTypes = new Set(kept.map((r) => typeOf(r.aid)));
   const natives = slots
     .filter(([aid, l]) => l !== RED && !userTypes.has(typeOf(aid)) && !T.cleared.has(aid))
     .map(([aid]) => ({ aid, red: false, native: true }));
   T.rows = padRows([...reds, ...kept, ...natives]);
-  if (lost.length) toast(`Removed at Lv. ${level}: ${lost.map((r) => ab(r.aid).name).join(", ")} (red locks take the room)`);
+  return lost.map((r) => r.aid);
+}
+
+/** New level: red locks and natives follow it (a custom starting list keeps what still fits); the abilities the
+    user chose stay. */
+function setLevel(level) {
+  const m = G.M.get(T.mid);
+  level = Math.min(Math.max(Math.round(level) || 1, 1), m.max_level);
+  if (level === T.level) return;
+  T.level = level;
+  let lost = [];
+  if (T.start) ({ rows: T.start, lost } = fitStart(T.start));
+  lost = [...lost, ...refreshNatives()];
+  if (lost.length) toast(`Removed at Lv. ${level}: ${lost.map((x) => ab(x).name).join(", ")} (red locks take the room)`);
   targetChanged();
 }
 
@@ -234,7 +283,7 @@ function chooseAbility(i, aid) {
       T.rows[j] = null;
     }
     if (row && row.native) T.cleared.add(row.aid);
-    const native = slotsAt(G.M.get(T.mid), T.level).some(([x, l]) => x === aid && l !== RED);
+    const native = startSlots().some(([x, l]) => x === aid && l !== RED);
     if (native) T.cleared.delete(aid);
     T.rows[i] = { aid, red: false, native };
   }
@@ -307,7 +356,8 @@ function encodeTarget() {
   if (!T.mid) return "";
   const rows = T.rows.map((r) => (r ? `${r.aid}${r.red ? (r.native ? "r" : "u") : r.native ? "n" : ""}` : "")).join("_");
   const cleared = [...T.cleared].join("_");
-  return `t=${T.mid}&l=${T.level}&r=${rows}` + (cleared ? `&c=${cleared}` : "");
+  const start = T.start ? T.start.filter(Boolean).map((r) => `${r.aid}${r.lock === YELLOW ? "y" : r.lock === RED ? "r" : ""}`).join("_") : null;
+  return `t=${T.mid}&l=${T.level}` + (start !== null ? `&s=${start}` : "") + `&r=${rows}` + (cleared ? `&c=${cleared}` : "");
 }
 
 function decodeTarget(text) {
@@ -318,11 +368,18 @@ function decodeTarget(text) {
   T.mid = m.id;
   T.level = level;
   T.cleared = new Set((q.get("c") || "").split("_").map(Number).filter((x) => G.A.has(x)));
+  T.start = null;
+  if (q.has("s")) { // a custom starting list, checked like the one typed in the dialog
+    T.start = fitStart(q.get("s").split("_").slice(0, 10).map((tok) => {
+      const mm = /^(\d+)([yr]?)$/.exec(tok);
+      return mm ? { aid: Number(mm[1]), lock: mm[2] === "y" ? YELLOW : mm[2] === "r" ? RED : 0 } : null;
+    })).rows;
+  }
   if (!q.has("r")) { // a link with just the monster (and level): its natives
-    T.rows = padRows(nativeRows(m, level));
+    T.rows = padRows(nativeRows());
     return true;
   }
-  const natives = slotsAt(m, level);
+  const natives = startSlots();
   const reds = natives.filter(([, l]) => l === RED).map(([aid]) => aid);
   const rows = (q.get("r") || "").split("_").slice(0, 10).map((tok) => {
     const mm = /^(\d+)([nru]?)$/.exec(tok);
@@ -357,7 +414,7 @@ function renderTarget() {
   const img = $("#target-img");
   const name = $("#target-name");
   $("#generate").disabled = !m;
-  for (const id of ["level-box", "target-head", "target-actions", "target-hint"]) $(`#${id}`).hidden = !m;
+  for (const id of ["level-box", "start-box", "target-head", "target-actions", "target-hint"]) $(`#${id}`).hidden = !m;
   if (!m) {
     img.outerHTML = `<button type="button" class="mimg empty" id="target-img" aria-label="No monster"></button>`;
     $("#target-rows").innerHTML = "";
@@ -374,6 +431,15 @@ function renderTarget() {
   range.max = num.max = m.max_level;
   range.value = num.value = T.level;
   $("#level-max").textContent = `/ ${m.max_level}`;
+  const custom = T.start && T.start.filter((r) => r && r.lock !== RED);
+  const yl = custom ? custom.filter((r) => r.lock === YELLOW).length : 0;
+  $("#start-summary").innerHTML = custom
+    ? `<b>custom</b>, ${custom.length} ${custom.length === 1 ? "ability" : "abilities"}${yl ? ` (${yl} yellow-locked)` : ""}`
+    : `what it learns by Lv. ${T.level}`;
+  $("#start-edit").textContent = custom ? "Edit start…" : "Custom start…";
+  $("#start-remove").hidden = !custom;
+  $("#reset-natives").textContent = custom ? "Reset to starting list" : "Reset to natives";
+  const startLock = new Map(startSlots());
 
   const issues = targetIssues();
   const badRows = new Set(issues.filter((x) => x.err).map((x) => x.row));
@@ -388,7 +454,7 @@ function renderTarget() {
         <button type="button" class="icon-btn" disabled aria-hidden="true">✕</button></li>`;
     }
     const cls = [r.red ? "red-row" : "", badRows.has(i) ? "bad" : ""].join(" ");
-    const tag = r.red ? (r.native ? "red lock" : "red upgrade") : r.native ? "has it" : "to infuse";
+    const tag = r.red ? (r.native ? "red lock" : "red upgrade") : r.native ? (startLock.get(r.aid) === YELLOW ? "has it (YL)" : "has it") : "to infuse";
     const canEdit = !r.red || redUpgrades(r).length > 0;
     const canClear = !r.red || !r.native;
     return `<li class="${cls}">${num}${badge(r.aid, r.red ? RED : 0)}<span class="name">${abilityLink(r.aid)}</span>
@@ -481,7 +547,7 @@ const ABILITY_SORTS = [
 function pickAbility(i) {
   const row = T.rows[i];
   const m = G.M.get(T.mid);
-  const natives = slotsAt(m, T.level);
+  const natives = startSlots();
   const redRows = T.rows.map((r, k) => [r, k]).filter(([r]) => r && r.red);
   let pool, note = "";
   if (row && row.red) {
@@ -519,6 +585,133 @@ function pickAbility(i) {
     title: `Row ${i + 1}: choose an ability`, items, sorts: ABILITY_SORTS, note, placeholder: "Search an ability or an effect…",
     onPick: (key) => chooseAbility(i, Number(key)),
   });
+}
+
+// =============================================================================================== starting list dialog
+// The dialog edits a draft; "Use this list" makes it the target's starting list.
+const SD = { rows: [] };
+
+const naturalStart = () => fitStart(slotsAt(G.M.get(T.mid), T.level).map(([aid, lock]) => ({ aid, lock }))).rows;
+/** The level's red lock that a red row holds (or upgraded). */
+const redBase = (aid) => slotsAt(G.M.get(T.mid), T.level).find(([x, l]) => l === RED && typeOf(x) === typeOf(aid))[0];
+
+function openStart() {
+  SD.rows = T.start ? T.start.slice() : naturalStart();
+  renderStart();
+  $("#dlg-start").showModal();
+}
+
+function renderStart() {
+  const m = G.M.get(T.mid);
+  $("#start-title").textContent = `Starting list: Lv. ${T.level} ${m.name}`;
+  const reds = SD.rows.filter((r) => r && r.lock === RED).length;
+  const used = SD.rows.filter((r) => r && r.lock !== RED).length;
+  $("#start-count").textContent = `${used} of ${10 - reds} free slots used · ${plural(reds, "red lock")}`;
+  $("#start-rows").innerHTML = SD.rows.map((r, i) => {
+    const num = `<span class="num">${pad2(i + 1)}</span>`;
+    const edit = (on, title) => `<button type="button" class="icon-btn" data-s-edit="${i}" ${on ? "" : "disabled"} aria-label="Choose the ability of row ${i + 1}" title="${title}">✎</button>`;
+    if (!r) {
+      return `<li>${num}<span class="badge rk">·</span><span class="name empty-row">empty</span>
+        <label class="yl-check off" aria-hidden="true"><input type="checkbox" disabled tabindex="-1">YL</label>
+        ${edit(true, "Choose ability")}<button type="button" class="icon-btn" disabled aria-hidden="true">✕</button></li>`;
+    }
+    if (r.lock === RED) {
+      const upgraded = r.aid !== redBase(r.aid);
+      return `<li class="red-row">${num}${badge(r.aid, RED)}<span class="name">${abilityLink(r.aid)}</span>
+        <span class="tag">${upgraded ? "red, upgraded" : "red lock"}</span>
+        <label class="yl-check off" aria-hidden="true"><input type="checkbox" disabled tabindex="-1">YL</label>
+        ${edit(redUpgrades({ aid: redBase(r.aid) }).length > 0, "Upgraded by an infusion? Choose the tier it holds")}
+        <button type="button" class="icon-btn" data-s-clear="${i}" ${upgraded ? "" : "disabled"} aria-label="Undo the upgrade of row ${i + 1}" title="Undo the upgrade">↺</button></li>`;
+    }
+    return `<li>${num}${badge(r.aid, r.lock)}<span class="name">${abilityLink(r.aid)}</span>
+      <label class="yl-check" title="Yellow-locked"><input type="checkbox" data-s-lock="${i}" ${r.lock === YELLOW ? "checked" : ""} aria-label="Row ${i + 1}: yellow-locked">YL</label>
+      ${edit(true, "Choose ability")}
+      <button type="button" class="icon-btn" data-s-clear="${i}" aria-label="Empty row ${i + 1}" title="Empty this row">✕</button></li>`;
+  }).join("");
+}
+
+/** Draft changed: put it back in the game's order and show it. */
+function startEdited(rows) {
+  SD.rows = fitStart(rows).rows;
+  renderStart();
+}
+
+function pickStartAbility(i) {
+  const row = SD.rows[i];
+  const isRed = row && row.lock === RED;
+  let pool, note;
+  if (isRed) {
+    const base = ab(redBase(row.aid));
+    pool = [base, ...redUpgrades({ aid: base.id })];
+    note = `Red-locked ${esc(base.name)} came with the monster. An infusion of a higher tier upgrades it (still red-locked): choose the one it holds now.`;
+  } else {
+    pool = G.abilities;
+    note = "An ability the monster holds now: one of each type. Greyed out: abilities it cannot hold.";
+  }
+  const items = pool.map((a) => {
+    let disabled = false, warn = "";
+    if (!isRed) {
+      const red = SD.rows.findIndex((r) => r && r.lock === RED && typeOf(r.aid) === a.type);
+      const other = SD.rows.findIndex((r, k) => k !== i && r && r.lock !== RED && typeOf(r.aid) === a.type);
+      if (!a.infusable) { disabled = true; warn = "red lock only: never held without its red lock"; }
+      else if (red >= 0) { disabled = true; warn = `the type of red-locked ${ab(SD.rows[red].aid).name} (row ${red + 1})`; }
+      else if (other >= 0) warn = `replaces ${ab(SD.rows[other].aid).name} (row ${other + 1})`;
+    }
+    return {
+      key: String(a.id), name: a.name, a, disabled, warn,
+      current: row && row.aid === a.id,
+      lead: badge(a.id, isRed ? RED : 0),
+      t1: esc(a.name),
+      t2: esc([a.effect, G.types[a.type] !== a.name ? `type: ${G.types[a.type]}` : ""].filter(Boolean).join(" · ")),
+      search: [a.name, a.effect || "", G.types[a.type]].join(" ").toLowerCase(),
+      info: ["ability", a.id],
+    };
+  });
+  openPicker({
+    title: `Starting list, row ${i + 1}`, items, sorts: ABILITY_SORTS, note, placeholder: "Search an ability or an effect…",
+    onPick: (key) => chooseStart(i, Number(key)),
+  });
+}
+
+function chooseStart(i, aid) {
+  const rows = SD.rows.slice();
+  const row = rows[i];
+  if (row && row.lock === RED) rows[i] = { aid, lock: RED };
+  else {
+    const j = rows.findIndex((r, k) => k !== i && r && r.lock !== RED && typeOf(r.aid) === typeOf(aid));
+    if (j >= 0) {
+      toast(`${ab(rows[j].aid).name} (row ${j + 1}) replaced: one ability of each type`);
+      rows[j] = null;
+    }
+    rows[i] = { aid, lock: row ? row.lock : 0 };
+  }
+  startEdited(rows);
+}
+
+function clearStartRow(i) {
+  const rows = SD.rows.slice();
+  rows[i] = rows[i].lock === RED ? { aid: redBase(rows[i].aid), lock: RED } : null;
+  startEdited(rows);
+}
+
+function setStartLock(i, yellow) {
+  const rows = SD.rows.slice();
+  rows[i] = { ...rows[i], lock: yellow ? YELLOW : 0 };
+  startEdited(rows);
+}
+
+/** The draft becomes the starting list (the natural list again if it is the same). */
+function applyStart() {
+  const key = (rows) => rows.filter(Boolean).map((r) => `${r.aid}:${r.lock}`).join(",");
+  setStart(key(SD.rows) === key(naturalStart()) ? null : SD.rows.slice());
+  $("#dlg-start").close();
+}
+
+function setStart(rows) {
+  T.start = rows;
+  const lost = refreshNatives();
+  if (lost.length) toast(`Removed: ${lost.map((x) => ab(x).name).join(", ")} (red locks take the room)`);
+  targetChanged();
 }
 
 // =============================================================================================== info dialogs
@@ -688,6 +881,7 @@ async function generate() {
     return;
   }
   const req = { target: T.mid, level: T.level, wanted: wantedIds(), prefs: P };
+  if (T.start) req.start = startSlots(); // the target was infused before: plan from its current list
   run.active = true;
   run.t0 = performance.now();
   run.last = "";
@@ -785,7 +979,7 @@ function renderResult() {
       Plan ${i + 1}<small>${plural(q.cost.infusions, "infusion")} · effort ${Math.round(q.cost.effort)}</small></button>`).join("");
   const targetNow = k === 0 ? res.start : p.steps[k - 1].target;
   const targetPrev = k === 0 ? null : k === 1 ? res.start : p.steps[k - 2].target;
-  const where = k === 0 ? "Start" : k === N ? `Result (step ${N})` : `After step ${k} of ${N}`;
+  const where = k === 0 ? (R.req.start ? "Start: your starting list" : "Start") : k === N ? `Result (step ${N})` : `After step ${k} of ${N}`;
   const stepLabel = N ? `${where}` : "Nothing to infuse";
 
   box.innerHTML = `
@@ -865,7 +1059,9 @@ function slotText([aid, lock]) {
 
 function planText() {
   const res = R.res, p = res.plans[R.plan];
-  const lines = [`${res.target.label}: plan ${R.plan + 1}, ${plural(p.cost.infusions, "infusion")}, effort ${Math.round(p.cost.effort)}`, "", "Gather these monsters:"];
+  const lines = [`${res.target.label}: plan ${R.plan + 1}, ${plural(p.cost.infusions, "infusion")}, effort ${Math.round(p.cost.effort)}`, ""];
+  if (R.req.start) lines.push("Starting list (infused before):", ...res.start.map((s, i) => `  ${pad2(i + 1)}) ${slotText(s)}`), "");
+  lines.push("Gather these monsters:");
   lines.push(`  01) ${res.target.label}  (target)`);
   p.monsters.forEach((x, i) => {
     const m = G.M.get(x.monster);
@@ -1112,6 +1308,8 @@ function wireEvents() {
       picker.onPick(d.pick);
       return;
     }
+    if (d.sEdit) { pickStartAbility(Number(d.sEdit)); return; }
+    if (d.sClear) { clearStartRow(Number(d.sClear)); return; }
     if (d.edit) { pickAbility(Number(d.edit)); return; }
     if (d.clear) { clearRow(Number(d.clear)); return; }
     if (d.setTarget) {
@@ -1139,7 +1337,16 @@ function wireEvents() {
     if (Number(e.target.value) !== T.level) e.target.value = T.level; // clamped to 1..max
   });
   $("#sort-rank").addEventListener("click", () => { sortRows(); targetChanged(); });
-  $("#reset-natives").addEventListener("click", () => setTarget(T.mid, T.level));
+  $("#reset-natives").addEventListener("click", resetRows);
+  $("#start-edit").addEventListener("click", openStart);
+  $("#start-remove").addEventListener("click", () => setStart(null));
+  $("#start-rows").addEventListener("change", (e) => {
+    if (e.target.dataset.sLock) setStartLock(Number(e.target.dataset.sLock), e.target.checked);
+  });
+  $("#start-natural").addEventListener("click", () => startEdited(naturalStart()));
+  $("#start-clear").addEventListener("click", () => startEdited(SD.rows.filter((r) => r && r.lock === RED)));
+  $("#start-cancel").addEventListener("click", () => $("#dlg-start").close());
+  $("#start-apply").addEventListener("click", applyStart);
   $("#clear-free").addEventListener("click", () => {
     T.rows.forEach((r) => r && !r.red && r.native && T.cleared.add(r.aid));
     T.rows = padRows(T.rows.filter((r) => r && r.red));

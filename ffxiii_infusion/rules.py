@@ -1,8 +1,8 @@
 """The infusion rules, as pure functions over immutable slot tuples.
 
 A monster's passive list is a tuple of `Slot`s in canonical order: red locks first, then the other slots sorted by
-effective rank (yellow = rank + 9), newest first among equals. Canonical tuples are hashable, which lets the planner
-cache and de-duplicate states.
+effective rank (yellow = rank + 9); among equal ranks unlocked abilities are newest first and yellow locks oldest first
+(in the order they were locked). Canonical tuples are hashable, which lets the planner cache and de-duplicate states.
 """
 from __future__ import annotations
 
@@ -18,6 +18,10 @@ EventLog = Optional[List[Event]]
 ADDED, YELLOW, YELLOW_UP, UNLOCK, RED_UP, IGNORED, VANISHED, CUT = (
     "added", "yellow", "yellow_up", "unlock", "red_up", "ignored", "vanished", "cut",
 )
+
+
+class ListError(ValueError):
+    """A passive list that the monster cannot hold (a custom starting list)."""
 
 
 class Simulator:
@@ -50,6 +54,48 @@ class Simulator:
         slots = [Slot(self.db.ability(a).id, int(lock), i) for i, (a, lock) in enumerate(entries)]
         return self.normalize(slots)
 
+    def listed_slots(self, monster_id: int, level: int, rows: Sequence[Tuple[object, int]]) -> Tuple[Slot, ...]:
+        """The passive list of a monster that was infused before, as the game shows it: (ability name or id, lock)
+        pairs from top to bottom. Raises ListError if the monster cannot hold it.
+
+        Red locks come from the monster's level: the missing ones are added, and a listed red lock must be one of them
+        or a higher tier of its type (an infusion upgraded it). Between abilities of equal rank the listed order is
+        kept (it decides which one a later infusion pushes out first).
+        """
+        db = self.db
+        m = db.monster(monster_id)
+        natural = {self._type[s.ability]: s.ability for s in self.start_slots(m.id, level) if s.lock == Lock.RED}
+        seen: Dict[int, int] = {}
+        slots: List[Slot] = []
+        errors: List[str] = []
+        for i, (ref, lock) in enumerate(rows):
+            a = db.ability(ref)
+            lock = Lock(int(lock))
+            t = self._type[a.id]
+            if t in seen:
+                errors.append(f"{a.name} and {db.abilities[seen[t]].name} are the same type: only one can be held")
+                continue
+            seen[t] = a.id
+            red = natural.get(t)
+            if lock == Lock.RED and (red is None or self._cmp[a.id] < self._cmp[red]):
+                own = ", ".join(db.abilities[x].name for x in natural.values()) or "none"
+                errors.append(f"{a.name} cannot be red-locked: {m.name}'s red locks at Lv. {level} are {own}")
+            elif lock != Lock.RED and red is not None:
+                errors.append(f"{a.name}: {m.name} holds red-locked {db.abilities[red].name} of that type, which never "
+                              f"leaves")
+            elif lock != Lock.RED and not a.infusable:
+                errors.append(f"{a.name} is red-lock only: it is never held without its red lock")
+            # ties are kept as listed: unlocked and red abilities newest on top, yellow locks oldest on top
+            slots.append(Slot(a.id, lock, i if lock == Lock.YELLOW else -i))
+        slots += [Slot(a, Lock.RED, -len(rows) - k) for k, (t, a) in enumerate(natural.items()) if t not in seen]
+        reds = sum(1 for s in slots if s.lock == Lock.RED)
+        if len(slots) > MAX_PASSIVES:
+            errors.append(f"{len(slots) - reds} abilities besides the red locks, but {m.name} has only "
+                          f"{MAX_PASSIVES - reds} free slots")
+        if errors:
+            raise ListError("starting list: " + "; ".join(errors))
+        return self.normalize(slots)
+
     @staticmethod
     def payload(slots: Sequence[Slot]) -> Tuple[Slot, ...]:
         """What a monster hands over when infused: everything but its red locks, oldest first."""
@@ -64,7 +110,10 @@ class Simulator:
         reds = [s for s in slots if s.lock == Lock.RED]
         rest = [s for s in slots if s.lock != Lock.RED]
         r, y = self._r, self._y
-        rest.sort(key=lambda s: (-(y[s.ability] if s.lock == Lock.YELLOW else r[s.ability]), -s.seq))
+        # Equal ranks: a new unlocked ability goes on top, a new yellow lock below the older ones (in game, RAV Lightning
+        # yellow-locked Chain Bonus Boost II, Siphon Boost II, then Feral Speed II, and lists them in that order).
+        # Yellow ranks (10 to 18) never equal unlocked ones (1 to 9); the 0/1 only keeps the key well defined.
+        rest.sort(key=lambda s: (-y[s.ability], 0, s.seq) if s.lock == Lock.YELLOW else (-r[s.ability], 1, -s.seq))
         cap = MAX_PASSIVES - len(reds)
         if log is not None:
             log.extend((CUT, s.ability, None) for s in rest[cap:])
