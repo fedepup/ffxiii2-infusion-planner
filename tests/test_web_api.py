@@ -102,6 +102,34 @@ class WebApiTests(unittest.TestCase):
         self.assertTrue(nothing["ok"])
         self.assertEqual(nothing["plans"][0]["steps"], [])
 
+    def test_plan_request_with_a_starting_list(self):
+        now = [["Attack: ATB Charge II", 2], ["Magic +35%", 1], ["Chain Bonus Boost II", 1], ["Siphon Boost II", 1],
+               ["Feral Speed II", 1], ["HP +30%", 0], ["Role Resonance", 0], ["Resist Physical +36%", 0],
+               ["Resist Magic +36%", 0], ["Quick Stagger", 0]]
+        ids = [[self.db.ability(a).id, lock] for a, lock in now]
+        wanted = [a for a, lock in now[1:-1]] + ["Auto-Bravery"]
+        res = self.engine.plan({"target": "RAV Lightning", "level": 13, "wanted": wanted, "start": ids[1:],
+                                "prefs": {"time_limit": 5, "alternatives": 1}})
+        self.assertTrue(res["ok"] and res["plans"], res.get("error"))
+        self.assertEqual(res["start"], ids)  # the red lock is added, the order kept
+        p = res["plans"][0]
+        self.assertEqual(next(s for s in p["steps"] if s["to_target"])["before"], ids)
+        self.assertIn([self.db.ability("Auto-Bravery").id, 0], p["final"])
+        cases = [
+            ([["HP +30%", 0], ["HP +25%", 0]], "same type"),
+            ([["Critical: Haste", 2]], "cannot be red-locked"),
+            ([["HP +30%", 7]], "not a valid Lock"),
+            ([["HP +30%", None]], ""),
+            ([["Nope", 0]], "unknown ability"),
+            ("HP +30%", "list of [ability, lock] pairs"),
+            ([["HP +30%"]], "list of [ability, lock] pairs"),
+        ]
+        for start, error in cases:
+            with self.subTest(start=start):
+                res = self.engine.plan({"target": "RAV Lightning", "level": 13, "wanted": [], "start": start})
+                self.assertFalse(res["ok"])
+                self.assertIn(error, res["error"])
+
     def test_prefs_round_trip(self):
         opts = make_options(parse_prefs({"max_level": 0, "min_tame_rate": 0, "allow": ["Fencer"], "time_limit": 12}))
         self.assertEqual((opts.max_donor_level, opts.min_tame_rate, opts.time_limit), (None, None, 12))

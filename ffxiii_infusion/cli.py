@@ -4,13 +4,16 @@
     python -m ffxiii_infusion plan "Chichu" --want-file wanted.txt --keep-natives --alternatives 5 -v
     python -m ffxiii_infusion plan "Chichu" --want-file wanted.txt --objective infusions --no-filters
     python -m ffxiii_infusion plan "Chichu" --want-file wanted.txt --max-level 45 --exclude Fencer --allow Xolotl
+    python -m ffxiii_infusion plan "Chichu" --level 40 --start-file now.txt --want-file wanted.txt   (already infused)
     python -m ffxiii_infusion trace "Chichu" --level 70 steps.txt        (lines like "Lv. 19 Mud Frog <-- Lv. 24 Tonberry")
     python -m ffxiii_infusion monster "Forked Cat" --level 54
     python -m ffxiii_infusion sources "Role Resonance"
 
 Ability and monster names ignore case and punctuation ("hp +30%", "Auto Haste").
 `plan` reads preferences.toml at the project root (filters, allowed and excluded monsters, search time); its flags
-override the file.
+override the file. A starting list (--start, --start-file) is the target's list as the game shows it, top to bottom,
+for a target that was infused before: "Magic +35% (YL)" is yellow-locked, "HP +30% (8)" or "HP +30%" is not; the red
+locks of its level are added when missing.
 """
 from __future__ import annotations
 
@@ -18,28 +21,51 @@ import argparse
 import re
 import sys
 from pathlib import Path
-from typing import List
+from typing import List, Optional, Tuple
 
 from .db import Database, LookupFailed
 from .model import Infusion, Instance, Lock
 from .planner import Planner, PlanningError
 from .prefs import load_prefs, make_options
 from .report import recruit_summary, result_text
-from .rules import Simulator
+from .rules import ListError, Simulator
 from .trace import SequenceError, format_trace, list_text, party_conflicts, trace_sequence
 
 STEP = re.compile(r"^\s*(?:\d+\)\s*)?Lv\.?\s*(\d+)\s+(.+?)\s*<--\s*Lv\.?\s*(\d+)\s+(.+?)\s*$")
+MARK = re.compile(r"\s*\((YL|RL|\d+)\)\s*$", re.IGNORECASE)  # the guide's and the planner's "HP +30% (8)" notation
+LOCKS = {"YL": Lock.YELLOW, "RL": Lock.RED}
 
 
-def _read_list(path: str) -> List[str]:
-    lines = Path(path).read_text(encoding="utf-8").splitlines()
+def _lines(path: str) -> List[str]:
+    """The lines of a list file, without numbering ("01) "), blank lines and # comments."""
     out = []
-    for l in lines:
+    for l in Path(path).read_text(encoding="utf-8").splitlines():
         l = re.sub(r"^\s*\d+\)\s*", "", l).strip()
-        l = re.sub(r"\s*\((YL|RL|\d)\)\s*$", "", l)  # accept the guide's "HP +30% (8)" notation
         if l and not l.startswith("#"):
             out.append(l)
     return out
+
+
+def _read_list(path: str) -> List[str]:
+    return [MARK.sub("", l) for l in _lines(path)]
+
+
+def _start_rows(items: List[str]) -> List[Tuple[str, Lock]]:
+    """("Magic +35%", YELLOW) from "Magic +35% (YL)"; no mark or a rank means unlocked."""
+    rows = []
+    for l in items:
+        l = re.sub(r"^\s*\d+\)\s*", "", l).strip()
+        mark = MARK.search(l)
+        rows.append((MARK.sub("", l), LOCKS.get(mark.group(1).upper(), Lock.NONE) if mark else Lock.NONE))
+    return rows
+
+
+def _start(sim: Simulator, monster_id: int, level: int, a) -> Optional[tuple]:
+    """The custom starting list of --start / --start-file, or None for the monster's own list at its level."""
+    if a.start is None and not a.start_file:
+        return None
+    items = list(a.start or []) + (_lines(a.start_file) if a.start_file else [])
+    return sim.listed_slots(monster_id, level, _start_rows(items))
 
 
 def cmd_plan(db: Database, a) -> int:
@@ -49,8 +75,10 @@ def cmd_plan(db: Database, a) -> int:
     sim = Simulator(db)
     m = db.monster(a.target)
     level = a.level or m.max_level
+    start = _start(sim, m.id, level, a)
     if a.keep_natives:
-        wanted += [db.abilities[s.ability].name for s in sim.start_slots(m.id, level) if s.lock != Lock.RED]
+        held = start if start is not None else sim.start_slots(m.id, level)
+        wanted += [db.abilities[s.ability].name for s in held if s.lock != Lock.RED]
     if not wanted:
         print("nothing wanted: use --want and/or --want-file", file=sys.stderr)
         return 2
@@ -73,7 +101,7 @@ def cmd_plan(db: Database, a) -> int:
     if a.no_filters:
         opts.max_donor_level = opts.min_tame_rate = None
         opts.avoid_time_gated = False
-    res = Planner(db, sim).plan(m.id, level, wanted, opts)
+    res = Planner(db, sim).plan(m.id, level, wanted, opts, start_slots=start)
     print(result_text(db, res, verbose=a.verbose))
     if len(res.plans) > 1:
         print("\nMonsters consumed by each plan:")
@@ -82,7 +110,8 @@ def cmd_plan(db: Database, a) -> int:
 
 
 def cmd_trace(db: Database, a) -> int:
-    target = Instance(db.monster(a.target).name, a.level or db.monster(a.target).max_level)
+    m = db.monster(a.target)
+    target = Instance(m.name, a.level or m.max_level)
     steps = []
     text = Path(a.steps).read_text(encoding="utf-8") if a.steps != "-" else sys.stdin.read()
     for n, line in enumerate(text.splitlines(), 1):
@@ -97,7 +126,8 @@ def cmd_trace(db: Database, a) -> int:
         dn, dtag = re.match(r"(.+?)\s*(?:\[(\w+)\])?$", dn).groups()
         steps.append(Infusion(Instance(db.monster(dn).name, int(dl), dtag or ""),
                               Instance(db.monster(rn).name, int(rl), rtag or "")))
-    t = trace_sequence(db, target, steps)
+    sim = Simulator(db)
+    t = trace_sequence(db, target, steps, start_slots=_start(sim, m.id, target.level, a), sim=sim)
     print(format_trace(db, t, show_all_recipients=not a.target_only))
     conflicts = party_conflicts(db, target, steps, a.valfodr_dlc)
     if conflicts:
@@ -164,6 +194,14 @@ def cmd_sources(db: Database, a) -> int:
     return 0
 
 
+def add_start_options(p: argparse.ArgumentParser) -> None:
+    p.add_argument("--start", nargs="*", metavar="ABILITY",
+                   help="the target's current passives if it was infused before, top to bottom as the game lists them; "
+                        "'Magic +35%% (YL)' is yellow-locked (default: what the target learns by levelling)")
+    p.add_argument("--start-file", metavar="FILE",
+                   help="the same, one ability per line (a plan's '01) Magic +35%% (YL)' lines work)")
+
+
 def build_parser() -> argparse.ArgumentParser:
     ap = argparse.ArgumentParser(prog="python -m ffxiii_infusion", description="FFXIII-2 monster infusion planner")
     ap.add_argument("--db", help="path to infusion.db (default: data/infusion.db)")
@@ -174,7 +212,9 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--level", type=int, help="target level before infusing (default: its max level)")
     p.add_argument("--want", nargs="+", metavar="ABILITY", help="wanted passive abilities")
     p.add_argument("--want-file", help="file with one wanted ability per line (the guide's '01) HP +30%% (8)' works)")
-    p.add_argument("--keep-natives", action="store_true", help="also want every unlocked passive the target already has")
+    p.add_argument("--keep-natives", action="store_true",
+                   help="also want every passive the target already has, except its red locks")
+    add_start_options(p)
     p.add_argument("--exact", action="store_true", help="the result must contain nothing but the wanted abilities")
     p.add_argument("--allow-unique", action="store_true", help="may consume one-of-a-kind monsters")
     p.add_argument("--allow-dlc", action="store_true", help="may use DLC monsters")
@@ -216,6 +256,7 @@ def build_parser() -> argparse.ArgumentParser:
     t.add_argument("target")
     t.add_argument("steps", help="file with one 'Lv. 19 Mud Frog <-- Lv. 24 Tonberry' per line ('-' = stdin)")
     t.add_argument("--level", type=int)
+    add_start_options(t)
     t.add_argument("--target-only", action="store_true", help="only show the target's list after each step")
     t.add_argument("--valfodr-dlc", action="store_true", help="you own the Perpetual Battlefield DLC (copy limits)")
     t.set_defaults(func=cmd_trace)
@@ -236,7 +277,7 @@ def main(argv=None) -> int:
     try:
         db = Database(a.db) if a.db else Database()
         return a.func(db, a)
-    except (LookupFailed, PlanningError, SequenceError, FileNotFoundError) as e:
+    except (LookupFailed, PlanningError, SequenceError, ListError, FileNotFoundError) as e:
         print(f"error: {e.args[0] if e.args else e}", file=sys.stderr)
         return 2
 

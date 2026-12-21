@@ -5,7 +5,7 @@
 from .db import Database, LookupFailed
 from .model import Infusion, Instance, Lock, Slot
 from .planner import Cost, Options, Plan, Planner, PlanningError, Result
-from .rules import Simulator
+from .rules import ListError, Simulator
 from .trace import Trace, compare_lists, format_trace, party_conflicts, slot_text, trace_sequence
 
 __all__ = [
@@ -16,6 +16,7 @@ __all__ = [
     "Lock",
     "Slot",
     "Simulator",
+    "ListError",
     "Trace",
     "compare_lists",
     "format_trace",

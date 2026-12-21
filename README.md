@@ -27,6 +27,8 @@ plans that are quick to play.
 ## Web app
 
 1. Choose the monster and its level (the maximum by default). The table fills with the abilities it already has.
+   If the monster was infused before, press **Custom start…** and enter its current list as the game shows it,
+   ticking **YL** for the yellow-locked abilities: the plan then starts from that list.
 2. Set the final abilities: ✎ picks the ability for a row, ✕ empties a row (an empty row accepts anything). Click an
    ability or a monster name for its details: rank, effect, which monsters hand it over, tame rate, locations.
 3. Press **Generate**. Browse the plans and step through them: each step shows the monster infused, the recipient's
@@ -45,6 +47,7 @@ Run from the repository folder:
 ```sh
 python -m ffxiii_infusion plan "Chichu" --level 70 --want "HP +30%" "Strength +35%" "Resist Physical +36%"
 python -m ffxiii_infusion plan "Chichu" --want-file wanted.txt --alternatives 5 -v
+python -m ffxiii_infusion plan "Chichu" --level 40 --start-file now.txt --want-file wanted.txt   # infused before
 python -m ffxiii_infusion trace "Chichu" --level 70 steps.txt     # lines like "Lv. 19 Mud Frog <-- Lv. 24 Tonberry"
 python -m ffxiii_infusion monster "Forked Cat" --level 54
 python -m ffxiii_infusion sources "Role Resonance"
@@ -52,6 +55,11 @@ python -m ffxiii_infusion sources "Role Resonance"
 
 Ability and monster names ignore case and punctuation (`"hp +30%"` works). `python -m ffxiii_infusion plan --help`
 lists every option.
+
+For a monster that was infused before, `--start-file` (or `--start`) gives its current list, top to bottom as the
+game shows it, one ability per line: `Magic +35% (YL)` is yellow-locked, `HP +30% (8)` or `HP +30%` is not, and the
+red locks of its level are added if you leave them out. The "Result:" lines of a plan can be pasted as they are.
+`trace` accepts the same options.
 
 `plan` reads [preferences.toml](preferences.toml), which sets the objective, the monster limits, the monsters to
 allow or exclude, carriers, home areas, and the search time. Command line flags override it.

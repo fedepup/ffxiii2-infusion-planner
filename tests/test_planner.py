@@ -16,8 +16,8 @@ from contextlib import redirect_stdout
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from ffxiii_infusion import (Database, Infusion, Instance, Lock, Options, Planner, PlanningError,  # noqa: E402
-                             party_conflicts, trace_sequence)
+from ffxiii_infusion import (Database, Infusion, Instance, ListError, Lock, Options, Planner,  # noqa: E402
+                             PlanningError, party_conflicts, trace_sequence)
 from ffxiii_infusion.cli import main  # noqa: E402
 from ffxiii_infusion.planner import _Context, cost_key  # noqa: E402
 from ffxiii_infusion.prefs import load_prefs, make_options  # noqa: E402
@@ -26,6 +26,12 @@ from ffxiii_infusion.prefs import load_prefs, make_options  # noqa: E402
 SHORTEST = dict(objective="infusions", max_donor_level=None, min_tame_rate=None, avoid_time_gated=False)
 
 BUILDS = {b["tag"].strip("[]"): b for b in json.loads((Path(__file__).parent / "guide_builds.json").read_text("utf-8"))}
+
+# a RAV Lightning infused in game (tests/test_guide_builds.py: test_equal_yellow_locks_in_lock_order), as listed
+RAV_NOW = [("Attack: ATB Charge II", Lock.RED), ("Magic +35%", Lock.YELLOW), ("Chain Bonus Boost II", Lock.YELLOW),
+           ("Siphon Boost II", Lock.YELLOW), ("Feral Speed II", Lock.YELLOW), ("HP +30%", Lock.NONE),
+           ("Role Resonance", Lock.NONE), ("Resist Physical +36%", Lock.NONE), ("Resist Magic +36%", Lock.NONE),
+           ("Quick Stagger", Lock.NONE)]
 
 CHICHU = ["HP +30%", "Strength +35%", "Resist Physical +36%", "Resist Magic +36%", "Role Resonance", "Feral Speed II",
           "Siphon Boost II", "Chain Bonus Boost II", "Attack: ATB Charge II", "Pack Mentality"]
@@ -272,6 +278,73 @@ class PlannerTests(unittest.TestCase):
             self.assertEqual(res.plans[0].cost.infusions, 0)
 
 
+class StartListTests(unittest.TestCase):
+    """A custom starting list: the target was infused before."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.db = Database()
+        cls.planner = Planner(cls.db)
+        cls.sim = cls.planner.sim
+        cls.rav = cls.db.monster("RAV Lightning").id
+
+    def listed(self, slots):
+        return [(self.db.abilities[s.ability].name, Lock(s.lock)) for s in slots]
+
+    def test_list_as_shown_in_game(self):
+        self.assertEqual(self.listed(self.sim.listed_slots(self.rav, 13, RAV_NOW)), RAV_NOW)
+        # red locks of the level are added; equal ranks keep the listed order (yellow and unlocked alike)
+        rows = [("Feral Speed II", Lock.YELLOW), ("Siphon Boost II", Lock.YELLOW), ("Quick Stagger", Lock.NONE),
+                ("HP +25%", Lock.NONE)]
+        self.assertEqual(self.listed(self.sim.listed_slots(self.rav, 13, rows)), [("Attack: ATB Charge II", Lock.RED)] + rows)
+        # a red lock that an earlier infusion upgraded (Koboldroid Yin's red Strength +25%); a lower tier is refused
+        yin = self.db.monster("Koboldroid Yin").id
+        self.assertIn(("Strength +25%", Lock.RED), self.listed(self.sim.start_slots(yin, 40)))
+        got = self.listed(self.sim.listed_slots(yin, 40, [("Strength +35%", Lock.RED)]))
+        self.assertIn(("Strength +35%", Lock.RED), got)
+        self.assertNotIn(("Strength +25%", Lock.RED), got)
+        with self.assertRaisesRegex(ListError, "cannot be red-locked"):
+            self.sim.listed_slots(yin, 40, [("Strength +16%", Lock.RED)])
+
+    def test_impossible_lists_are_refused(self):
+        many = ["HP +30%", "Role Resonance", "Quick Stagger", "Magic +35%", "Strength +35%", "Resist Magic +36%",
+                "Resist Physical +36%", "Auto-Haste", "Auto-Bravery", "Auto-Faith"]
+        cases = [
+            ([("HP +30%", Lock.NONE), ("HP +25%", Lock.YELLOW)], "same type"),
+            ([("Critical: Haste", Lock.RED)], "cannot be red-locked"),
+            ([("Attack: ATB Charge II", Lock.NONE)], "holds red-locked Attack: ATB Charge II"),
+            ([("Perpetual Poison", Lock.NONE)], "red-lock only"),
+            ([(a, Lock.NONE) for a in many], "only 9 free slots"),
+        ]
+        for rows, error in cases:
+            with self.subTest(rows=rows):
+                with self.assertRaisesRegex(ListError, error):
+                    self.sim.listed_slots(self.rav, 13, rows)
+
+    def test_plan_from_the_starting_list(self):
+        start = self.sim.listed_slots(self.rav, 13, RAV_NOW)
+        wanted = [a for a, lock in RAV_NOW if lock != Lock.RED and a != "Quick Stagger"] + ["Auto-Bravery"]
+        res = self.planner.plan(self.rav, 13, wanted, Options(time_limit=10, alternatives=2), start_slots=start)
+        self.assertTrue(res.plans, res.note)
+        self.assertEqual(res.start, start)
+        for plan in res.plans:
+            self.assertLessEqual(len(plan.steps), 2)  # Quick Stagger is the oldest rank 7: one donor pushes it out
+            again = trace_sequence(self.db, plan.target, plan.steps, start_slots=start)
+            self.assertEqual(again.final, plan.final)
+            got = self.listed(plan.final)
+            self.assertLessEqual({(a, Lock.YELLOW) for a, lock in RAV_NOW if lock == Lock.YELLOW}, set(got))
+            self.assertLessEqual(set(wanted), {a for a, _ in got})
+        # from its natural list the same target needs many more infusions
+        natural = self.planner.plan(self.rav, 13, wanted, Options(time_limit=10, alternatives=1))
+        self.assertTrue(all(len(p.steps) > 2 for p in natural.plans))
+
+    def test_nothing_to_do(self):
+        start = self.sim.listed_slots(self.rav, 13, RAV_NOW)
+        res = self.planner.plan(self.rav, 13, [a for a, lock in RAV_NOW if lock != Lock.RED],
+                                Options(time_limit=5), start_slots=start)
+        self.assertEqual([len(p.steps) for p in res.plans], [0])
+
+
 class PrefsTests(unittest.TestCase):
     def test_load_and_merge(self):
         with tempfile.TemporaryDirectory() as d:
@@ -343,6 +416,35 @@ class CliTests(unittest.TestCase):
         self.assertEqual(rc, 0, out)
         self.assertIn("Monster filters: donors up to Lv. 45, no time-gated monsters; excluded: Fencer", out)
         self.assertIn("least effort first", out)
+
+    def test_starting_list(self):
+        with tempfile.TemporaryDirectory() as d:
+            now = Path(d) / "now.txt"  # pasted from a plan or typed from the game, numbering and ranks included
+            now.write_text("# RAV Lightning now\n" + "".join(
+                f"  {i:02d}) {a} ({'RL' if lock == Lock.RED else 'YL' if lock == Lock.YELLOW else 7})\n"
+                for i, (a, lock) in enumerate(RAV_NOW, 1)), encoding="utf-8")
+            wanted = [a for a, lock in RAV_NOW if lock == Lock.NONE and a != "Quick Stagger"] + ["Auto-Bravery"]
+            rc, out = self.run_cli("plan", "RAV Lightning", "--level", "13", "--start-file", str(now), "--keep-natives",
+                                   "--want", *wanted, "--time-limit", "5", "--alternatives", "1", "--no-prefs")
+            # --keep-natives keeps the starting list's Quick Stagger: one of the two must go, nothing fits
+            self.assertNotEqual(rc, 0)
+            rc, out = self.run_cli("plan", "RAV Lightning", "--level", "13", "--start-file", str(now), "--want",
+                                   *wanted, "--time-limit", "5", "--alternatives", "1", "--no-prefs")
+            self.assertEqual(rc, 0, out)
+            self.assertIn("Starts with:\n  01) Attack: ATB Charge II (RL)\n  02) Magic +35% (YL)", out)
+            self.assertIn("Auto-Bravery (7)", out.split("Result:")[1])
+            steps = Path(d) / "steps.txt"
+            steps.write_text("Lv. 19 Mud Frog <-- Lv. 1 Luminous Puma\n", encoding="utf-8")
+            rc, out = self.run_cli("trace", "Mud Frog", str(steps), "--level", "19", "--target-only", "--start",
+                                   "Quick Stagger", "HP +25% (YL)")
+        self.assertEqual(rc, 0, out)
+        # the red locks of Lv. 19 are added, in the game's order
+        self.assertIn("Start:\n      01) Critical: Haste (RL)\n      02) Critical: Faith (RL)", out)
+        self.assertIn("06) HP +25% (YL)\n      07) Quick Stagger (7)", out)
+        self.assertIn("HP +25% unlocked", out)
+        rc, _ = self.run_cli("plan", "RAV Lightning", "--level", "13", "--start", "Critical: Haste (RL)",
+                             "--want", "HP +30%", "--no-prefs")
+        self.assertEqual(rc, 2)
 
     def test_bad_names_are_reported(self):
         rc, _ = self.run_cli("monster", "Lightning")  # COM Lightning or RAV Lightning

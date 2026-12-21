@@ -7,6 +7,7 @@
    order" steps must give the guide's set of abilities. The guide prints base ranks even where an ability is
    yellow-locked, so lock marks are not compared. Builds with "Remaining N Slots" only need to contain the guide's list.
 3. The yellow-lock rule table (same-type infusions: held lock, ranks, result).
+4. Results checked in game (ordered lists with their locks).
 """
 import json
 import sys
@@ -146,6 +147,23 @@ class GuideBuildTests(unittest.TestCase):
         self.assertEqual(len(names), 10)
         self.assertNotIn("Resist Deprotect +66%", names)
         self.assertEqual(names[0], "Item Collector")
+
+    # ------------------------------------------------------------------ 4. checked in game
+    def test_equal_yellow_locks_in_lock_order(self):
+        # A planner recipe played in game. Chain Bonus Boost II, Siphon Boost II and Feral Speed II (all rank 6) are
+        # yellow-locked at steps 2, 3 and 5; the game lists them in that order, the newest lock last.
+        T, frog, I = Instance("RAV Lightning", 13), Instance("Mud Frog", 1), Instance
+        donors_t = [I("Blue Chocobo", 10), I("Pink Lily", 30), I("Chunerpeton", 45), I("Gancanagh", 1, "1"),
+                    I("Gancanagh", 1, "2"), I("Forked Cat", 54)]
+        donors_f = [I("Tonberry", 22), I("Don Tonberry", 26), I("Mewmao", 23), I("Green Chocobo", 48), I("Frag Leech", 30)]
+        steps = [Infusion(d, T) for d in donors_t] + [Infusion(d, frog) for d in donors_f] + [Infusion(frog, T)]
+        final = trace_sequence(self.db, T, steps, sim=self.sim).final
+        Y, N, R = "YL", "", "RL"
+        mark = {Lock.NONE: N, Lock.YELLOW: Y, Lock.RED: R}
+        self.assertEqual([(self.db.abilities[s.ability].name, mark[s.lock]) for s in final], [
+            ("Attack: ATB Charge II", R), ("Magic +35%", Y), ("Chain Bonus Boost II", Y), ("Siphon Boost II", Y),
+            ("Feral Speed II", Y), ("HP +30%", N), ("Role Resonance", N), ("Resist Physical +36%", N),
+            ("Resist Magic +36%", N), ("Quick Stagger", N)])
 
 
 if __name__ == "__main__":
